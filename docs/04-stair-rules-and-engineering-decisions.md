@@ -42,3 +42,12 @@ Type 2 的盲考结果是 48.6%。v2 已经不是盲考：规则是从答案里�
 - D4: RFI open. Build per drawing (1226/1370), flag the members HOLD (no drawing release), and score them as "RFI open".
 - D6: Normalise every nosing angle to L100*100*10 (the catalog alias is in `profiles.py`).
 - Pending: R04 DWG (6.2 folder, 2026-07-27, no PDF). If R04 changes B2 to B3 or x23 to x30, the rulings are reversed.
+
+## Engineer rulings after v3 QC (DWG reference object R03 + R04 extract), 2026-12-09
+- D2 **reversed**: keep B3 UB356x171x45 at Type 2 +18.960. R04 relabels it B3 + B4, which matches the TC model, and the latest revision wins (rule R5). Counts as a match. teo has been told separately, because R04 is named 26XXXX and may be an unissued draft.
+- D3 stands (R04 also has UC152x23). D4 unchanged (HOLD, RFI open).
+- M1 **change**: Type 2 columns get their depth along Y (`web: "Y"`). This follows the R03 base plate 295(X) x 395(Y) and the TC IFC anchor bolt pitch X126/Y155. The IFC member check does not test orientation; TODO: add an orientation check from the anchor bolt / base plate pattern.
+- M2 **change**: ST1-*-021 is B1a UC152x152x37 S355 (ST1D Landing 5). The TC model has UC152x23 S275, which counts as a known TC deviation. This supersedes D7, and the change goes to teo as major.
+- M3: keep C2 at Y 9263 (TC). The DWG views contradict each other; logged only. M4: keep (rule R7: dimension text governs, and ≤3 mm geometry differences are not mismatches). M5: duplicate DWG line, one member.
+- Ground stringers (members 36/37 on both types): CutPlane at SFL +14.300 (`cut_below_level`). No steel below the slab; base plates come in step 3.
+- Macro: `out/TC_AUTO_SGW2A_ALL_V4.cs`, batch SGW2A-ALL-V4.

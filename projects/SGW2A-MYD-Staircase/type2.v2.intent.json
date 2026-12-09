@@ -73,8 +73,8 @@
    ],
    "bottom": "SFL",
    "top": "TOS_L3",
-   "web": "X",
-   "basis": "ST2B"
+   "web": "Y",
+   "basis": "ST2B; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "mark": "C1",
@@ -85,8 +85,8 @@
    ],
    "bottom": "SFL",
    "top": "TOS_L3",
-   "web": "X",
-   "basis": "ST2B"
+   "web": "Y",
+   "basis": "ST2B; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "mark": "C1",
@@ -97,8 +97,8 @@
    ],
    "bottom": "SFL",
    "top": "TOS_L4",
-   "web": "X",
-   "basis": "ST2A"
+   "web": "Y",
+   "basis": "ST2A; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "mark": "C1",
@@ -109,8 +109,8 @@
    ],
    "bottom": "SFL",
    "top": "TOS_L4",
-   "web": "X",
-   "basis": "ST2A"
+   "web": "Y",
+   "basis": "ST2A; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "mark": "C2",
@@ -121,8 +121,8 @@
    ],
    "bottom": "TOS_L2",
    "top": "TOS_L3",
-   "web": "X",
-   "basis": "Plan 2325 C2 L2-L3; TC convention: on landing-3 extension inner PC2 line (edge+91)"
+   "web": "Y",
+   "basis": "Plan 2325 C2 L2-L3; TC convention: on landing-3 extension inner PC2 line (edge+91); engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "mark": "C2",
@@ -133,8 +133,8 @@
    ],
    "bottom": "TOS_L3",
    "top": "TOS_L4",
-   "web": "X",
-   "basis": "Plan 2325 C2 L3-L4; TC convention: edge-75"
+   "web": "Y",
+   "basis": "Plan 2325 C2 L3-L4; TC convention: edge-75; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "mark": "B2",
@@ -151,7 +151,7 @@
    "basis": "ST2C/ST2D"
   },
   {
-   "mark": "B2",
+   "mark": "B3",
    "type": "beam",
    "from": [
     1626,
@@ -162,7 +162,7 @@
     4680
    ],
    "tos": "TOS_L2",
-   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
+   "basis": "R04 ST2B/ST2C/ST2D label B3 at +18.960 (matches TC model); engineer D2 reversed 2026-12-09"
   },
   {
    "mark": "B3",
@@ -193,7 +193,7 @@
    "basis": "ST2C/ST2D"
   },
   {
-   "mark": "B2",
+   "mark": "B3",
    "type": "beam",
    "from": [
     4781,
@@ -204,7 +204,7 @@
     4680
    ],
    "tos": "TOS_L2",
-   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
+   "basis": "R04 ST2B/ST2C/ST2D label B3 at +18.960 (matches TC model); engineer D2 reversed 2026-12-09"
   },
   {
    "mark": "B3",
@@ -572,7 +572,8 @@
     -10,
     16651
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_level": 14300
   },
   {
    "mark": "PC2",
@@ -587,7 +588,8 @@
     -10,
     16651
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_level": 14300
   },
   {
    "mark": "PC2",

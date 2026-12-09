@@ -27,7 +27,7 @@ using Tekla.Structures.Catalogs;
 
 public class TcAutoBuild_{cls} {{
     const string BATCH = "{batch}";
-    struct M {{ public string Id, Mark, Type, Profile, Material, Web; public double X1, Y1, Z1, X2, Y2, Z2; }}
+    struct M {{ public string Id, Mark, Type, Profile, Material, Web; public double X1, Y1, Z1, X2, Y2, Z2, CutZ; }}
     const string GRID_NAME = {grid_name};
     const string GX = {gx}, GY = {gy}, GZ = {gz}, LX = {lx}, LY = {ly}, LZ = {lz};
     const double GOX = {gox}, GOY = {goy};
@@ -103,6 +103,22 @@ public class TcAutoBuild_{cls} {{
                 if (!b.Insert()) throw new Exception("Insert failed: " + m.Id);
                 b.SetUserProperty("comment", "TCAUTO:" + BATCH + ":" + m.Id);
                 made.Add(b);
+                if (!double.IsNaN(m.CutZ)) {{
+                    // Remove steel below level CutZ (e.g. ground slab). Which side a CutPlane removes depends on the
+                    // plane normal, so try one normal, check the solid, and flip if the wrong side was removed.
+                    bool ok = false;
+                    foreach (var flip in new[] {{ false, true }}) {{
+                        var cp = new CutPlane(); cp.Father = b; cp.Plane = new Plane();
+                        cp.Plane.Origin = new Point(0, 0, m.CutZ);
+                        cp.Plane.AxisX = flip ? new Vector(0, 1, 0) : new Vector(1, 0, 0);
+                        cp.Plane.AxisY = flip ? new Vector(1, 0, 0) : new Vector(0, 1, 0);
+                        if (!cp.Insert()) continue;
+                        b.Select(); var sol = b.GetSolid();
+                        if (sol.MinimumPoint.Z >= m.CutZ - 1.0 && sol.MaximumPoint.Z > m.CutZ + 1.0) {{ ok = true; break; }}
+                        cp.Delete();
+                    }}
+                    if (!ok) throw new Exception("Cut at Z=" + m.CutZ + " failed: " + m.Id);
+                }}
             }}
             model.CommitChanges();
         }} catch {{
@@ -140,9 +156,9 @@ def main():
     rows = []
     for m in members:
         (x1, y1, z1), (x2, y2, z2) = m["ref_start"], m["ref_end"]
-        rows.append("        new M { Id=%s, Mark=%s, Type=%s, Profile=%s, Material=%s, Web=%s, X1=%.1f, Y1=%.1f, Z1=%.1f, X2=%.1f, Y2=%.1f, Z2=%.1f },"
+        rows.append("        new M { Id=%s, Mark=%s, Type=%s, Profile=%s, Material=%s, Web=%s, X1=%.1f, Y1=%.1f, Z1=%.1f, X2=%.1f, Y2=%.1f, Z2=%.1f, CutZ=%s },"
                     % (cs(m["id"]), cs(m["mark"]), cs(m["type"]), cs(catalog_name(m["profile"])), cs(m["material"]), cs(m.get("web") or ""),
-                       x1, y1, z1, x2, y2, z2))
+                       x1, y1, z1, x2, y2, z2, ("%.1f" % m["cut_below_z"]) if m.get("cut_below_z") is not None else "double.NaN"))
     cls = "".join(ch if ch.isalnum() else "_" for ch in a.batch)
     open(a.out, "w", encoding="utf-8").write(HEADER.format(batch=a.batch, cls=cls, n=len(members), rows="\n".join(rows), **gd))
     print(f"wrote {a.out}: {len(members)} members")

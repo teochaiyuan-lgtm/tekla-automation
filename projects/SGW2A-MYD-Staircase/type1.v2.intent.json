@@ -354,7 +354,7 @@
    "basis": "ST1C: left B3 at landing 4 +22.627"
   },
   {
-   "mark": "B1",
+   "mark": "B1a",
    "type": "beam",
    "from": [
     "xC2",
@@ -365,8 +365,7 @@
     "yF"
    ],
    "tos": "TOS_L5",
-   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear",
-   "issue": "ST1D labels this B1a (UC152x152x37); confirm B1 or B1a"
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
   },
   {
    "mark": "PC2",
@@ -593,7 +592,8 @@
     3385.0,
     16280
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_level": 14300
   },
   {
    "mark": "PC2",
@@ -608,7 +608,8 @@
     4680.0,
     16280
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_level": 14300
   },
   {
    "mark": "PC2",

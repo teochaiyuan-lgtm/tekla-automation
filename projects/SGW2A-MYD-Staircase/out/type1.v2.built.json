@@ -603,9 +603,9 @@
   {
    "id": "ST1-MYD4-021",
    "instance": "ST1-MYD4",
-   "mark": "B1",
+   "mark": "B1a",
    "type": "beam",
-   "profile": "UC152*152*23",
+   "profile": "UC152*152*37",
    "material": "S355",
    "ref_start": [
     27745,
@@ -620,15 +620,15 @@
    "cl_start": [
     27745,
     19074,
-    9283.8
+    9279.1
    ],
    "cl_end": [
     28945,
     19074,
-    9283.8
+    9279.1
    ],
    "web": null,
-   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear"
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
   },
   {
    "id": "ST1-MYD4-022",
@@ -1078,7 +1078,8 @@
     1872.813384285932
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST1-MYD4-037",
@@ -1108,7 +1109,8 @@
     1872.813384285932
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST1-MYD4-038",
@@ -2853,9 +2855,9 @@
   {
    "id": "ST1-MYD8-021",
    "instance": "ST1-MYD8",
-   "mark": "B1",
+   "mark": "B1a",
    "type": "beam",
-   "profile": "UC152*152*23",
+   "profile": "UC152*152*37",
    "material": "S355",
    "ref_start": [
     64345,
@@ -2870,15 +2872,15 @@
    "cl_start": [
     64345,
     19074,
-    9283.8
+    9279.1
    ],
    "cl_end": [
     65545,
     19074,
-    9283.8
+    9279.1
    ],
    "web": null,
-   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear"
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
   },
   {
    "id": "ST1-MYD8-022",
@@ -3328,7 +3330,8 @@
     1872.813384285932
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST1-MYD8-037",
@@ -3358,7 +3361,8 @@
     1872.813384285932
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST1-MYD8-038",
@@ -5103,9 +5107,9 @@
   {
    "id": "ST1-MYD12-021",
    "instance": "ST1-MYD12",
-   "mark": "B1",
+   "mark": "B1a",
    "type": "beam",
-   "profile": "UC152*152*23",
+   "profile": "UC152*152*37",
    "material": "S355",
    "ref_start": [
     100945,
@@ -5120,15 +5124,15 @@
    "cl_start": [
     100945,
     19074,
-    9283.8
+    9279.1
    ],
    "cl_end": [
     102145,
     19074,
-    9283.8
+    9279.1
    ],
    "web": null,
-   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear"
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
   },
   {
    "id": "ST1-MYD12-022",
@@ -5578,7 +5582,8 @@
     1872.813384285932
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST1-MYD12-037",
@@ -5608,7 +5613,8 @@
     1872.813384285932
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST1-MYD12-038",
@@ -6755,11 +6761,6 @@
   {
    "mark": "B2",
    "issue": "Drawing label 'UC 245x254x89 kg/m' is not a real section; assumed UC254*254*89. Confirm with engineer."
-  },
-  {
-   "mark": "B1",
-   "member": 21,
-   "issue": "ST1D labels this B1a (UC152x152x37); confirm B1 or B1a"
   }
  ]
 }

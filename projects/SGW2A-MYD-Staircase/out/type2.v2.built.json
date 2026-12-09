@@ -27,8 +27,8 @@
     4313,
     7010
    ],
-   "web": "X",
-   "basis": "ST2B"
+   "web": "Y",
+   "basis": "ST2B; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "id": "ST2-B63-002",
@@ -57,8 +57,8 @@
     4313,
     7010
    ],
-   "web": "X",
-   "basis": "ST2B"
+   "web": "Y",
+   "basis": "ST2B; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "id": "ST2-B63-003",
@@ -87,8 +87,8 @@
     10463,
     9360
    ],
-   "web": "X",
-   "basis": "ST2A"
+   "web": "Y",
+   "basis": "ST2A; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "id": "ST2-B63-004",
@@ -117,8 +117,8 @@
     10463,
     9360
    ],
-   "web": "X",
-   "basis": "ST2A"
+   "web": "Y",
+   "basis": "ST2A; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "id": "ST2-B63-005",
@@ -147,8 +147,8 @@
     5529,
     7010
    ],
-   "web": "X",
-   "basis": "Plan 2325 C2 L2-L3; TC convention: on landing-3 extension inner PC2 line (edge+91)"
+   "web": "Y",
+   "basis": "Plan 2325 C2 L2-L3; TC convention: on landing-3 extension inner PC2 line (edge+91); engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "id": "ST2-B63-006",
@@ -177,8 +177,8 @@
     9263,
     9360
    ],
-   "web": "X",
-   "basis": "Plan 2325 C2 L3-L4; TC convention: edge-75"
+   "web": "Y",
+   "basis": "Plan 2325 C2 L3-L4; TC convention: edge-75; engineer ruling M1: depth along Y per R03 base plate 295(X)x395(Y) and IFC anchor bolt pattern"
   },
   {
    "id": "ST2-B63-007",
@@ -213,9 +213,9 @@
   {
    "id": "ST2-B63-008",
    "instance": "ST2-B63",
-   "mark": "B2",
+   "mark": "B3",
    "type": "beam",
-   "profile": "UC254*254*89",
+   "profile": "UB356*171*45",
    "material": "S355",
    "ref_start": [
     136726,
@@ -230,15 +230,15 @@
    "cl_start": [
     136726,
     4313,
-    4529.85
+    4484.3
    ],
    "cl_end": [
     136726,
     10463,
-    4529.85
+    4484.3
    ],
    "web": null,
-   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
+   "basis": "R04 ST2B/ST2C/ST2D label B3 at +18.960 (matches TC model); engineer D2 reversed 2026-12-09"
   },
   {
    "id": "ST2-B63-009",
@@ -303,9 +303,9 @@
   {
    "id": "ST2-B63-011",
    "instance": "ST2-B63",
-   "mark": "B2",
+   "mark": "B3",
    "type": "beam",
-   "profile": "UC254*254*89",
+   "profile": "UB356*171*45",
    "material": "S355",
    "ref_start": [
     139881,
@@ -320,15 +320,15 @@
    "cl_start": [
     139881,
     4313,
-    4529.85
+    4484.3
    ],
    "cl_end": [
     139881,
     10463,
-    4529.85
+    4484.3
    ],
    "web": null,
-   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
+   "basis": "R04 ST2B/ST2C/ST2D label B3 at +18.960 (matches TC model); engineer D2 reversed 2026-12-09"
   },
   {
    "id": "ST2-B63-012",
@@ -1078,7 +1078,8 @@
     2244.317858181721
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST2-B63-037",
@@ -1108,7 +1109,8 @@
     2244.317858181721
    ],
    "web": null,
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275"
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "cut_below_z": 0
   },
   {
    "id": "ST2-B63-038",

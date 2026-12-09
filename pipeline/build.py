@@ -66,6 +66,8 @@ def build(intent, grid):
             rec = dict(id=f"{inst['id']}-{i+1:03d}", instance=inst["id"], mark=m["mark"], type=m["type"],
                        profile=prof, material=grade, ref_start=a, ref_end=b, cl_start=cla, cl_end=clb,
                        web=m.get("web"), basis=m.get("basis"))
+            if m.get("cut_below_level") is not None:
+                rec["cut_below_z"] = Z(m["cut_below_level"])  # remove any steel below this model Z
             out.append(rec)
             if m["type"] == "inclined":
                 rec["type"] = "beam"
