@@ -1,0 +1,1273 @@
+{
+ "_comment": "Type 2 v2: drawing read + TC stair rules (pipeline/stair_rules.py) learned from the SGW2A V0.3 model. Not blind.",
+ "source": {
+  "drawing_set": "SGW-MYD Staircase-FULLSET-R03_260610-Ang.pdf",
+  "sheets": [
+   "SGW-103-S-SPD-MYD-2325",
+   "SGW-103-S-SPD-MYD-3453",
+   "SGW-103-S-SPD-MYD-3454"
+  ]
+ },
+ "member_list": {
+  "C1": {
+   "label": "UB 356x254x91 kg/m",
+   "grade": "S355"
+  },
+  "C2": {
+   "label": "UB 203x102x23 kg/m",
+   "grade": "S355"
+  },
+  "PC2": {
+   "label": "TFC 250x90x34.6 kg/m",
+   "grade": "S275"
+  },
+  "L1": {
+   "label": "ANGLE 100x100x10mmTHK",
+   "grade": "S275"
+  },
+  "B1": {
+   "label": "UC 152x152x23 kg/m",
+   "grade": "S355"
+  },
+  "B1a": {
+   "label": "UC 152x152x37 kg/m",
+   "grade": "S355"
+  },
+  "B2": {
+   "label": "UC 245x254x89 kg/m",
+   "grade": "S355"
+  },
+  "B3": {
+   "label": "UB 356x171x45 kg/m",
+   "grade": "S355"
+  },
+  "B4": {
+   "label": "UB 203x102x23 kg/m",
+   "grade": "S355"
+  }
+ },
+ "levels": {
+  "SFL": 14300,
+  "TOS_L1": 16611,
+  "TOS_L2": 18960,
+  "TOS_L3": 21310,
+  "TOS_L3_EXT": 21318,
+  "TOS_L4": 23660,
+  "TOS_L4_EXT": 23668
+ },
+ "local_lines": {},
+ "instances": [
+  {
+   "id": "ST2-B63",
+   "grid_x": "B-63",
+   "grid_y": "MYD-B"
+  }
+ ],
+ "members": [
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    1626,
+    -1470
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L3",
+   "web": "X",
+   "basis": "ST2B"
+  },
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    4781,
+    -1470
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L3",
+   "web": "X",
+   "basis": "ST2B"
+  },
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    1626,
+    4680
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L4",
+   "web": "X",
+   "basis": "ST2A"
+  },
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    4781,
+    4680
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L4",
+   "web": "X",
+   "basis": "ST2A"
+  },
+  {
+   "mark": "C2",
+   "type": "column",
+   "at": [
+    1626,
+    -254
+   ],
+   "bottom": "TOS_L2",
+   "top": "TOS_L3",
+   "web": "X",
+   "basis": "Plan 2325 C2 L2-L3; TC convention: on landing-3 extension inner PC2 line (edge+91)"
+  },
+  {
+   "mark": "C2",
+   "type": "column",
+   "at": [
+    1626,
+    3480
+   ],
+   "bottom": "TOS_L3",
+   "top": "TOS_L4",
+   "web": "X",
+   "basis": "Plan 2325 C2 L3-L4; TC convention: edge-75"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2C/ST2D"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2C labels this B2; TC model uses B3 (UB356x171x45)",
+   "issue": "ST2C/ST2D label the +18.960 beam on the column lines B2, TC model used B3. Confirm."
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2C/ST2D"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    4781,
+    -1470
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2C/ST2D"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    4781,
+    -1470
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2C labels this B2; TC model uses B3 (UB356x171x45)",
+   "issue": "ST2C/ST2D label the +18.960 beam on the column lines B2, TC model used B3. Confirm."
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    4781,
+    -1470
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2C/ST2D"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    1626,
+    4680
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2A"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    4754
+   ],
+   "to": [
+    4781,
+    4754
+   ],
+   "tos": "TOS_L2",
+   "basis": "Plan L2 B3 back edge; TC convention: landing-edge B3 offset 74 outward from column row"
+  },
+  {
+   "mark": "B4",
+   "type": "beam",
+   "from": [
+    1626,
+    4680
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2A"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1543
+   ],
+   "to": [
+    4781,
+    -1543
+   ],
+   "tos": "TOS_L1",
+   "basis": "Plan L1 B3 front edge; offset 73 outward"
+  },
+  {
+   "mark": "B4",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    4781,
+    -1470
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2B"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1543
+   ],
+   "to": [
+    4781,
+    -1543
+   ],
+   "tos": "TOS_L3",
+   "basis": "Plan L3 B3 front edge; offset 73 outward"
+  },
+  {
+   "mark": "B1",
+   "type": "beam",
+   "from": [
+    1626,
+    3606
+   ],
+   "to": [
+    1626,
+    4493
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan L4 B1 between C2 and C1",
+   "issue": "TC model used UC152x152x30 here; drawing member list B1 = UC152x152x23. Confirm."
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1626,
+    4753
+   ],
+   "to": [
+    4781,
+    4753
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan L4 back-edge PC2 (75 past column row)"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1626,
+    3476
+   ],
+   "to": [
+    3224,
+    3476
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan L4 inner PC2, left part"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    400,
+    -1547
+   ],
+   "to": [
+    1626,
+    -1547
+   ],
+   "tos": "TOS_L3_EXT",
+   "basis": "Extension edge PC2, length 1226* from drawing (pending RFI)"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    400,
+    -252
+   ],
+   "to": [
+    1626,
+    -252
+   ],
+   "tos": "TOS_L3_EXT",
+   "basis": "Extension edge PC2, length 1226* from drawing (pending RFI)"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    570,
+    -1490
+   ],
+   "to": [
+    570,
+    -309
+   ],
+   "tos": "TOS_L3_EXT",
+   "basis": "Extension cross PC2"
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    -1589,
+    19910
+   ],
+   "to": [
+    588,
+    -1589,
+    21000
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    -1505,
+    19910
+   ],
+   "to": [
+    588,
+    -1505,
+    21000
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    -299.5,
+    19910
+   ],
+   "to": [
+    588,
+    -299.5,
+    21000
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    -215.5,
+    19910
+   ],
+   "to": [
+    588,
+    -215.5,
+    21000
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    3467
+   ],
+   "to": [
+    1626,
+    3467
+   ],
+   "tos": "TOS_L4_EXT",
+   "basis": "Extension edge PC2, length 1370* from drawing (pending RFI)"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    4753
+   ],
+   "to": [
+    1626,
+    4753
+   ],
+   "tos": "TOS_L4_EXT",
+   "basis": "Extension edge PC2, length 1370* from drawing (pending RFI)"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    426,
+    3524
+   ],
+   "to": [
+    426,
+    4696
+   ],
+   "tos": "TOS_L4_EXT",
+   "basis": "Extension cross PC2"
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    3425,
+    22260
+   ],
+   "to": [
+    444,
+    3425,
+    23350
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    3509,
+    22260
+   ],
+   "to": [
+    444,
+    3509,
+    23350
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    4711,
+    22260
+   ],
+   "to": [
+    444,
+    4711,
+    23350
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "L1",
+   "type": "inclined",
+   "from": [
+    1499,
+    4795,
+    22260
+   ],
+   "to": [
+    444,
+    4795,
+    23350
+   ],
+   "basis": "ST2A/ST2B: 2L100x100x10 cantilever brace to C1/C2 web",
+   "points_are_centroid": true
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    1826.5,
+    3541.956614206721,
+    14482.0
+   ],
+   "to": [
+    1826.5,
+    -10,
+    16651
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3121.5,
+    3541.956614206721,
+    14482.0
+   ],
+   "to": [
+    3121.5,
+    -10,
+    16651
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "points_are_centroid": true,
+   "from": [
+    3286.5,
+    -78,
+    16370
+   ],
+   "to": [
+    3286.5,
+    -337,
+    16831
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer knee at foot of F2"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3286.5,
+    -280,
+    16863.636363636364
+   ],
+   "to": [
+    3286.5,
+    3220,
+    19000
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 335 back from landing edge, slope 167.85714285714286/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "points_are_centroid": true,
+   "from": [
+    4581.5,
+    -78,
+    16370
+   ],
+   "to": [
+    4581.5,
+    -337,
+    16831
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer knee at foot of F2"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    4581.5,
+    -280,
+    16863.636363636364
+   ],
+   "to": [
+    4581.5,
+    3220,
+    19000
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 335 back from landing edge, slope 167.85714285714286/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "points_are_centroid": true,
+   "from": [
+    1826.5,
+    3288,
+    18719
+   ],
+   "to": [
+    1826.5,
+    3547,
+    19180
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer knee at foot of F3"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    1826.5,
+    3490,
+    19213.636363636364
+   ],
+   "to": [
+    1826.5,
+    -10,
+    21350
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 335 back from landing edge, slope 167.85714285714286/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "points_are_centroid": true,
+   "from": [
+    3121.5,
+    3288,
+    18719
+   ],
+   "to": [
+    3121.5,
+    3547,
+    19180
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer knee at foot of F3"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3121.5,
+    3490,
+    19213.636363636364
+   ],
+   "to": [
+    3121.5,
+    -10,
+    21350
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 335 back from landing edge, slope 167.85714285714286/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "points_are_centroid": true,
+   "from": [
+    3286.5,
+    -78,
+    21069
+   ],
+   "to": [
+    3286.5,
+    -337,
+    21530
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer knee at foot of F4"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3286.5,
+    -280,
+    21563.636363636364
+   ],
+   "to": [
+    3286.5,
+    3220,
+    23700
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 335 back from landing edge, slope 167.85714285714286/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "points_are_centroid": true,
+   "from": [
+    4581.5,
+    -78,
+    21069
+   ],
+   "to": [
+    4581.5,
+    -337,
+    21530
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer knee at foot of F4"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    4581.5,
+    -280,
+    21563.636363636364
+   ],
+   "to": [
+    4581.5,
+    3220,
+    23700
+   ],
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 335 back from landing edge, slope 167.85714285714286/275"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1826.5,
+    -1450
+   ],
+   "to": [
+    1826.5,
+    56
+   ],
+   "tos": 16611,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3121.5,
+    -1450
+   ],
+   "to": [
+    3121.5,
+    56
+   ],
+   "tos": 16611,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1884,
+    -536
+   ],
+   "to": [
+    3064,
+    -536
+   ],
+   "tos": 16611,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100x10",
+   "from": [
+    1884,
+    -149
+   ],
+   "to": [
+    3064,
+    -149
+   ],
+   "tos": 16625,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3286.5,
+    -1450
+   ],
+   "to": [
+    3286.5,
+    -95
+   ],
+   "tos": 16611,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    4581.5,
+    -1450
+   ],
+   "to": [
+    4581.5,
+    -95
+   ],
+   "tos": 16611,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3344,
+    -536
+   ],
+   "to": [
+    4524,
+    -536
+   ],
+   "tos": 16611,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1826.5,
+    4661
+   ],
+   "to": [
+    1826.5,
+    3305
+   ],
+   "tos": 18960,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3121.5,
+    4661
+   ],
+   "to": [
+    3121.5,
+    3305
+   ],
+   "tos": 18960,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1884,
+    3746
+   ],
+   "to": [
+    3064,
+    3746
+   ],
+   "tos": 18960,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3286.5,
+    4661
+   ],
+   "to": [
+    3286.5,
+    3154
+   ],
+   "tos": 18960,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    4581.5,
+    4661
+   ],
+   "to": [
+    4581.5,
+    3154
+   ],
+   "tos": 18960,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3344,
+    3746
+   ],
+   "to": [
+    4524,
+    3746
+   ],
+   "tos": 18960,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100x10",
+   "from": [
+    3344,
+    3359
+   ],
+   "to": [
+    4524,
+    3359
+   ],
+   "tos": 18974,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1826.5,
+    -1450
+   ],
+   "to": [
+    1826.5,
+    56
+   ],
+   "tos": 21310,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3121.5,
+    -1450
+   ],
+   "to": [
+    3121.5,
+    56
+   ],
+   "tos": 21310,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1884,
+    -536
+   ],
+   "to": [
+    3064,
+    -536
+   ],
+   "tos": 21310,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100x10",
+   "from": [
+    1884,
+    -149
+   ],
+   "to": [
+    3064,
+    -149
+   ],
+   "tos": 21324,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3286.5,
+    -1450
+   ],
+   "to": [
+    3286.5,
+    -95
+   ],
+   "tos": 21310,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    4581.5,
+    -1450
+   ],
+   "to": [
+    4581.5,
+    -95
+   ],
+   "tos": 21310,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3344,
+    -536
+   ],
+   "to": [
+    4524,
+    -536
+   ],
+   "tos": 21310,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3286.5,
+    4660
+   ],
+   "to": [
+    3286.5,
+    3154
+   ],
+   "tos": 23660,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    4581.5,
+    4660
+   ],
+   "to": [
+    4581.5,
+    3154
+   ],
+   "tos": 23660,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3344,
+    3746
+   ],
+   "to": [
+    4524,
+    3746
+   ],
+   "tos": 23660,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100x10",
+   "from": [
+    3344,
+    3359
+   ],
+   "to": [
+    4524,
+    3359
+   ],
+   "tos": 23674,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  }
+ ],
+ "stair": {
+  "axis": "u=y",
+  "sfl": 14300,
+  "landings": [
+   {
+    "id": "L1",
+    "tos": 16611,
+    "tog": 16651,
+    "row": -1543,
+    "edge": -345,
+    "into_landing": -1,
+    "halves": [
+     {
+      "v": [
+       1874,
+       3074
+      ],
+      "flight_ends_here": true
+     },
+     {
+      "v": [
+       3334,
+       4534
+      ]
+     }
+    ]
+   },
+   {
+    "id": "L2",
+    "tos": 18960,
+    "tog": 19000,
+    "row": 4754,
+    "edge": 3555,
+    "into_landing": 1,
+    "halves": [
+     {
+      "v": [
+       1874,
+       3074
+      ]
+     },
+     {
+      "v": [
+       3334,
+       4534
+      ],
+      "flight_ends_here": true
+     }
+    ]
+   },
+   {
+    "id": "L3",
+    "tos": 21310,
+    "tog": 21350,
+    "row": -1543,
+    "edge": -345,
+    "into_landing": -1,
+    "halves": [
+     {
+      "v": [
+       1874,
+       3074
+      ],
+      "flight_ends_here": true
+     },
+     {
+      "v": [
+       3334,
+       4534
+      ]
+     }
+    ]
+   },
+   {
+    "id": "L4",
+    "tos": 23660,
+    "tog": 23700,
+    "row": 4753,
+    "edge": 3555,
+    "into_landing": 1,
+    "halves": [
+     {
+      "v": [
+       3334,
+       4534
+      ],
+      "flight_ends_here": true
+     }
+    ]
+   }
+  ],
+  "flights": [
+   {
+    "id": "F1",
+    "half": [
+     1874,
+     3074
+    ],
+    "lower": null,
+    "upper": "L1",
+    "rise": 167.92857142857142,
+    "going": 275
+   },
+   {
+    "id": "F2",
+    "half": [
+     3334,
+     4534
+    ],
+    "lower": "L1",
+    "upper": "L2",
+    "rise": 167.85714285714286,
+    "going": 275
+   },
+   {
+    "id": "F3",
+    "half": [
+     1874,
+     3074
+    ],
+    "lower": "L2",
+    "upper": "L3",
+    "rise": 167.85714285714286,
+    "going": 275
+   },
+   {
+    "id": "F4",
+    "half": [
+     3334,
+     4534
+    ],
+    "lower": "L3",
+    "upper": "L4",
+    "rise": 167.85714285714286,
+    "going": 275
+   }
+  ]
+ }
+}

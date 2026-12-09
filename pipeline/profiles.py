@@ -14,6 +14,8 @@ CATALOG = {
     "UC152*152*23": (152.4, 152.2),
     "C-250X90X9X13": (250.0, 90.0),
     "L100*100*10": (100.0, 100.0),
+    "L100x10": (100.0, 100.0),      # TC nosing angle profile name
+    "L75x6": (75.0, 75.0),
 }
 
 # Section series that exist; used to catch typos such as "UC 245x254x89"

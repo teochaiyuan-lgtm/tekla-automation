@@ -37,6 +37,8 @@ def build(intent, grid):
         ox, oy = xs[inst["grid_x"]], ys[inst["grid_y"]]
         for i, m in enumerate(intent["members"]):
             prof, grade = profiles[m["mark"]]
+            if m.get("profile"):
+                prof = m["profile"]
             h = CATALOG.get(prof, (0, 0))[0]
             if m["type"] == "column":
                 x, y = ox + L(m["at"][0]), oy + L(m["at"][1])
@@ -51,7 +53,11 @@ def build(intent, grid):
                 d = [b[i] - a[i] for i in range(3)]; ln = math.sqrt(sum(v * v for v in d)); u = [v / ln for v in d]
                 hz = math.sqrt(u[0] ** 2 + u[1] ** 2)
                 n = [-u[0] * u[2] / hz, -u[1] * u[2] / hz, hz]  # unit normal, upward, in vertical plane
-                cla = [a[i] - n[i] * h / 2 for i in range(3)]; clb = [b[i] - n[i] * h / 2 for i in range(3)]
+                if m.get("points_are_centroid"):
+                    cla, clb = a, b
+                    a = [cla[i] + n[i] * h / 2 for i in range(3)]; b = [clb[i] + n[i] * h / 2 for i in range(3)]
+                else:
+                    cla = [a[i] - n[i] * h / 2 for i in range(3)]; clb = [b[i] - n[i] * h / 2 for i in range(3)]
             else:
                 z = Z(m["tos"])
                 a = [ox + L(m["from"][0]), oy + L(m["from"][1]), z]
