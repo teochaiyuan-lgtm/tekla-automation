@@ -68,12 +68,13 @@ public class TcAutoBuild_{cls} {{
                 b.AssemblyNumber.Prefix = m.Mark; b.PartNumber.Prefix = "M";
                 if (m.Type == "column") {{
                     b.Position.Depth = Position.DepthEnum.MIDDLE; b.Position.Plane = Position.PlaneEnum.MIDDLE;
-                    // web along global X -> FRONT; along Y -> TOP. Verify on first run.
-                    b.Position.Rotation = m.Web == "Y" ? Position.RotationEnum.TOP : Position.RotationEnum.FRONT;
+                    // Verified in Tekla 2025 run v0 (2026-12-09): FRONT puts the web along global Y, TOP along X.
+                    b.Position.Rotation = m.Web == "Y" ? Position.RotationEnum.FRONT : Position.RotationEnum.TOP;
                 }} else {{
                     b.Position.Depth = Position.DepthEnum.BEHIND;  // reference line = top of steel
                     b.Position.Plane = Position.PlaneEnum.MIDDLE;
-                    b.Position.Rotation = Position.RotationEnum.FRONT;
+                    // Verified in run v0: FRONT lays a horizontal beam on its side; TOP keeps the web vertical.
+                    b.Position.Rotation = Position.RotationEnum.TOP;
                 }}
                 if (!b.Insert()) throw new Exception("Insert failed: " + m.Id);
                 b.SetUserProperty("comment", "TCAUTO:" + BATCH + ":" + m.Id);
