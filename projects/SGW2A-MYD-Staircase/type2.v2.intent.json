@@ -563,32 +563,32 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    1826.5,
+    1829,
     3541.956614206721,
     14482.0
    ],
    "to": [
-    1826.5,
+    1829,
     -10,
     16651
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling)",
    "cut_below_level": 14300
   },
   {
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    3121.5,
+    3119,
     3541.956614206721,
     14482.0
    ],
    "to": [
-    3121.5,
+    3119,
     -10,
     16651
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 335 back from landing edge, slope 167.92857142857142/275; trimmed at SFL +14.300 (engineer ruling)",
    "cut_below_level": 14300
   },
   {
@@ -596,12 +596,12 @@
    "type": "inclined",
    "points_are_centroid": true,
    "from": [
-    3286.5,
+    3289,
     -78,
     16370
    ],
    "to": [
-    3286.5,
+    3289,
     -337,
     16831
    ],
@@ -611,12 +611,12 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    3286.5,
+    3289,
     -280,
     16863.636363636364
    ],
    "to": [
-    3286.5,
+    3289,
     3220,
     19000
    ],
@@ -627,12 +627,12 @@
    "type": "inclined",
    "points_are_centroid": true,
    "from": [
-    4581.5,
+    4579,
     -78,
     16370
    ],
    "to": [
-    4581.5,
+    4579,
     -337,
     16831
    ],
@@ -642,12 +642,12 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    4581.5,
+    4579,
     -280,
     16863.636363636364
    ],
    "to": [
-    4581.5,
+    4579,
     3220,
     19000
    ],
@@ -658,12 +658,12 @@
    "type": "inclined",
    "points_are_centroid": true,
    "from": [
-    1826.5,
+    1829,
     3288,
     18719
    ],
    "to": [
-    1826.5,
+    1829,
     3547,
     19180
    ],
@@ -673,12 +673,12 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    1826.5,
+    1829,
     3490,
     19213.636363636364
    ],
    "to": [
-    1826.5,
+    1829,
     -10,
     21350
    ],
@@ -689,12 +689,12 @@
    "type": "inclined",
    "points_are_centroid": true,
    "from": [
-    3121.5,
+    3119,
     3288,
     18719
    ],
    "to": [
-    3121.5,
+    3119,
     3547,
     19180
    ],
@@ -704,12 +704,12 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    3121.5,
+    3119,
     3490,
     19213.636363636364
    ],
    "to": [
-    3121.5,
+    3119,
     -10,
     21350
    ],
@@ -720,12 +720,12 @@
    "type": "inclined",
    "points_are_centroid": true,
    "from": [
-    3286.5,
+    3289,
     -78,
     21069
    ],
    "to": [
-    3286.5,
+    3289,
     -337,
     21530
    ],
@@ -735,12 +735,12 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    3286.5,
+    3289,
     -280,
     21563.636363636364
    ],
    "to": [
-    3286.5,
+    3289,
     3220,
     23700
    ],
@@ -751,12 +751,12 @@
    "type": "inclined",
    "points_are_centroid": true,
    "from": [
-    4581.5,
+    4579,
     -78,
     21069
    ],
    "to": [
-    4581.5,
+    4579,
     -337,
     21530
    ],
@@ -766,12 +766,12 @@
    "mark": "PC2",
    "type": "inclined",
    "from": [
-    4581.5,
+    4579,
     -280,
     21563.636363636364
    ],
    "to": [
-    4581.5,
+    4579,
     3220,
     23700
    ],
@@ -781,11 +781,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    1826.5,
+    1829,
     -1450
    ],
    "to": [
-    1826.5,
+    1829,
     56
    ],
    "tos": 16611,
@@ -795,11 +795,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3121.5,
+    3119,
     -1450
    ],
    "to": [
-    3121.5,
+    3119,
     56
    ],
    "tos": 16611,
@@ -838,11 +838,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3286.5,
+    3289,
     -1450
    ],
    "to": [
-    3286.5,
+    3289,
     -95
    ],
    "tos": 16611,
@@ -852,11 +852,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    4581.5,
+    4579,
     -1450
    ],
    "to": [
-    4581.5,
+    4579,
     -95
    ],
    "tos": 16611,
@@ -880,11 +880,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    1826.5,
+    1829,
     4661
    ],
    "to": [
-    1826.5,
+    1829,
     3305
    ],
    "tos": 18960,
@@ -894,11 +894,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3121.5,
+    3119,
     4661
    ],
    "to": [
-    3121.5,
+    3119,
     3305
    ],
    "tos": 18960,
@@ -922,11 +922,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3286.5,
+    3289,
     4661
    ],
    "to": [
-    3286.5,
+    3289,
     3154
    ],
    "tos": 18960,
@@ -936,11 +936,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    4581.5,
+    4579,
     4661
    ],
    "to": [
-    4581.5,
+    4579,
     3154
    ],
    "tos": 18960,
@@ -979,11 +979,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    1826.5,
+    1829,
     -1450
    ],
    "to": [
-    1826.5,
+    1829,
     56
    ],
    "tos": 21310,
@@ -993,11 +993,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3121.5,
+    3119,
     -1450
    ],
    "to": [
-    3121.5,
+    3119,
     56
    ],
    "tos": 21310,
@@ -1036,11 +1036,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3286.5,
+    3289,
     -1450
    ],
    "to": [
-    3286.5,
+    3289,
     -95
    ],
    "tos": 21310,
@@ -1050,11 +1050,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    4581.5,
+    4579,
     -1450
    ],
    "to": [
-    4581.5,
+    4579,
     -95
    ],
    "tos": 21310,
@@ -1078,11 +1078,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3286.5,
+    3289,
     4660
    ],
    "to": [
-    3286.5,
+    3289,
     3154
    ],
    "tos": 23660,
@@ -1092,11 +1092,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    4581.5,
+    4579,
     4660
    ],
    "to": [
-    4581.5,
+    4579,
     3154
    ],
    "tos": 23660,
@@ -1268,6 +1268,12 @@
     "rise": 167.85714285714286,
     "going": 275
    }
-  ]
+  ],
+  "rules": {
+   "stringer_offset_from_tread_edge": 45
+  },
+  "rules_basis": {
+   "stringer_offset_from_tread_edge": "R04 QC round 2 + engineer ruling 2026-12-09"
+  }
  }
 }

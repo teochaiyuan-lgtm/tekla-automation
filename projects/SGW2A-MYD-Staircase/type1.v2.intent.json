@@ -584,15 +584,15 @@
    "type": "inclined",
    "from": [
     415.33333333333303,
-    3385.0,
+    3387.5,
     14482.0
    ],
    "to": [
     3412,
-    3385.0,
+    3387.5,
     16280
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
    "cut_below_level": 14300
   },
   {
@@ -600,15 +600,15 @@
    "type": "inclined",
    "from": [
     415.33333333333303,
-    4680.0,
+    4677.5,
     14482.0
    ],
    "to": [
     3412,
-    4680.0,
+    4677.5,
     16280
    ],
-   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling: no steel below slab)",
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
    "cut_below_level": 14300
   },
   {
@@ -616,12 +616,12 @@
    "type": "inclined",
    "from": [
     3380,
-    1925.0,
+    1927.5,
     16338.8
    ],
    "to": [
     -122,
-    1925.0,
+    1927.5,
     18440
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
@@ -631,12 +631,12 @@
    "type": "inclined",
    "from": [
     3380,
-    3220.0,
+    3217.5,
     16338.8
    ],
    "to": [
     -122,
-    3220.0,
+    3217.5,
     18440
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
@@ -646,12 +646,12 @@
    "type": "inclined",
    "from": [
     -90,
-    3385.0,
+    3387.5,
     18498.8
    ],
    "to": [
     3412,
-    3385.0,
+    3387.5,
     20600
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
@@ -661,12 +661,12 @@
    "type": "inclined",
    "from": [
     -90,
-    4680.0,
+    4677.5,
     18498.8
    ],
    "to": [
     3412,
-    4680.0,
+    4677.5,
     20600
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
@@ -676,12 +676,12 @@
    "type": "inclined",
    "from": [
     3380,
-    1925.0,
+    1927.5,
     20659.18666666667
    ],
    "to": [
     -122,
-    1925.0,
+    1927.5,
     22667
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
@@ -691,12 +691,12 @@
    "type": "inclined",
    "from": [
     3380,
-    3220.0,
+    3217.5,
     20659.18666666667
    ],
    "to": [
     -122,
-    3220.0,
+    3217.5,
     22667
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
@@ -706,12 +706,12 @@
    "type": "inclined",
    "from": [
     -90,
-    3385.0,
+    3387.5,
     22724.18666666667
    ],
    "to": [
     1612,
-    3385.0,
+    3387.5,
     23700
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
@@ -721,12 +721,12 @@
    "type": "inclined",
    "from": [
     -90,
-    4680.0,
+    4677.5,
     22724.18666666667
    ],
    "to": [
     1612,
-    4680.0,
+    4677.5,
     23700
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
@@ -736,11 +736,11 @@
    "type": "beam",
    "from": [
     4552,
-    1925.0
+    1927.5
    ],
    "to": [
     3479,
-    1925.0
+    1927.5
    ],
    "tos": 16240,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
@@ -750,11 +750,11 @@
    "type": "beam",
    "from": [
     4552,
-    3220.0
+    3217.5
    ],
    "to": [
     3479,
-    3220.0
+    3217.5
    ],
    "tos": 16240,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
@@ -763,11 +763,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3555,
+    3565,
     1982.5
    ],
    "to": [
-    3555,
+    3565,
     3162.5
    ],
    "tos": 16240,
@@ -778,11 +778,11 @@
    "type": "beam",
    "profile": "L100*100*10",
    "from": [
-    3258,
+    3245,
     1982.5
    ],
    "to": [
-    3258,
+    3245,
     3162.5
    ],
    "tos": 16254,
@@ -793,11 +793,11 @@
    "type": "beam",
    "from": [
     4552,
-    3385.0
+    3387.5
    ],
    "to": [
     3343,
-    3385.0
+    3387.5
    ],
    "tos": 16240,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
@@ -807,11 +807,11 @@
    "type": "beam",
    "from": [
     4552,
-    4680.0
+    4677.5
    ],
    "to": [
     3343,
-    4680.0
+    4677.5
    ],
    "tos": 16240,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
@@ -820,11 +820,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3555,
+    3565,
     3442.5
    ],
    "to": [
-    3555,
+    3565,
     4622.5
    ],
    "tos": 16240,
@@ -835,11 +835,11 @@
    "type": "beam",
    "from": [
     -1262,
-    1925.0
+    1927.5
    ],
    "to": [
     -53,
-    1925.0
+    1927.5
    ],
    "tos": 18400,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
@@ -849,11 +849,11 @@
    "type": "beam",
    "from": [
     -1262,
-    3220.0
+    3217.5
    ],
    "to": [
     -53,
-    3220.0
+    3217.5
    ],
    "tos": 18400,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
@@ -862,11 +862,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -265,
+    -275,
     1982.5
    ],
    "to": [
-    -265,
+    -275,
     3162.5
    ],
    "tos": 18400,
@@ -877,11 +877,11 @@
    "type": "beam",
    "from": [
     -1262,
-    3385.0
+    3387.5
    ],
    "to": [
     -189,
-    3385.0
+    3387.5
    ],
    "tos": 18400,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
@@ -891,11 +891,11 @@
    "type": "beam",
    "from": [
     -1262,
-    4680.0
+    4677.5
    ],
    "to": [
     -189,
-    4680.0
+    4677.5
    ],
    "tos": 18400,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
@@ -904,11 +904,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -265,
+    -275,
     3442.5
    ],
    "to": [
-    -265,
+    -275,
     4622.5
    ],
    "tos": 18400,
@@ -919,11 +919,11 @@
    "type": "beam",
    "profile": "L100*100*10",
    "from": [
-    32,
+    45,
     3442.5
    ],
    "to": [
-    32,
+    45,
     4622.5
    ],
    "tos": 18414,
@@ -934,11 +934,11 @@
    "type": "beam",
    "from": [
     4552,
-    1925.0
+    1927.5
    ],
    "to": [
     3479,
-    1925.0
+    1927.5
    ],
    "tos": 20560,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
@@ -948,11 +948,11 @@
    "type": "beam",
    "from": [
     4552,
-    3220.0
+    3217.5
    ],
    "to": [
     3479,
-    3220.0
+    3217.5
    ],
    "tos": 20560,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
@@ -961,11 +961,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3555,
+    3565,
     1982.5
    ],
    "to": [
-    3555,
+    3565,
     3162.5
    ],
    "tos": 20560,
@@ -976,11 +976,11 @@
    "type": "beam",
    "profile": "L100*100*10",
    "from": [
-    3258,
+    3245,
     1982.5
    ],
    "to": [
-    3258,
+    3245,
     3162.5
    ],
    "tos": 20574,
@@ -991,11 +991,11 @@
    "type": "beam",
    "from": [
     4552,
-    3385.0
+    3387.5
    ],
    "to": [
     3343,
-    3385.0
+    3387.5
    ],
    "tos": 20560,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
@@ -1005,11 +1005,11 @@
    "type": "beam",
    "from": [
     4552,
-    4680.0
+    4677.5
    ],
    "to": [
     3343,
-    4680.0
+    4677.5
    ],
    "tos": 20560,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
@@ -1018,11 +1018,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3555,
+    3565,
     3442.5
    ],
    "to": [
-    3555,
+    3565,
     4622.5
    ],
    "tos": 20560,
@@ -1033,11 +1033,11 @@
    "type": "beam",
    "from": [
     -1262,
-    1925.0
+    1927.5
    ],
    "to": [
     -53,
-    1925.0
+    1927.5
    ],
    "tos": 22627,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
@@ -1047,11 +1047,11 @@
    "type": "beam",
    "from": [
     -1262,
-    3220.0
+    3217.5
    ],
    "to": [
     -53,
-    3220.0
+    3217.5
    ],
    "tos": 22627,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
@@ -1060,11 +1060,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -265,
+    -275,
     1982.5
    ],
    "to": [
-    -265,
+    -275,
     3162.5
    ],
    "tos": 22627,
@@ -1075,11 +1075,11 @@
    "type": "beam",
    "from": [
     -1262,
-    3385.0
+    3387.5
    ],
    "to": [
     -189,
-    3385.0
+    3387.5
    ],
    "tos": 22627,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
@@ -1089,11 +1089,11 @@
    "type": "beam",
    "from": [
     -1262,
-    4680.0
+    4677.5
    ],
    "to": [
     -189,
-    4680.0
+    4677.5
    ],
    "tos": 22627,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
@@ -1102,11 +1102,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -265,
+    -275,
     3442.5
    ],
    "to": [
-    -265,
+    -275,
     4622.5
    ],
    "tos": 22627,
@@ -1117,11 +1117,11 @@
    "type": "beam",
    "profile": "L100*100*10",
    "from": [
-    32,
+    45,
     3442.5
    ],
    "to": [
-    32,
+    45,
     4622.5
    ],
    "tos": 22641,
@@ -1132,11 +1132,11 @@
    "type": "beam",
    "from": [
     4552,
-    3385.0
+    3387.5
    ],
    "to": [
     1543,
-    3385.0
+    3387.5
    ],
    "tos": 23660,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
@@ -1146,11 +1146,11 @@
    "type": "beam",
    "from": [
     4552,
-    4680.0
+    4677.5
    ],
    "to": [
     1543,
-    4680.0
+    4677.5
    ],
    "tos": 23660,
    "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
@@ -1332,12 +1332,18 @@
    "stringer_top_at_upper_tog_back_from_edge": 33,
    "joist_end_past_edge_flight_side": 102,
    "joist_end_past_edge_other_side": -34,
-   "trimmer_from_edge_into_landing": 110,
-   "nosing_angle_from_edge_into_flight": 187,
+   "trimmer_from_edge_into_landing": 120,
+   "nosing_angle_from_edge_into_flight": 200,
    "knees": false,
    "nosing_profile": "L100*100*10",
    "trimmer_on_top_landing": false,
-   "nosing_at": "leaving"
+   "nosing_at": "leaving",
+   "stringer_offset_from_tread_edge": 45
+  },
+  "rules_basis": {
+   "stringer_offset_from_tread_edge": "R04 QC round 2 + engineer ruling 2026-12-09",
+   "nosing_angle_from_edge_into_flight": "R04 QC round 2 + engineer ruling 2026-12-09",
+   "trimmer_from_edge_into_landing": "R04 QC round 2 + engineer ruling 2026-12-09"
   }
  }
 }
