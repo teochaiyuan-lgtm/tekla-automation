@@ -51,3 +51,4 @@ Type 2 的盲考结果是 48.6%。v2 已经不是盲考：规则是从答案里�
 - M3: keep C2 at Y 9263 (TC). The DWG views contradict each other; logged only. M4: keep (rule R7: dimension text governs, and ≤3 mm geometry differences are not mismatches). M5: duplicate DWG line, one member.
 - Ground stringers (members 36/37 on both types): CutPlane at SFL +14.300 (`cut_below_level`). No steel below the slab; base plates come in step 3.
 - Macro: `out/TC_AUTO_SGW2A_ALL_V4.cs`, batch SGW2A-ALL-V4.
+- Update: teo confirmed that R04 is the officially issued revision, so D2 = B3 and M2 = B1a are final. **D4 final**: the RFI reply matches the drawing, so L3 = 1226 and L4 = 1370 are built as drawn and the HOLD is released. In QC round 2, check whether TC's ~1431 is just a different measuring basis before scoring it as a deviation.
