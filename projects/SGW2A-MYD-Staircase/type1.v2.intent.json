@@ -763,11 +763,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3565,
+    3555,
     1982.5
    ],
    "to": [
-    3565,
+    3555,
     3162.5
    ],
    "tos": 16240,
@@ -820,11 +820,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3565,
+    3555,
     3442.5
    ],
    "to": [
-    3565,
+    3555,
     4622.5
    ],
    "tos": 16240,
@@ -862,11 +862,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -275,
+    -265,
     1982.5
    ],
    "to": [
-    -275,
+    -265,
     3162.5
    ],
    "tos": 18400,
@@ -904,11 +904,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -275,
+    -265,
     3442.5
    ],
    "to": [
-    -275,
+    -265,
     4622.5
    ],
    "tos": 18400,
@@ -961,11 +961,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3565,
+    3555,
     1982.5
    ],
    "to": [
-    3565,
+    3555,
     3162.5
    ],
    "tos": 20560,
@@ -1018,11 +1018,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    3565,
+    3555,
     3442.5
    ],
    "to": [
-    3565,
+    3555,
     4622.5
    ],
    "tos": 20560,
@@ -1060,11 +1060,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -275,
+    -265,
     1982.5
    ],
    "to": [
-    -275,
+    -265,
     3162.5
    ],
    "tos": 22627,
@@ -1102,11 +1102,11 @@
    "mark": "PC2",
    "type": "beam",
    "from": [
-    -275,
+    -265,
     3442.5
    ],
    "to": [
-    -275,
+    -265,
     4622.5
    ],
    "tos": 22627,
@@ -1332,7 +1332,7 @@
    "stringer_top_at_upper_tog_back_from_edge": 33,
    "joist_end_past_edge_flight_side": 102,
    "joist_end_past_edge_other_side": -34,
-   "trimmer_from_edge_into_landing": 120,
+   "trimmer_from_edge_into_landing": 110,
    "nosing_angle_from_edge_into_flight": 200,
    "knees": false,
    "nosing_profile": "L100*100*10",
@@ -1343,7 +1343,7 @@
   "rules_basis": {
    "stringer_offset_from_tread_edge": "R04 QC round 2 + engineer ruling 2026-12-09",
    "nosing_angle_from_edge_into_flight": "R04 QC round 2 + engineer ruling 2026-12-09",
-   "trimmer_from_edge_into_landing": "R04 QC round 2 + engineer ruling 2026-12-09"
+   "trimmer_from_edge_into_landing": "kept TC 110 (outer face C2+155): R04 165 is to grating edge line, not steel (engineer 2026-12-09)"
   }
  }
 }

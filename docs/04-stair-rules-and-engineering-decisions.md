@@ -56,8 +56,8 @@ Type 2 的盲考结果是 48.6%。v2 已经不是盲考：规则是从答案里�
 ## QC round 2 rulings (R04), v5, 2026-12-09
 - P1: keep 1437. The 1500 is a CL-to-CL setting-out dimension (rule R10: compare setting-out points, not part lengths).
 - P2/G1: the R04 tread nosings lie on the Tekla stringer top line + constant within ±2 mm, and the risers are equal. So we keep the stringer end points; R04's stringer end set-out is the only thing that differs.
-- P3: R04 governs. The Type 1 L1 nosing angle sits 150 from C2 CL, so `nosing_angle_from_edge_into_flight` goes 187→200. The Type 1 trimmer outer face sits 165 from C2 CL, so `trimmer_from_edge_into_landing` goes 110→120. Note: in R04 the 165 runs to the grating edge line, and L3 reads 159.
-- P4: R04 governs on both types. Clear 1200 between stringer channels and an 80 gap between flights mean the channel inner face sits on the tread edge, so `stringer_offset_from_tread_edge` goes 47.5→45. Geometry only: Type 1 stringers still sit about 5.4 mm off R04 in absolute Y (Type 2 about 1 mm).
+- P3: R04 governs. The Type 1 L1 nosing angle sits 150 from C2 CL, so `nosing_angle_from_edge_into_flight` goes 187→200. The The 165 runs to the grating edge line, not to steel, and L3 reads 159, so the trimmer **stays at 110** (outer face at C2+155, as TC has it). New rule: only dimensions that reference steel drive steel positions; grating and finish lines don't. (v5 had 120; v6 reverts it.)
+- P4: R04 governs on both types. Clear 1200 between stringer channels and an 80 gap between flights mean the channel inner face sits on the tread edge, so `stringer_offset_from_tread_edge` goes 47.5→45. Geometry only: Type 1 stringers still sit about 5.4 mm off R04 in absolute Y (Type 2 about 1 mm). The flight group is already centred between the C1 lines (centre 3302.5 local), so re-centring doesn't remove the offset; logged as geometry-only.
 - G2: no detail dimensions the L1 landing angle height, so we keep +14 and log it. R04's only grating-angle note calls out L75x75x6.
 - TOS 23.668 is a typo; 23.660 governs (R9). D4: TC's 1431 is a TC error of about +61; we keep 1370.
-- Macro: `out/TC_AUTO_SGW2A_ALL_V5.cs`.
+- Macro: `out/TC_AUTO_SGW2A_ALL_V6.cs` (v5 with the trimmer reverted).
