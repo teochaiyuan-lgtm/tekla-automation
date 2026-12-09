@@ -593,7 +593,7 @@
     16280
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
-   "cut_below_level": 14300
+   "cut_below_level": 14340
   },
   {
    "mark": "PC2",
@@ -609,7 +609,7 @@
     16280
    ],
    "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
-   "cut_below_level": 14300
+   "cut_below_level": 14340
   },
   {
    "mark": "PC2",

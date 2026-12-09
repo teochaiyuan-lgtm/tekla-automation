@@ -14,3 +14,11 @@
 
 ## C2 columns
 - C2 sits on B2 (12 mm plate, 4-M20 8.8) and has no foundation base plate. Attribute file: `TC_SGW2A_BP_C2` (to do).
+
+## Engineer rulings on the warning batch (2026-12-09)
+- B3 → C1 web: Shear plate (146), fin plate 10×100×290, 4-M20 at 70. Bolts ≥40 from the free edge and from the B3 end. No cope (74.5 mm flange clearance).
+- PC2 → C1/C2 end plates: 280 high, 3 rows at 60, per R04 7a–9a.
+- Landing channel → inclined stringer: use the R04 detail if one exists. Otherwise a shop-welded fin plate on the stringer web, square to the channel, with 2-M20 to the channel web. The channel stays square-cut; no skewed or bent end plate.
+- C2 heads: never use a plate wider than the supporting flange, and don't use the 5.4 mm C2 web for bearing. B1a→C2 gets a 12 mm cap plate under B1a with 4-M16. B2→C2 is a bearing type (cap or base plate).
+- Stringer feet: 25 mm grout, PLT15 underside at SFL+25 (top +40). The stringer cut is at SFL+40 (`cut_below_level` 14340).
+- Tread cleats: PL6×75×200 S355, 2 per tread, 2 slots Ø14×35 (bolts by others), shop-welded to PC2.
