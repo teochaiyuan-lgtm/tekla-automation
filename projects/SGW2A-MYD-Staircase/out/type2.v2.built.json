@@ -213,9 +213,9 @@
   {
    "id": "ST2-B63-008",
    "instance": "ST2-B63",
-   "mark": "B3",
+   "mark": "B2",
    "type": "beam",
-   "profile": "UB356*171*45",
+   "profile": "UC254*254*89",
    "material": "S355",
    "ref_start": [
     136726,
@@ -230,15 +230,15 @@
    "cl_start": [
     136726,
     4313,
-    4484.3
+    4529.85
    ],
    "cl_end": [
     136726,
     10463,
-    4484.3
+    4529.85
    ],
    "web": null,
-   "basis": "ST2C labels this B2; TC model uses B3 (UB356x171x45)"
+   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
   },
   {
    "id": "ST2-B63-009",
@@ -303,9 +303,9 @@
   {
    "id": "ST2-B63-011",
    "instance": "ST2-B63",
-   "mark": "B3",
+   "mark": "B2",
    "type": "beam",
-   "profile": "UB356*171*45",
+   "profile": "UC254*254*89",
    "material": "S355",
    "ref_start": [
     139881,
@@ -320,15 +320,15 @@
    "cl_start": [
     139881,
     4313,
-    4484.3
+    4529.85
    ],
    "cl_end": [
     139881,
     10463,
-    4484.3
+    4529.85
    ],
    "web": null,
-   "basis": "ST2C labels this B2; TC model uses B3 (UB356x171x45)"
+   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
   },
   {
    "id": "ST2-B63-012",
@@ -2225,16 +2225,6 @@
   {
    "mark": "B2",
    "issue": "Drawing label 'UC 245x254x89 kg/m' is not a real section; assumed UC254*254*89. Confirm with engineer."
-  },
-  {
-   "mark": "B3",
-   "member": 8,
-   "issue": "ST2C/ST2D label the +18.960 beam on the column lines B2, TC model used B3. Confirm."
-  },
-  {
-   "mark": "B3",
-   "member": 11,
-   "issue": "ST2C/ST2D label the +18.960 beam on the column lines B2, TC model used B3. Confirm."
   },
   {
    "mark": "B1",

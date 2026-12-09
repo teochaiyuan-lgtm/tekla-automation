@@ -151,7 +151,7 @@
    "basis": "ST2C/ST2D"
   },
   {
-   "mark": "B3",
+   "mark": "B2",
    "type": "beam",
    "from": [
     1626,
@@ -162,8 +162,7 @@
     4680
    ],
    "tos": "TOS_L2",
-   "basis": "ST2C labels this B2; TC model uses B3 (UB356x171x45)",
-   "issue": "ST2C/ST2D label the +18.960 beam on the column lines B2, TC model used B3. Confirm."
+   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
   },
   {
    "mark": "B3",
@@ -194,7 +193,7 @@
    "basis": "ST2C/ST2D"
   },
   {
-   "mark": "B3",
+   "mark": "B2",
    "type": "beam",
    "from": [
     4781,
@@ -205,8 +204,7 @@
     4680
    ],
    "tos": "TOS_L2",
-   "basis": "ST2C labels this B2; TC model uses B3 (UB356x171x45)",
-   "issue": "ST2C/ST2D label the +18.960 beam on the column lines B2, TC model used B3. Confirm."
+   "basis": "ST2C/ST2D label B2; engineer ruling D2 2026-12-09: follow drawing (TC model B3 = known TC deviation)"
   },
   {
    "mark": "B3",

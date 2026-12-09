@@ -33,3 +33,12 @@ Type 2 的盲考结果是 48.6%。v2 已经不是盲考：规则是从答案里�
 - 柱 UB356x254x91 是 TC 的自定义截面（h 352.8，b 253.9，tw 9.52，tf 16.3），不是 BS4 截面。新模型必须带 SGW2A 的 profdb.bin。
 - Type 2 平台 L4 后边的 PC2 在柱排外 73 mm，和 C1 翼缘（宽 254，单侧 127）会重叠约 54 mm。TC 模型也是这样建的，节点处要切角或加垫板。第 3 步做节点时处理。
 - 还没做：踏步、L75x6 格栅角码、PLT10x70 挡板、柱脚板、所有螺栓和节点。这些都是第 3 步的内容。
+
+## Engineer rulings 2026-12-09 (senior engineer thread; tracker tab 工程决策)
+- D1: UC254x254x89. Closed, not a major change.
+- D2: **Changed. Follow the drawing.** The two 5767 beams along Y at +18.960 on Type 2 are B2 (UC254x254x89), not B3. The section depth scales to about 257 mm, and the landing 2/3 plan labels them B2. B3 would have about 37% less Wpl (775 vs 1224 cm3), and there is no RFI on record. In the benchmark this counts as a known TC deviation and is excluded from the score. Sent to teo as a major decision. If teo shows a client approval for B3, revert. `type2.v2.intent.json` has been updated.
+- D3: Keep the drawing's B1 = UC152x152x23 S355. There is no x30 in the R02/R03 lists. Known TC deviation, excluded from the score.
+- D7 (new): The Type 1 B1 from TC Addendum 1 (889 mm) is S275 in the TC model, but the drawing says S355. Follow the drawing (the intent already uses S355). Excluded from the score.
+- D4: RFI open. Build per drawing (1226/1370), flag the members HOLD (no drawing release), and score them as "RFI open".
+- D6: Normalise every nosing angle to L100*100*10 (the catalog alias is in `profiles.py`).
+- Pending: R04 DWG (6.2 folder, 2026-07-27, no PDF). If R04 changes B2 to B3 or x23 to x30, the rulings are reversed.
