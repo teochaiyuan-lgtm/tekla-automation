@@ -39,6 +39,8 @@ public class TcAutoBuild_{cls} {{
         catch (Exception ex) {{ MessageBox.Show(ex.Message, "TC auto build failed"); }}
     }}
 
+    static string Norm(string s) {{ return string.Join(" ", (s ?? "").Split(new[] {{ ' ', '\t' }}, StringSplitOptions.RemoveEmptyEntries)); }}
+
     public static string Build(bool ask) {{
         var model = new Model();
         if (!model.GetConnectionStatus()) throw new Exception("No Tekla model connected.");
@@ -65,12 +67,15 @@ public class TcAutoBuild_{cls} {{
         if (GRID_NAME.Length > 0) {{
             bool exists = false;
             var gi = model.GetModelObjectSelector().GetAllObjectsWithType(ModelObject.ModelObjectEnum.GRID);
-            while (gi.MoveNext()) {{ var g0 = gi.Current as Grid; if (g0 != null && g0.Name == GRID_NAME) exists = true; }}
+            // Tekla does not keep Grid.Name, so match on labels and origin instead
+            while (gi.MoveNext()) {{ var g0 = gi.Current as Grid;
+                if (g0 != null && Norm(g0.LabelX) == Norm(LX) && Norm(g0.LabelY) == Norm(LY) && Math.Abs(g0.Origin.X - GOX) < 0.5 && Math.Abs(g0.Origin.Y - GOY) < 0.5) exists = true; }}
             if (exists) gridNote = " Grid " + GRID_NAME + " already present, left unchanged.";
             else {{
                 var g = new Grid(); g.Name = GRID_NAME; g.Origin = new Point(GOX, GOY, 0);
                 g.CoordinateX = GX; g.CoordinateY = GY; g.CoordinateZ = GZ; g.LabelX = LX; g.LabelY = LY; g.LabelZ = LZ;
-                g.ExtensionLeftX = g.ExtensionRightX = 3000; g.ExtensionLeftY = g.ExtensionRightY = 3000; g.ExtensionLeftZ = g.ExtensionRightZ = 1000;
+                g.ExtensionLeftX = 3000; g.ExtensionRightX = 6000;  // Type 2 sits up to ~4.8 m past the last X line (B-63)
+                 g.ExtensionLeftY = g.ExtensionRightY = 3000; g.ExtensionLeftZ = g.ExtensionRightZ = 1000;
                 if (!g.Insert()) throw new Exception("Grid insert failed.");
                 gridNote = " Grid " + GRID_NAME + " created.";
             }}
