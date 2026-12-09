@@ -82,7 +82,7 @@ def generate(stair, member_list_marks=("PC2", "L1", "L75")):
                             to=xy(ut, v1 - R["trimmer_inset_from_joist"]), tos=l["tos"], basis=f"{B}: landing {l['id']} trimmer"))
             want = flight_side if R["nosing_at"] == "arriving" else (not flight_side and not l.get("top"))
             if want:
-                un = l["edge"] - s * R["nosing_angle_from_edge_into_flight"]
+                un = l["edge"] - s * l.get("nosing_angle_from_edge_into_flight", R["nosing_angle_from_edge_into_flight"])  # per-landing override
                 out.append(dict(mark="L1", type="beam", profile=R["nosing_profile"], **{"from": xy(un, v0 + 10)}, to=xy(un, v1 - 10),
                                 tos=l["tos"] + R["nosing_angle_top_above_tos"], basis=f"{B}: L1 nosing angle at top of flight"))
     return out

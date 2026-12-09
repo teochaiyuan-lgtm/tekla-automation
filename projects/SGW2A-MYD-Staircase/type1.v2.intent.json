@@ -919,11 +919,11 @@
    "type": "beam",
    "profile": "L100*100*10",
    "from": [
-    45,
+    -5,
     3442.5
    ],
    "to": [
-    45,
+    -5,
     4622.5
    ],
    "tos": 18414,
@@ -1117,11 +1117,11 @@
    "type": "beam",
    "profile": "L100*100*10",
    "from": [
-    45,
+    -5,
     3442.5
    ],
    "to": [
-    45,
+    -5,
     4622.5
    ],
    "tos": 22641,
@@ -1204,7 +1204,9 @@
        4632.5
       ]
      }
-    ]
+    ],
+    "nosing_angle_from_edge_into_flight": 150,
+    "nosing_angle_basis": "R04 drawn: L2/L4 nosing angle toe 200 past flight line (vs 150 at L1/L3); engineer 2026-12-09 follow drawn geometry"
    },
    {
     "id": "L3",
@@ -1250,7 +1252,9 @@
        4632.5
       ]
      }
-    ]
+    ],
+    "nosing_angle_from_edge_into_flight": 150,
+    "nosing_angle_basis": "R04 drawn: L2/L4 nosing angle toe 200 past flight line (vs 150 at L1/L3); engineer 2026-12-09 follow drawn geometry"
    },
    {
     "id": "L5",

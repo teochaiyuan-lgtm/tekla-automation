@@ -61,3 +61,5 @@ Type 2 的盲考结果是 48.6%。v2 已经不是盲考：规则是从答案里�
 - G2: no detail dimensions the L1 landing angle height, so we keep +14 and log it. R04's only grating-angle note calls out L75x75x6.
 - TOS 23.668 is a typo; 23.660 governs (R9). D4: TC's 1431 is a TC error of about +61; we keep 1370.
 - Macro: `out/TC_AUTO_SGW2A_ALL_V6.cs` (v5 with the trimmer reverted).
+- v6/v7: the front L1 angles at Type 1 L2/L4 follow R04's drawn geometry. The angle centre sits at edge+150 (`nosing_angle_from_edge_into_flight` per-landing override), because R04's toe is 200 past the flight line at L2/L4 and 150 at L1/L3; this is a systematic arriving-vs-departing difference. This needs a clash check against the stringers and the first/last treads, and falls back to symmetric if anything clashes. The Type 1 stringer group being 5.4 mm off in Y is geometry-only and closed.
+- Team practice from 2026-12-09: mismatches of 10 mm or less, or with no steel-referenced dimension, are logged only. Rulings are batched; changed parts are modified in place instead of rebuilding all 299.
