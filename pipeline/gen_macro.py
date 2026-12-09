@@ -26,6 +26,9 @@ using Tekla.Structures.Catalogs;
 public class TcAutoBuild_{cls} {{
     const string BATCH = "{batch}";
     struct M {{ public string Id, Mark, Type, Profile, Material, Web; public double X1, Y1, Z1, X2, Y2, Z2; }}
+    const string GRID_NAME = {grid_name};
+    const string GX = {gx}, GY = {gy}, GZ = {gz}, LX = {lx}, LY = {ly}, LZ = {lz};
+    const double GOX = {gox}, GOY = {goy};
     static readonly M[] Members = new M[] {{
 {rows}
     }};
@@ -58,6 +61,20 @@ public class TcAutoBuild_{cls} {{
         // 3. insert in global coordinates
         var wph = model.GetWorkPlaneHandler(); var saved = wph.GetCurrentTransformationPlane();
         wph.SetCurrentTransformationPlane(new TransformationPlane());
+        string gridNote = "";
+        if (GRID_NAME.Length > 0) {{
+            bool exists = false;
+            var gi = model.GetModelObjectSelector().GetAllObjectsWithType(ModelObject.ModelObjectEnum.GRID);
+            while (gi.MoveNext()) {{ var g0 = gi.Current as Grid; if (g0 != null && g0.Name == GRID_NAME) exists = true; }}
+            if (exists) gridNote = " Grid " + GRID_NAME + " already present, left unchanged.";
+            else {{
+                var g = new Grid(); g.Name = GRID_NAME; g.Origin = new Point(GOX, GOY, 0);
+                g.CoordinateX = GX; g.CoordinateY = GY; g.CoordinateZ = GZ; g.LabelX = LX; g.LabelY = LY; g.LabelZ = LZ;
+                g.ExtensionLeftX = g.ExtensionRightX = 3000; g.ExtensionLeftY = g.ExtensionRightY = 3000; g.ExtensionLeftZ = g.ExtensionRightZ = 1000;
+                if (!g.Insert()) throw new Exception("Grid insert failed.");
+                gridNote = " Grid " + GRID_NAME + " created.";
+            }}
+        }}
         var made = new List<Beam>();
         try {{
             foreach (var m in Members) {{
@@ -88,7 +105,7 @@ public class TcAutoBuild_{cls} {{
             throw new Exception("Stopped and removed " + (made.Count - failed) + " inserted parts (" + failed + " could not be removed).");
         }}
         wph.SetCurrentTransformationPlane(saved);
-        return "Inserted " + made.Count + " members, batch " + BATCH + ".";
+        return "Inserted " + made.Count + " members, batch " + BATCH + "." + gridNote;
     }}
 }}
 '''
@@ -99,9 +116,20 @@ def cs(s):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("built"); ap.add_argument("out"); ap.add_argument("--batch", required=True)
+    ap = argparse.ArgumentParser(); ap.add_argument("built", nargs="+"); ap.add_argument("--out", required=True); ap.add_argument("--batch", required=True)
+    ap.add_argument("--grid", help="grid.json to insert as a Tekla grid (skipped if a grid with the same name exists)")
+    ap.add_argument("--levels", help="levels for grid Z, e.g. GF=14300,L1=16611 (absolute mm)")
     a = ap.parse_args()
-    members = json.load(open(a.built))["members"]
+    members = [m for f in a.built for m in json.load(open(f))["members"]]
+    gd = dict(grid_name=cs(""), gx=cs(""), gy=cs(""), gz=cs(""), lx=cs(""), ly=cs(""), lz=cs(""), gox="0", goy="0")
+    if a.grid:
+        g = json.load(open(a.grid)); z0 = g["z_datum_level"]
+        lv = sorted(((int(v), k) for k, v in (p.split("=") for p in a.levels.split(","))))
+        zs = [lv[0][0] - z0] + [lv[i][0] - lv[i - 1][0] for i in range(1, len(lv))]
+        gd = dict(grid_name=cs(g.get("name", "GRID")), gx=cs(" ".join(["0"] + [str(v) for v in g["x_spacing"]])),
+                  gy=cs(" ".join(["0"] + [str(v) for v in g["y_spacing"]])), gz=cs(" ".join(str(v) for v in zs)),
+                  lx=cs(" ".join(g["x_labels"])), ly=cs(" ".join(g["y_labels"])), lz=cs(" ".join(k for _, k in lv)),
+                  gox=str(g["x_first"]), goy=str(g["y_first"]))
     rows = []
     for m in members:
         (x1, y1, z1), (x2, y2, z2) = m["ref_start"], m["ref_end"]
@@ -109,7 +137,7 @@ def main():
                     % (cs(m["id"]), cs(m["mark"]), cs(m["type"]), cs(m["profile"]), cs(m["material"]), cs(m.get("web") or ""),
                        x1, y1, z1, x2, y2, z2))
     cls = "".join(ch if ch.isalnum() else "_" for ch in a.batch)
-    open(a.out, "w", encoding="utf-8").write(HEADER.format(batch=a.batch, cls=cls, n=len(members), rows="\n".join(rows)))
+    open(a.out, "w", encoding="utf-8").write(HEADER.format(batch=a.batch, cls=cls, n=len(members), rows="\n".join(rows), **gd))
     print(f"wrote {a.out}: {len(members)} members")
 
 
