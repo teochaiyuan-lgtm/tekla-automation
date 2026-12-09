@@ -1,0 +1,1905 @@
+{
+ "members": [
+  {
+   "id": "ST1-MYD4-001",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    0
+   ],
+   "ref_end": [
+    22945,
+    19074,
+    8367
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    0
+   ],
+   "cl_end": [
+    22945,
+    19074,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: left C1 stops at landing 4 TOG +22.667"
+  },
+  {
+   "id": "ST1-MYD4-002",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    0
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    8367
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    0
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD4-003",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    0
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    0
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: right C1 to TOS +23.660"
+  },
+  {
+   "id": "ST1-MYD4-004",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    22229,
+    0
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    9360
+   ],
+   "cl_start": [
+    28945,
+    22229,
+    0
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD4-005",
+   "instance": "ST1-MYD4",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    27745,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    27745,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    27745,
+    19074,
+    4100
+   ],
+   "cl_end": [
+    27745,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1D: C2 from landing 2 beam to roof level; plan 2324 C2 on front row"
+  },
+  {
+   "id": "ST1-MYD4-006",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    2400
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A B2 at TOS +16.700"
+  },
+  {
+   "id": "ST1-MYD4-007",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    2400
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    2269.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A/ST1B"
+  },
+  {
+   "id": "ST1-MYD4-008",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    4100
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    3969.85
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +18.400"
+  },
+  {
+   "id": "ST1-MYD4-009",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    4100
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    3969.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD4-010",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    6309.85
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +20.740"
+  },
+  {
+   "id": "ST1-MYD4-011",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    6440
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    6309.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD4-012",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    27745,
+    19074,
+    8327
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    8196.85
+   ],
+   "cl_end": [
+    27745,
+    19074,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1D: front B2 at +22.627 stops at C2 (Detail 1)"
+  },
+  {
+   "id": "ST1-MYD4-013",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    8327
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    8196.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD4-014",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1C: B2 on left column line at +16.700"
+  },
+  {
+   "id": "ST1-MYD4-015",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    1940
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    1940
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    1764.3
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    1764.3
+   ],
+   "web": null,
+   "basis": "ST1A/ST1C: landing 1 B3 at TOS +16.240"
+  },
+  {
+   "id": "ST1-MYD4-016",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at +18.400"
+  },
+  {
+   "id": "ST1-MYD4-017",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 2"
+  },
+  {
+   "id": "ST1-MYD4-018",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    6260
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    6260
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    6084.3
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    6084.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at landing 3 TOS +20.560"
+  },
+  {
+   "id": "ST1-MYD4-019",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    6264.3
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    6264.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at +20.740"
+  },
+  {
+   "id": "ST1-MYD4-020",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    8151.3
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    8151.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 4 +22.627"
+  },
+  {
+   "id": "ST1-MYD4-021",
+   "instance": "ST1-MYD4",
+   "mark": "B1",
+   "type": "beam",
+   "profile": "UC152*152*23",
+   "material": "S355",
+   "ref_start": [
+    27745,
+    19074,
+    9360
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    27745,
+    19074,
+    9283.8
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    9283.8
+   ],
+   "web": null,
+   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear"
+  },
+  {
+   "id": "ST1-MYD8-001",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    0
+   ],
+   "ref_end": [
+    59545,
+    19074,
+    8367
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    0
+   ],
+   "cl_end": [
+    59545,
+    19074,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: left C1 stops at landing 4 TOG +22.667"
+  },
+  {
+   "id": "ST1-MYD8-002",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    0
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    8367
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    0
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD8-003",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    0
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    0
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: right C1 to TOS +23.660"
+  },
+  {
+   "id": "ST1-MYD8-004",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    22229,
+    0
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    9360
+   ],
+   "cl_start": [
+    65545,
+    22229,
+    0
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD8-005",
+   "instance": "ST1-MYD8",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    64345,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    64345,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    64345,
+    19074,
+    4100
+   ],
+   "cl_end": [
+    64345,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1D: C2 from landing 2 beam to roof level; plan 2324 C2 on front row"
+  },
+  {
+   "id": "ST1-MYD8-006",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    2400
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A B2 at TOS +16.700"
+  },
+  {
+   "id": "ST1-MYD8-007",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    2400
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    2269.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A/ST1B"
+  },
+  {
+   "id": "ST1-MYD8-008",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    4100
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    3969.85
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +18.400"
+  },
+  {
+   "id": "ST1-MYD8-009",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    4100
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    3969.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD8-010",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    6309.85
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +20.740"
+  },
+  {
+   "id": "ST1-MYD8-011",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    6440
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    6309.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD8-012",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    64345,
+    19074,
+    8327
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    8196.85
+   ],
+   "cl_end": [
+    64345,
+    19074,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1D: front B2 at +22.627 stops at C2 (Detail 1)"
+  },
+  {
+   "id": "ST1-MYD8-013",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    8327
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    8196.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD8-014",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1C: B2 on left column line at +16.700"
+  },
+  {
+   "id": "ST1-MYD8-015",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    1940
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    1940
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    1764.3
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    1764.3
+   ],
+   "web": null,
+   "basis": "ST1A/ST1C: landing 1 B3 at TOS +16.240"
+  },
+  {
+   "id": "ST1-MYD8-016",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at +18.400"
+  },
+  {
+   "id": "ST1-MYD8-017",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 2"
+  },
+  {
+   "id": "ST1-MYD8-018",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    6260
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    6260
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    6084.3
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    6084.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at landing 3 TOS +20.560"
+  },
+  {
+   "id": "ST1-MYD8-019",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    6264.3
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    6264.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at +20.740"
+  },
+  {
+   "id": "ST1-MYD8-020",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    8151.3
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    8151.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 4 +22.627"
+  },
+  {
+   "id": "ST1-MYD8-021",
+   "instance": "ST1-MYD8",
+   "mark": "B1",
+   "type": "beam",
+   "profile": "UC152*152*23",
+   "material": "S355",
+   "ref_start": [
+    64345,
+    19074,
+    9360
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    64345,
+    19074,
+    9283.8
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    9283.8
+   ],
+   "web": null,
+   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear"
+  },
+  {
+   "id": "ST1-MYD12-001",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    0
+   ],
+   "ref_end": [
+    96145,
+    19074,
+    8367
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    0
+   ],
+   "cl_end": [
+    96145,
+    19074,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: left C1 stops at landing 4 TOG +22.667"
+  },
+  {
+   "id": "ST1-MYD12-002",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    0
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    8367
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    0
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD12-003",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    0
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    0
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: right C1 to TOS +23.660"
+  },
+  {
+   "id": "ST1-MYD12-004",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    22229,
+    0
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    9360
+   ],
+   "cl_start": [
+    102145,
+    22229,
+    0
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD12-005",
+   "instance": "ST1-MYD12",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    100945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    100945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    100945,
+    19074,
+    4100
+   ],
+   "cl_end": [
+    100945,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1D: C2 from landing 2 beam to roof level; plan 2324 C2 on front row"
+  },
+  {
+   "id": "ST1-MYD12-006",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    2400
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A B2 at TOS +16.700"
+  },
+  {
+   "id": "ST1-MYD12-007",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    2400
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    2269.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A/ST1B"
+  },
+  {
+   "id": "ST1-MYD12-008",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    4100
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    3969.85
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +18.400"
+  },
+  {
+   "id": "ST1-MYD12-009",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    4100
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    3969.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD12-010",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    6309.85
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +20.740"
+  },
+  {
+   "id": "ST1-MYD12-011",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    6440
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    6309.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD12-012",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    100945,
+    19074,
+    8327
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    8196.85
+   ],
+   "cl_end": [
+    100945,
+    19074,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1D: front B2 at +22.627 stops at C2 (Detail 1)"
+  },
+  {
+   "id": "ST1-MYD12-013",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    8327
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    8196.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD12-014",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1C: B2 on left column line at +16.700"
+  },
+  {
+   "id": "ST1-MYD12-015",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    1940
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    1940
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    1764.3
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    1764.3
+   ],
+   "web": null,
+   "basis": "ST1A/ST1C: landing 1 B3 at TOS +16.240"
+  },
+  {
+   "id": "ST1-MYD12-016",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at +18.400"
+  },
+  {
+   "id": "ST1-MYD12-017",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 2"
+  },
+  {
+   "id": "ST1-MYD12-018",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    6260
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    6260
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    6084.3
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    6084.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at landing 3 TOS +20.560"
+  },
+  {
+   "id": "ST1-MYD12-019",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    6264.3
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    6264.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at +20.740"
+  },
+  {
+   "id": "ST1-MYD12-020",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    8151.3
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    8151.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 4 +22.627"
+  },
+  {
+   "id": "ST1-MYD12-021",
+   "instance": "ST1-MYD12",
+   "mark": "B1",
+   "type": "beam",
+   "profile": "UC152*152*23",
+   "material": "S355",
+   "ref_start": [
+    100945,
+    19074,
+    9360
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    100945,
+    19074,
+    9283.8
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    9283.8
+   ],
+   "web": null,
+   "basis": "ST1D: B1a between C2 and C1 at top; member list B1 vs B1a unclear"
+  }
+ ],
+ "issues": [
+  {
+   "mark": "B2",
+   "issue": "Drawing label 'UC 245x254x89 kg/m' is not a real section; assumed UC254*254*89. Confirm with engineer."
+  },
+  {
+   "mark": "B1",
+   "member": 21,
+   "issue": "ST1D labels this B1a (UC152x152x37); confirm B1 or B1a"
+  }
+ ]
+}

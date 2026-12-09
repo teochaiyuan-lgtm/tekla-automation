@@ -1,0 +1,10 @@
+{
+  "_comment": "Read from sheet SGW-103-S-SPD-MYD-2321 overall layout. Origin chosen to match the existing TC model (MYD-1 at X=0, so MYD-2 at 6000; MYD-A at Y=0; model Z=0 is SFL +14.300).",
+  "x_labels": ["MYD-2","MYD-3","MYD-4","MYD-5","MYD-6","MYD-7","MYD-8","MYD-9","MYD-10","MYD-11","MYD-12","MYD-13","MYD-14","MYD-15","MYD-16","B-63"],
+  "x_spacing": [10900,7400,10900,7400,10900,7400,10900,7400,10900,7400,10900,7400,10900,7400,1000],
+  "x_first": 6000,
+  "y_labels": ["MYD-A","MYD-B","MYD-C","MYD-D","MYD-K","MYD-J"],
+  "y_spacing": [5783,5783,5783,4227,1700],
+  "y_first": 0,
+  "z_datum_level": 14300
+}
