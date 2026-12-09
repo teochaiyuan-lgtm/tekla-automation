@@ -1,0 +1,631 @@
+{
+ "summary": "built=63 truth=66 match=63 position_off=0 extra=0 missing=3",
+ "rows": [
+  {
+   "id": "ST1-MYD4-001",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "08ffrifCvE9OnAsnwNBMTr"
+  },
+  {
+   "id": "ST1-MYD4-002",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "3ilUC_bQfA3RdPN4beHOok"
+  },
+  {
+   "id": "ST1-MYD4-003",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "0VJ8VSizL1rvMQRVDGzIHn"
+  },
+  {
+   "id": "ST1-MYD4-004",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "3apA_CCubCQhCI3qqJABa1"
+  },
+  {
+   "id": "ST1-MYD4-005",
+   "mark": "C2",
+   "profile": "UB203*102*23",
+   "status": "match",
+   "offset": 3.0,
+   "end_diff": 2351,
+   "truth": "0aBuPYzfXACxGjqU0K0wVb"
+  },
+  {
+   "id": "ST1-MYD4-006",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "07tEhwgSX34PjpkEwPEO$5"
+  },
+  {
+   "id": "ST1-MYD4-007",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "2eoK8p26D4Bw5GR32oHdI_"
+  },
+  {
+   "id": "ST1-MYD4-008",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "1R9LvPpt1A8B6HGJbBEwQh"
+  },
+  {
+   "id": "ST1-MYD4-009",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "1J8aEgHZ15owXaFdjuY7z4"
+  },
+  {
+   "id": "ST1-MYD4-010",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "1W1Bm85E984wgcvoDPk$yS"
+  },
+  {
+   "id": "ST1-MYD4-011",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "1XKkMNbiHFzQ1psCO6Q0$_"
+  },
+  {
+   "id": "ST1-MYD4-012",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "0z0yhr8vnFrezymB9a0sSy"
+  },
+  {
+   "id": "ST1-MYD4-013",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "2gR2RQMuDDXO35$KjV_FWe"
+  },
+  {
+   "id": "ST1-MYD4-014",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 7,
+   "truth": "3ZE4MJiHv1Bx1t1abpJxWN"
+  },
+  {
+   "id": "ST1-MYD4-015",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "3rzLAzwiP8J8qJXxYyCTgP"
+  },
+  {
+   "id": "ST1-MYD4-016",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "3uqdyAMVT3VPq$C7aFGS0i"
+  },
+  {
+   "id": "ST1-MYD4-017",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "02N2rWNmb4OQQD0FVaUN1V"
+  },
+  {
+   "id": "ST1-MYD4-018",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "31rW$Ic6b6i8hp1pJsHney"
+  },
+  {
+   "id": "ST1-MYD4-019",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "25VeFS69X41wAxdt6ZG46E"
+  },
+  {
+   "id": "ST1-MYD4-020",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "1jR$$1e1HEhQFFhwXdSOgQ"
+  },
+  {
+   "id": "ST1-MYD4-021",
+   "mark": "B1",
+   "profile": "UC152*152*23",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "2si5Bs_gn5kh9C7abQfehI"
+  },
+  {
+   "id": "ST1-MYD8-001",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "1yOA1mktr1$hte72xunUhP"
+  },
+  {
+   "id": "ST1-MYD8-002",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "09wjMZdUfCwONkO07tDRKP"
+  },
+  {
+   "id": "ST1-MYD8-003",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "0kziY5ySfAnelgwTSfIt3I"
+  },
+  {
+   "id": "ST1-MYD8-004",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "2cTphJ9AD0zBMsLXKQo6Tl"
+  },
+  {
+   "id": "ST1-MYD8-005",
+   "mark": "C2",
+   "profile": "UB203*102*23",
+   "status": "match",
+   "offset": 3.0,
+   "end_diff": 2351,
+   "truth": "309$P7fy59tPqTwhC1nVUa"
+  },
+  {
+   "id": "ST1-MYD8-006",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "1d2IA9jSTDOuBeOMeJjgYP"
+  },
+  {
+   "id": "ST1-MYD8-007",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "3Yj3wYXob44ghLT1wl1ZcA"
+  },
+  {
+   "id": "ST1-MYD8-008",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "2JMC9nGHj7DfqsjJim3scy"
+  },
+  {
+   "id": "ST1-MYD8-009",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "0mkDNsvYnDzuByM02zUCBc"
+  },
+  {
+   "id": "ST1-MYD8-010",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "2cTYTytO5BIgbxXyg38pV3"
+  },
+  {
+   "id": "ST1-MYD8-011",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "3lba3erVb9SwmbTErsR$Pu"
+  },
+  {
+   "id": "ST1-MYD8-012",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "1e7SzIG4D10eaDsKnC0n39"
+  },
+  {
+   "id": "ST1-MYD8-013",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "1CeclgB2D4iRzbNKTrn9O9"
+  },
+  {
+   "id": "ST1-MYD8-014",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 7,
+   "truth": "1Ae4qqLf94Wx4UFoVS0VUh"
+  },
+  {
+   "id": "ST1-MYD8-015",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "1G6Eygjon85wY1n9o9Imo9"
+  },
+  {
+   "id": "ST1-MYD8-016",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "1WuJQ7cNH4hQonXSDeJYtk"
+  },
+  {
+   "id": "ST1-MYD8-017",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "2Qs_$Zssn4xuIxB4g01RZ1"
+  },
+  {
+   "id": "ST1-MYD8-018",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "3Debe78RzCiudCN3A241sy"
+  },
+  {
+   "id": "ST1-MYD8-019",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "31ViMBJ4r5SgaFL6kAwU1H"
+  },
+  {
+   "id": "ST1-MYD8-020",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "1NKTsZJXz2f91Jy2$8Ywr$"
+  },
+  {
+   "id": "ST1-MYD8-021",
+   "mark": "B1",
+   "profile": "UC152*152*23",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "23TdpfnUHBvPDXIC3FdMhw"
+  },
+  {
+   "id": "ST1-MYD12-001",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "37X17l01b4dAzDo1Mcdw5b"
+  },
+  {
+   "id": "ST1-MYD12-002",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "2bsWL4iin1rPsf8s6GERBi"
+  },
+  {
+   "id": "ST1-MYD12-003",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "0rrYAeVDbD8RstzV1AVAoT"
+  },
+  {
+   "id": "ST1-MYD12-004",
+   "mark": "C1",
+   "profile": "UB356*254*91",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 75,
+   "truth": "2ewYTZ$lXCAfvrmHatKMO9"
+  },
+  {
+   "id": "ST1-MYD12-005",
+   "mark": "C2",
+   "profile": "UB203*102*23",
+   "status": "match",
+   "offset": 3.0,
+   "end_diff": 2351,
+   "truth": "1uBcDPMED3VQfpGPG0v8xS"
+  },
+  {
+   "id": "ST1-MYD12-006",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "1JkigW8sj8JADmqvC$IFf0"
+  },
+  {
+   "id": "ST1-MYD12-007",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "2S7m2foKfEJfY$KohzHNot"
+  },
+  {
+   "id": "ST1-MYD12-008",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "2$VasQJOf46ALM1rsjtJl2"
+  },
+  {
+   "id": "ST1-MYD12-009",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "2jfRiPIcn6leOOHwrC0trr"
+  },
+  {
+   "id": "ST1-MYD12-010",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "1mp2bMTG5AIw2e41OBnkG5"
+  },
+  {
+   "id": "ST1-MYD12-011",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 188,
+   "truth": "2gEPH95sn6RRh_RItRiYh2"
+  },
+  {
+   "id": "ST1-MYD12-012",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "0Q6wX5Fn94KvRMz9MvwmHZ"
+  },
+  {
+   "id": "ST1-MYD12-013",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "3l0$vK5v1CNOBVvmMGzKo9"
+  },
+  {
+   "id": "ST1-MYD12-014",
+   "mark": "B2",
+   "profile": "UC254*254*89",
+   "status": "match",
+   "offset": 0.1,
+   "end_diff": 7,
+   "truth": "0gpX0_jOL5EOHOqvtOTqP7"
+  },
+  {
+   "id": "ST1-MYD12-015",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "35uoD46$fCl9DghdPKWVoE"
+  },
+  {
+   "id": "ST1-MYD12-016",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "2PzH6hslb3tuzT5FMEKAcC"
+  },
+  {
+   "id": "ST1-MYD12-017",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "0uJLS95yrEMAneO3y6I0Pi"
+  },
+  {
+   "id": "ST1-MYD12-018",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "3a37hocoP7ZwreBtF7u11Z"
+  },
+  {
+   "id": "ST1-MYD12-019",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "01hlddNxjEe8vIvqLw8YlD"
+  },
+  {
+   "id": "ST1-MYD12-020",
+   "mark": "B3",
+   "profile": "UB356*171*45",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 5,
+   "truth": "2vZDcBaqb9kAsyvu9dVXAT"
+  },
+  {
+   "id": "ST1-MYD12-021",
+   "mark": "B1",
+   "profile": "UC152*152*23",
+   "status": "match",
+   "offset": 0.0,
+   "end_diff": 188,
+   "truth": "2BRjbR1I55Qf2E0wwE9lfD"
+  }
+ ],
+ "missing": [
+  {
+   "guid": "2Ne1Vjspv18AonoRHDP7_x",
+   "ifc": "IfcColumn",
+   "name": "COLUMN",
+   "profile": "UB203*102*23",
+   "material": "STEEL/S355",
+   "length": 2057.7,
+   "weight": 46.83,
+   "start": [
+    27742.0,
+    19074.0,
+    4111.0
+   ],
+   "end": [
+    27742.0,
+    19074.0,
+    6168.7
+   ]
+  },
+  {
+   "guid": "0IjKjY$CD7JR9cCGMceWGk",
+   "ifc": "IfcColumn",
+   "name": "COLUMN",
+   "profile": "UB203*102*23",
+   "material": "STEEL/S355",
+   "length": 2057.7,
+   "weight": 46.83,
+   "start": [
+    64342.0,
+    19074.0,
+    4111.0
+   ],
+   "end": [
+    64342.0,
+    19074.0,
+    6168.7
+   ]
+  },
+  {
+   "guid": "3VmleqmYL8Wu7Tw5GV$KG6",
+   "ifc": "IfcColumn",
+   "name": "COLUMN",
+   "profile": "UB203*102*23",
+   "material": "STEEL/S355",
+   "length": 2057.7,
+   "weight": 46.83,
+   "start": [
+    100942.0,
+    19074.0,
+    4111.0
+   ],
+   "end": [
+    100942.0,
+    19074.0,
+    6168.7
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9217 @@
+[
+ {
+  "guid": "3eQujTeSz1xhG4_YGwgAPv",
+  "ifc": "IfcColumn",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 165.0,
+  "weight": 5.71,
+  "start": [
+   24721.8,
+   20730.1,
+   135.6
+  ],
+  "end": [
+   24995.6,
+   20730.1,
+   36.7
+  ]
+ },
+ {
+  "guid": "3apA_CCubCQhCI3qqJABa1",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   28945.0,
+   22229.0,
+   -75.0
+  ],
+  "end": [
+   28945.0,
+   22229.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "3ilUC_bQfA3RdPN4beHOok",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 8442.0,
+  "weight": 478.8,
+  "start": [
+   22945.0,
+   22229.0,
+   -75.0
+  ],
+  "end": [
+   22945.0,
+   22229.0,
+   8367.0
+  ]
+ },
+ {
+  "guid": "0aBuPYzfXACxGjqU0K0wVb",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2909.0,
+  "weight": 66.2,
+  "start": [
+   27742.0,
+   19074.0,
+   6451.0
+  ],
+  "end": [
+   27742.0,
+   19074.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "2Ne1Vjspv18AonoRHDP7_x",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2057.7,
+  "weight": 46.83,
+  "start": [
+   27742.0,
+   19074.0,
+   4111.0
+  ],
+  "end": [
+   27742.0,
+   19074.0,
+   6168.7
+  ]
+ },
+ {
+  "guid": "0VJ8VSizL1rvMQRVDGzIHn",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   28945.0,
+   19074.0,
+   -75.0
+  ],
+  "end": [
+   28945.0,
+   19074.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "08ffrifCvE9OnAsnwNBMTr",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 8442.0,
+  "weight": 478.8,
+  "start": [
+   22945.0,
+   19074.0,
+   -75.0
+  ],
+  "end": [
+   22945.0,
+   19074.0,
+   8367.0
+  ]
+ },
+ {
+  "guid": "0Cen7aTfPF$ewsuSLjOJ4B",
+  "ifc": "IfcColumn",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 165.0,
+  "weight": 5.71,
+  "start": [
+   61321.8,
+   20730.1,
+   135.6
+  ],
+  "end": [
+   61595.6,
+   20730.1,
+   36.7
+  ]
+ },
+ {
+  "guid": "2cTphJ9AD0zBMsLXKQo6Tl",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   65545.0,
+   22229.0,
+   -75.0
+  ],
+  "end": [
+   65545.0,
+   22229.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "09wjMZdUfCwONkO07tDRKP",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 8442.0,
+  "weight": 478.8,
+  "start": [
+   59545.0,
+   22229.0,
+   -75.0
+  ],
+  "end": [
+   59545.0,
+   22229.0,
+   8367.0
+  ]
+ },
+ {
+  "guid": "309$P7fy59tPqTwhC1nVUa",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2909.0,
+  "weight": 66.2,
+  "start": [
+   64342.0,
+   19074.0,
+   6451.0
+  ],
+  "end": [
+   64342.0,
+   19074.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "0IjKjY$CD7JR9cCGMceWGk",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2057.7,
+  "weight": 46.83,
+  "start": [
+   64342.0,
+   19074.0,
+   4111.0
+  ],
+  "end": [
+   64342.0,
+   19074.0,
+   6168.7
+  ]
+ },
+ {
+  "guid": "0kziY5ySfAnelgwTSfIt3I",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   65545.0,
+   19074.0,
+   -75.0
+  ],
+  "end": [
+   65545.0,
+   19074.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "1yOA1mktr1$hte72xunUhP",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 8442.0,
+  "weight": 478.8,
+  "start": [
+   59545.0,
+   19074.0,
+   -75.0
+  ],
+  "end": [
+   59545.0,
+   19074.0,
+   8367.0
+  ]
+ },
+ {
+  "guid": "2H9dnMAeLE$8N8X3PoE1AL",
+  "ifc": "IfcColumn",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 465.1,
+  "weight": 16.09,
+  "start": [
+   138386.2,
+   5704.5,
+   2070.5
+  ],
+  "end": [
+   138386.2,
+   5445.9,
+   2530.7
+  ]
+ },
+ {
+  "guid": "2bpQWYcsvFXhMbC$vitfF2",
+  "ifc": "IfcColumn",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 165.0,
+  "weight": 5.71,
+  "start": [
+   97921.8,
+   20730.1,
+   135.6
+  ],
+  "end": [
+   98195.6,
+   20730.1,
+   36.7
+  ]
+ },
+ {
+  "guid": "2ewYTZ$lXCAfvrmHatKMO9",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   102145.0,
+   22229.0,
+   -75.0
+  ],
+  "end": [
+   102145.0,
+   22229.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "2bsWL4iin1rPsf8s6GERBi",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 8442.0,
+  "weight": 478.8,
+  "start": [
+   96145.0,
+   22229.0,
+   -75.0
+  ],
+  "end": [
+   96145.0,
+   22229.0,
+   8367.0
+  ]
+ },
+ {
+  "guid": "1uBcDPMED3VQfpGPG0v8xS",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2909.0,
+  "weight": 66.2,
+  "start": [
+   100942.0,
+   19074.0,
+   6451.0
+  ],
+  "end": [
+   100942.0,
+   19074.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "3VmleqmYL8Wu7Tw5GV$KG6",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2057.7,
+  "weight": 46.83,
+  "start": [
+   100942.0,
+   19074.0,
+   4111.0
+  ],
+  "end": [
+   100942.0,
+   19074.0,
+   6168.7
+  ]
+ },
+ {
+  "guid": "0rrYAeVDbD8RstzV1AVAoT",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   102145.0,
+   19074.0,
+   -75.0
+  ],
+  "end": [
+   102145.0,
+   19074.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "37X17l01b4dAzDo1Mcdw5b",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 8442.0,
+  "weight": 478.8,
+  "start": [
+   96145.0,
+   19074.0,
+   -75.0
+  ],
+  "end": [
+   96145.0,
+   19074.0,
+   8367.0
+  ]
+ },
+ {
+  "guid": "0Pgu1Cc1vCbPE8syTveXlk",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 7085.0,
+  "weight": 401.83,
+  "start": [
+   139881.0,
+   4313.5,
+   -75.0
+  ],
+  "end": [
+   139881.0,
+   4313.5,
+   7010.0
+  ]
+ },
+ {
+  "guid": "38YMo798v1Iu0zBs5PMRBh",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   139881.0,
+   10463.0,
+   -75.0
+  ],
+  "end": [
+   139881.0,
+   10463.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "23h2GM2XbEaeToDKS_Ps5w",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 2339.4,
+  "weight": 53.24,
+  "start": [
+   136726.0,
+   9263.0,
+   7020.6
+  ],
+  "end": [
+   136726.0,
+   9263.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "3kbKUk5lr4w8sxr0oz8o$g",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 1978.2,
+  "weight": 45.02,
+  "start": [
+   136726.0,
+   5528.5,
+   4671.0
+  ],
+  "end": [
+   136726.0,
+   5528.5,
+   6649.2
+  ]
+ },
+ {
+  "guid": "3yW$ej9TzBFRi6Gz1Cufce",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 7085.0,
+  "weight": 401.83,
+  "start": [
+   136726.0,
+   4313.5,
+   -75.0
+  ],
+  "end": [
+   136726.0,
+   4313.5,
+   7010.0
+  ]
+ },
+ {
+  "guid": "1ymNewlur4GelJECpEagfM",
+  "ifc": "IfcColumn",
+  "name": "COLUMN",
+  "profile": "UB356*254*91",
+  "material": "STEEL/S355",
+  "length": 9435.0,
+  "weight": 535.12,
+  "start": [
+   136726.0,
+   10463.0,
+   -75.0
+  ],
+  "end": [
+   136726.0,
+   10463.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "1I6Y3DLe1009HuVqlmSA$c",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 232.3,
+  "weight": 8.04,
+  "start": [
+   100941.0,
+   19192.9,
+   9110.0
+  ],
+  "end": [
+   100941.0,
+   19192.9,
+   9360.0
+  ]
+ },
+ {
+  "guid": "3iNKfIYsH5mRM4b3jyni3W",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1328.0,
+  "weight": 45.94,
+  "start": [
+   100941.0,
+   19339.0,
+   9235.0
+  ],
+  "end": [
+   100941.0,
+   20667.0,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0kF0NdOz93gOPmwpLGMrl8",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 232.3,
+  "weight": 8.04,
+  "start": [
+   64341.0,
+   19192.9,
+   9110.0
+  ],
+  "end": [
+   64341.0,
+   19192.9,
+   9360.0
+  ]
+ },
+ {
+  "guid": "1RVXZ44GL1dAOanKL8yRCl",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1328.0,
+  "weight": 45.94,
+  "start": [
+   64341.0,
+   19339.0,
+   9235.0
+  ],
+  "end": [
+   64341.0,
+   20667.0,
+   9235.0
+  ]
+ },
+ {
+  "guid": "1k6jiQw2n5DfxUpXNTPOO5",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   24240.0,
+   21942.4,
+   8227.0
+  ],
+  "end": [
+   24240.0,
+   21942.4,
+   8327.0
+  ]
+ },
+ {
+  "guid": "2iIFAZdg1CfOy3sIBiFN7d",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   24240.0,
+   20812.4,
+   8227.0
+  ],
+  "end": [
+   24240.0,
+   20812.4,
+   8327.0
+  ]
+ },
+ {
+  "guid": "3u$xhG_aj9mg5ne0XRuWjD",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   27599.9,
+   19355.4,
+   6160.0
+  ],
+  "end": [
+   27599.9,
+   19355.4,
+   6260.0
+  ]
+ },
+ {
+  "guid": "1kZybnAkr9CekEHV647sUE",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   27600.0,
+   20482.4,
+   6160.0
+  ],
+  "end": [
+   27600.0,
+   20482.4,
+   6260.0
+  ]
+ },
+ {
+  "guid": "3JHijYTr9F2e4Y4XVY4iR1",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   24240.0,
+   21942.4,
+   4000.0
+  ],
+  "end": [
+   24240.0,
+   21942.4,
+   4100.0
+  ]
+ },
+ {
+  "guid": "0VumCMhPb8_wMwYTKKzpat",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   24240.0,
+   20812.4,
+   4000.0
+  ],
+  "end": [
+   24240.0,
+   20812.4,
+   4100.0
+  ]
+ },
+ {
+  "guid": "12Xl$yGbX4AhO_8AZ$DaJm",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   27600.0,
+   19352.4,
+   1840.0
+  ],
+  "end": [
+   27600.0,
+   19352.4,
+   1940.0
+  ]
+ },
+ {
+  "guid": "3WGwVSLbX8i9y3u__BTFJY",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   27600.0,
+   20482.4,
+   1840.0
+  ],
+  "end": [
+   27600.0,
+   20482.4,
+   1940.0
+  ]
+ },
+ {
+  "guid": "10TKKh4Zv7gf3Aw7P$rDN2",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   24725.0,
+   20732.4,
+   27.5
+  ],
+  "end": [
+   25015.0,
+   20732.4,
+   27.5
+  ]
+ },
+ {
+  "guid": "2svrxAPe9E98Hu46aRi2iA",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   28747.5,
+   22229.0,
+   -85.0
+  ],
+  "end": [
+   29142.5,
+   22229.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "2ScH2dn6bF09C36lK$BAKY",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   22747.5,
+   22229.0,
+   -85.0
+  ],
+  "end": [
+   23142.5,
+   22229.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "0_LrqUZuf8Hu4V22Th0GhT",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   24725.0,
+   22022.4,
+   27.5
+  ],
+  "end": [
+   25015.0,
+   22022.4,
+   27.5
+  ]
+ },
+ {
+  "guid": "3zGXC$I_L5wfwV6dh3o$8G",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   28747.5,
+   19074.0,
+   -85.0
+  ],
+  "end": [
+   29142.5,
+   19074.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "1p65OobknFjR9PbxTXSHsA",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   22747.5,
+   19074.0,
+   -85.0
+  ],
+  "end": [
+   23142.5,
+   19074.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "21ESzsJ_L4IOwjBNPjFBVR",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1066.3,
+  "weight": 7.23,
+  "start": [
+   27803.8,
+   21950.4,
+   9332.4
+  ],
+  "end": [
+   28870.0,
+   21950.4,
+   9333.0
+  ]
+ },
+ {
+  "guid": "1lj1oFvxL8ShtXkOfkp8hF",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1066.3,
+  "weight": 7.23,
+  "start": [
+   27803.7,
+   20803.7,
+   9333.0
+  ],
+  "end": [
+   28870.0,
+   20803.7,
+   9333.0
+  ]
+ },
+ {
+  "guid": "0opeNVUTX2E9zA5nct6cCl",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1708.7,
+  "weight": 11.59,
+  "start": [
+   25955.0,
+   21950.4,
+   9333.0
+  ],
+  "end": [
+   27663.7,
+   21950.4,
+   9332.1
+  ]
+ },
+ {
+  "guid": "263VhiXH1F3v25FwYNXjyW",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1708.7,
+  "weight": 11.59,
+  "start": [
+   25955.0,
+   20804.4,
+   9333.0
+  ],
+  "end": [
+   27663.7,
+   20804.4,
+   9332.1
+  ]
+ },
+ {
+  "guid": "32a6Bsk2XDJRWkMuSp$OG7",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   24105.0,
+   20804.4,
+   8300.0
+  ],
+  "end": [
+   24225.0,
+   20804.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "1YCjRKM5fEA9AR6e0C1WUZ",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   21950.4,
+   8300.0
+  ],
+  "end": [
+   23975.0,
+   21950.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "03E6lxRxTCiebQqEtnetlp",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   20804.4,
+   8300.0
+  ],
+  "end": [
+   23975.0,
+   20804.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "3zGRRjB0v1LPGpIqXkOs7j",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   20490.4,
+   8300.0
+  ],
+  "end": [
+   23975.0,
+   20490.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2PSGWIKRH6jhYnXdf0$9LK",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   19344.4,
+   8300.0
+  ],
+  "end": [
+   23975.0,
+   19344.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2JIagtP6z84fBQA7jfNAZr",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   24105.0,
+   20804.4,
+   4073.0
+  ],
+  "end": [
+   24225.0,
+   20804.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "0Z6C$Fy29FI8q7RG1QOkIP",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   21950.4,
+   4073.0
+  ],
+  "end": [
+   23975.0,
+   21950.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2PfkntomDCYBJbYBFZmiVX",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   20804.4,
+   4073.0
+  ],
+  "end": [
+   23975.0,
+   20804.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2c8v2A4vj4tRZ7LGjlydFa",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   20490.4,
+   4073.0
+  ],
+  "end": [
+   23975.0,
+   20490.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2hPZKBoTv6DhGailGDJton",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   23110.0,
+   19344.4,
+   4073.0
+  ],
+  "end": [
+   23975.0,
+   19344.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2RExN_KTTFch0C4JXTsfms",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   27615.0,
+   20490.4,
+   6233.0
+  ],
+  "end": [
+   27805.0,
+   20490.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "0bCTeYr3PFQBczfec0l2h1",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   27615.0,
+   19344.4,
+   1913.0
+  ],
+  "end": [
+   27805.0,
+   19344.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "3Hkh1pbPH0jh4$nFxND5j5",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   27615.0,
+   20490.4,
+   1913.0
+  ],
+  "end": [
+   27805.0,
+   20490.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "1LAsmyBx55NQTDtnFgKeJ8",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   19344.4,
+   6233.0
+  ],
+  "end": [
+   28780.0,
+   19344.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "3QbKc83g12k8qieBZST59I",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   20490.4,
+   6233.0
+  ],
+  "end": [
+   28780.0,
+   20490.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "2nfI20CXzDc9GtMYfEO8g8",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   19344.4,
+   1913.0
+  ],
+  "end": [
+   28780.0,
+   19344.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "1FPHYrKInAmBxkPcm3OVCM",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   20490.4,
+   1913.0
+  ],
+  "end": [
+   28780.0,
+   20490.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "0QcoIrnlH0HAM5lHXJ8t4c",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   20804.4,
+   6233.0
+  ],
+  "end": [
+   28780.0,
+   20804.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "05epcnts5F4PJ5HwtKUkc5",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   21950.4,
+   6233.0
+  ],
+  "end": [
+   28780.0,
+   21950.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "0DdFEH3EXCruH6Cf2e4nD4",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   20804.4,
+   1913.0
+  ],
+  "end": [
+   28780.0,
+   20804.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "2DnrEmoKD7vgP3juM0Jz0B",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   27930.0,
+   21950.4,
+   1913.0
+  ],
+  "end": [
+   28780.0,
+   21950.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "1woGMYgAjBChbT_Kge3d7Q",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1149.5,
+  "weight": 17.14,
+  "start": [
+   27703.3,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   27703.3,
+   18963.9,
+   8448.1
+  ]
+ },
+ {
+  "guid": "1ZvTXgJpT4CvzOtfgiHup7",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1149.5,
+  "weight": 17.14,
+  "start": [
+   27786.7,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   27786.7,
+   18963.9,
+   8448.1
+  ]
+ },
+ {
+  "guid": "0lFd6Mvnr7DuKu6QCT2i_o",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 16.15,
+  "start": [
+   28903.3,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   28903.3,
+   18906.9,
+   8482.0
+  ]
+ },
+ {
+  "guid": "3rzLAzwiP8J8qJXxYyCTgP",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   28945.0,
+   19078.8,
+   1764.3
+  ],
+  "end": [
+   28945.0,
+   22224.2,
+   1764.3
+  ]
+ },
+ {
+  "guid": "31rW$Ic6b6i8hp1pJsHney",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   28945.0,
+   19078.8,
+   6084.3
+  ],
+  "end": [
+   28945.0,
+   22224.2,
+   6084.3
+  ]
+ },
+ {
+  "guid": "3uqdyAMVT3VPq$C7aFGS0i",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   28945.0,
+   19078.8,
+   3924.3
+  ],
+  "end": [
+   28945.0,
+   22224.2,
+   3924.3
+  ]
+ },
+ {
+  "guid": "02N2rWNmb4OQQD0FVaUN1V",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   22945.0,
+   19078.8,
+   3924.3
+  ],
+  "end": [
+   22945.0,
+   22224.2,
+   3924.3
+  ]
+ },
+ {
+  "guid": "25VeFS69X41wAxdt6ZG46E",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   22945.0,
+   19078.8,
+   6264.3
+  ],
+  "end": [
+   22945.0,
+   22224.2,
+   6264.3
+  ]
+ },
+ {
+  "guid": "0EYC50nAjCkRbU5r6n9X9y",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 16.15,
+  "start": [
+   28986.7,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   28986.7,
+   18906.9,
+   8482.0
+  ]
+ },
+ {
+  "guid": "1FUyd7vWnFx97A1PniwCRA",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1576.8,
+  "weight": 54.55,
+  "start": [
+   28942.7,
+   17492.4,
+   9235.0
+  ],
+  "end": [
+   28942.7,
+   19069.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "1PHi8_gtb7RuRGtU9Zjg6n",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1720.2,
+  "weight": 59.51,
+  "start": [
+   28953.4,
+   17346.9,
+   6326.7
+  ],
+  "end": [
+   28941.7,
+   19071.3,
+   6298.0
+  ]
+ },
+ {
+  "guid": "3ZE4MJiHv1Bx1t1abpJxWN",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 3141.5,
+  "weight": 280.17,
+  "start": [
+   22945.0,
+   19080.8,
+   2269.9
+  ],
+  "end": [
+   22945.0,
+   22222.2,
+   2269.9
+  ]
+ },
+ {
+  "guid": "1jR$$1e1HEhQFFhwXdSOgQ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   22945.0,
+   19078.8,
+   8151.3
+  ],
+  "end": [
+   22945.0,
+   22224.2,
+   8151.3
+  ]
+ },
+ {
+  "guid": "0K5ydHxiX2OQqloED8oKes",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 232.3,
+  "weight": 8.04,
+  "start": [
+   27741.0,
+   19192.9,
+   9110.0
+  ],
+  "end": [
+   27741.0,
+   19192.9,
+   9360.0
+  ]
+ },
+ {
+  "guid": "1TLAg10Qf4ivVJKf_kJsT4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3145.5,
+  "weight": 108.82,
+  "start": [
+   28942.7,
+   19078.8,
+   9235.0
+  ],
+  "end": [
+   28942.7,
+   22224.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0hv$syBef6P9OF2UM4nMtb",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   27643.2,
+   22025.2,
+   6135.5
+  ],
+  "end": [
+   28852.2,
+   22009.7,
+   6097.2
+  ]
+ },
+ {
+  "guid": "1KzwmeJ0D2og6kRIxR8ZiG",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1069.0,
+  "weight": 36.98,
+  "start": [
+   27782.6,
+   19272.3,
+   6127.0
+  ],
+  "end": [
+   28851.7,
+   19287.8,
+   6103.0
+  ]
+ },
+ {
+  "guid": "0v0YWgbDr9zubS3Ur4yD0Y",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   27647.0,
+   20730.1,
+   6138.7
+  ],
+  "end": [
+   28850.2,
+   20730.1,
+   6131.5
+  ]
+ },
+ {
+  "guid": "0d9hK0WAvATR5cDXwEJXUj",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.6,
+  "weight": 41.26,
+  "start": [
+   23037.8,
+   19285.0,
+   8164.3
+  ],
+  "end": [
+   24237.6,
+   19269.6,
+   8202.3
+  ]
+ },
+ {
+  "guid": "2T2tMZCCn0Ov92xABjecqr",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   23039.8,
+   20564.6,
+   8198.6
+  ],
+  "end": [
+   24233.7,
+   20564.6,
+   8205.6
+  ]
+ },
+ {
+  "guid": "3w92uIwYD6AROCkhIG1R4y",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 37.47,
+  "start": [
+   23038.3,
+   22009.6,
+   8170.0
+  ],
+  "end": [
+   24121.7,
+   22025.1,
+   8194.0
+  ]
+ },
+ {
+  "guid": "14gdtT4nb2RQcyLYDzO8iO",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1085.9,
+  "weight": 37.57,
+  "start": [
+   23039.6,
+   20730.1,
+   3978.9
+  ],
+  "end": [
+   24127.3,
+   20730.1,
+   3970.8
+  ]
+ },
+ {
+  "guid": "36RDOhd7bByhc03adMO3Bc",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   23036.7,
+   19288.5,
+   3923.5
+  ],
+  "end": [
+   24239.2,
+   19269.1,
+   3977.3
+  ]
+ },
+ {
+  "guid": "2ijpQN6Tz7Ef_9gIHmAJa7",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1085.9,
+  "weight": 37.57,
+  "start": [
+   23038.3,
+   22009.6,
+   3943.2
+  ],
+  "end": [
+   24124.5,
+   22025.1,
+   3966.8
+  ]
+ },
+ {
+  "guid": "1qK7J_$W95IvpCNvbuJdgB",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1072.1,
+  "weight": 37.09,
+  "start": [
+   27776.4,
+   20564.6,
+   1810.8
+  ],
+  "end": [
+   28850.4,
+   20564.6,
+   1819.0
+  ]
+ },
+ {
+  "guid": "2l0pBgs0fD5ekk_bYX5ZZI",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   23039.8,
+   20564.6,
+   3971.5
+  ],
+  "end": [
+   24233.7,
+   20564.6,
+   3978.7
+  ]
+ },
+ {
+  "guid": "2n$4v2BD1Fluq59DxqFGNv",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   27646.9,
+   20730.1,
+   1818.7
+  ],
+  "end": [
+   28850.2,
+   20730.1,
+   1811.5
+  ]
+ },
+ {
+  "guid": "23UJdH3xX9gQVsIn_ikPpk",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 37.47,
+  "start": [
+   23039.6,
+   20730.1,
+   8205.8
+  ],
+  "end": [
+   24124.6,
+   20730.1,
+   8198.0
+  ]
+ },
+ {
+  "guid": "03dFMMJInBDgP9U_gLsl4l",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1069.0,
+  "weight": 36.98,
+  "start": [
+   27779.7,
+   20564.6,
+   6130.9
+  ],
+  "end": [
+   28850.4,
+   20564.6,
+   6138.8
+  ]
+ },
+ {
+  "guid": "2Z8usBmX1AcRhG$O4MgmKC",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3025.0,
+  "weight": 104.65,
+  "start": [
+   25854.9,
+   20730.1,
+   9236.3
+  ],
+  "end": [
+   28880.1,
+   20729.5,
+   9233.7
+  ]
+ },
+ {
+  "guid": "0E6HCysKHEXQD6eMkR$hW_",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1072.1,
+  "weight": 37.09,
+  "start": [
+   27779.3,
+   19269.6,
+   1806.9
+  ],
+  "end": [
+   28851.7,
+   19285.1,
+   1783.1
+  ]
+ },
+ {
+  "guid": "2fSh$2yZT7veAQ73iocSPw",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   27643.2,
+   22025.2,
+   1815.5
+  ],
+  "end": [
+   28852.2,
+   22009.7,
+   1777.2
+  ]
+ },
+ {
+  "guid": "1g4lHp2LL8Lw4mAdW5cTI$",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 163.2,
+  "weight": 5.65,
+  "start": [
+   24722.1,
+   22024.6,
+   134.2
+  ],
+  "end": [
+   24995.4,
+   22024.6,
+   36.2
+  ]
+ },
+ {
+  "guid": "32iD4mOFf76vtWRhzjJTIG",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1328.0,
+  "weight": 45.94,
+  "start": [
+   27741.0,
+   19339.0,
+   9235.0
+  ],
+  "end": [
+   27741.0,
+   20667.0,
+   9235.0
+  ]
+ },
+ {
+  "guid": "3rQG1rFoT5lh0FaMMquVHl",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   24105.0,
+   21950.4,
+   8300.0
+  ],
+  "end": [
+   24225.0,
+   21950.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "1tKy3YU_r1CfC4PX0hOZKl",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   24105.0,
+   21950.4,
+   4073.0
+  ],
+  "end": [
+   24225.0,
+   21950.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "0ww$HV0kz0yRGLQ72fQGuq",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   27615.0,
+   19344.4,
+   6233.0
+  ],
+  "end": [
+   27805.0,
+   19344.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "3vRm4tE394s9L1HBMOvkq8",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1172.5,
+  "weight": 17.49,
+  "start": [
+   27703.3,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   27703.3,
+   18996.6,
+   5505.2
+  ]
+ },
+ {
+  "guid": "0AQHmSGgb5AvBlmT_rfeDp",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1172.5,
+  "weight": 17.49,
+  "start": [
+   27786.7,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   27786.7,
+   18996.6,
+   5505.2
+  ]
+ },
+ {
+  "guid": "15gehAkIj6wBfLLP_Hw17S",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1072.5,
+  "weight": 16.0,
+  "start": [
+   28903.3,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   28903.3,
+   18911.2,
+   5557.3
+  ]
+ },
+ {
+  "guid": "33BWYrtkz4fBm1LLFl7IHc",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1072.5,
+  "weight": 16.0,
+  "start": [
+   28986.7,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   28986.7,
+   18911.2,
+   5557.3
+  ]
+ },
+ {
+  "guid": "2u$Cb7JKrCSQ_KCxXBfduT",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1177.0,
+  "weight": 17.56,
+  "start": [
+   27558.3,
+   19330.3,
+   6223.3
+  ],
+  "end": [
+   27558.3,
+   20507.4,
+   6223.3
+  ]
+ },
+ {
+  "guid": "1q91jN5RbEbRe1pLEOn0mz",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   27558.3,
+   19327.4,
+   1903.3
+  ],
+  "end": [
+   27558.3,
+   20507.4,
+   1903.3
+  ]
+ },
+ {
+  "guid": "0AqUuEi5z4XBuYnaFEKnp0",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   24281.7,
+   20787.4,
+   8290.3
+  ],
+  "end": [
+   24281.7,
+   21967.4,
+   8290.3
+  ]
+ },
+ {
+  "guid": "3ijE3eqdP7Quwix7zL72zD",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   24281.7,
+   20787.4,
+   4063.3
+  ],
+  "end": [
+   24281.7,
+   21967.4,
+   4063.3
+  ]
+ },
+ {
+  "guid": "0zmoI03CD3_Av3NptTayoy",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1578.9,
+  "weight": 54.62,
+  "start": [
+   27747.2,
+   17492.4,
+   9235.0
+  ],
+  "end": [
+   27747.2,
+   19071.3,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0YAPAjv4HEOOWlvNKQIOfH",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   24042.2,
+   20787.4,
+   3975.0
+  ],
+  "end": [
+   24042.2,
+   21967.4,
+   3975.0
+  ]
+ },
+ {
+  "guid": "12Df1AsRD9mxWRg_EKeW1j",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   24042.2,
+   19327.4,
+   3975.0
+  ],
+  "end": [
+   24042.2,
+   20507.4,
+   3975.0
+  ]
+ },
+ {
+  "guid": "1l7I9lKUj4HRJ7fOHg1wLB",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   24042.2,
+   20787.4,
+   8194.0
+  ],
+  "end": [
+   24042.2,
+   21967.4,
+   8194.0
+  ]
+ },
+ {
+  "guid": "1q$YOdthLE2f26gz1z3_1V",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   24042.2,
+   19327.4,
+   8194.0
+  ],
+  "end": [
+   24042.2,
+   20507.4,
+   8194.0
+  ]
+ },
+ {
+  "guid": "2mQZsI6pj34B5FVn_Dzyad",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   27862.7,
+   19327.4,
+   1815.0
+  ],
+  "end": [
+   27862.7,
+   20507.4,
+   1815.0
+  ]
+ },
+ {
+  "guid": "10L2742vX7tw66eaDcO7J3",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   27862.7,
+   20787.4,
+   1815.0
+  ],
+  "end": [
+   27862.7,
+   21967.4,
+   1815.0
+  ]
+ },
+ {
+  "guid": "0WVPi6rp11Z9_nMwIS9EDQ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1177.3,
+  "weight": 40.73,
+  "start": [
+   27862.7,
+   19330.1,
+   6135.0
+  ],
+  "end": [
+   27862.7,
+   20507.4,
+   6135.0
+  ]
+ },
+ {
+  "guid": "3UsNnh_9T1L9TjoZwE3WIv",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1070.0,
+  "weight": 37.02,
+  "start": [
+   27810.0,
+   17896.9,
+   6315.0
+  ],
+  "end": [
+   28880.0,
+   17896.9,
+   6315.0
+  ]
+ },
+ {
+  "guid": "35GVt2mHv6KeB0wykV2ri4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1576.8,
+  "weight": 54.55,
+  "start": [
+   27736.4,
+   17346.4,
+   6328.8
+  ],
+  "end": [
+   27748.3,
+   18928.3,
+   6296.3
+  ]
+ },
+ {
+  "guid": "0z0yhr8vnFrezymB9a0sSy",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 4497.0,
+  "weight": 401.06,
+  "start": [
+   23133.4,
+   19074.0,
+   8196.9
+  ],
+  "end": [
+   27630.4,
+   19074.0,
+   8196.9
+  ]
+ },
+ {
+  "guid": "1W1Bm85E984wgcvoDPk$yS",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   19074.0,
+   6309.8
+  ],
+  "end": [
+   28756.6,
+   19074.0,
+   6309.8
+  ]
+ },
+ {
+  "guid": "1R9LvPpt1A8B6HGJbBEwQh",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   19074.0,
+   3969.8
+  ],
+  "end": [
+   28756.6,
+   19074.0,
+   3969.8
+  ]
+ },
+ {
+  "guid": "07tEhwgSX34PjpkEwPEO$5",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   19074.0,
+   2269.9
+  ],
+  "end": [
+   28756.6,
+   19074.0,
+   2269.9
+  ]
+ },
+ {
+  "guid": "2gR2RQMuDDXO35$KjV_FWe",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   22229.0,
+   8196.9
+  ],
+  "end": [
+   28756.6,
+   22229.0,
+   8196.9
+  ]
+ },
+ {
+  "guid": "1XKkMNbiHFzQ1psCO6Q0$_",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   22229.0,
+   6309.8
+  ],
+  "end": [
+   28756.6,
+   22229.0,
+   6309.8
+  ]
+ },
+ {
+  "guid": "1J8aEgHZ15owXaFdjuY7z4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   22229.0,
+   3969.8
+  ],
+  "end": [
+   28756.6,
+   22229.0,
+   3969.8
+  ]
+ },
+ {
+  "guid": "17oPcFKs51xfHRrF7ny94e",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1070.0,
+  "weight": 37.02,
+  "start": [
+   27810.0,
+   17545.2,
+   9235.0
+  ],
+  "end": [
+   28880.0,
+   17545.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2si5Bs_gn5kh9C7abQfehI",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC152*152*23",
+  "material": "STEEL/S275",
+  "length": 889.0,
+  "weight": 20.71,
+  "start": [
+   27867.6,
+   19074.0,
+   9283.8
+  ],
+  "end": [
+   28756.6,
+   19074.0,
+   9283.8
+  ]
+ },
+ {
+  "guid": "1Cp0cAFoXDR9kI7D7kwZoP",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.4,
+  "weight": 40.84,
+  "start": [
+   27736.5,
+   20787.0,
+   9235.0
+  ],
+  "end": [
+   27736.5,
+   21967.4,
+   9235.0
+  ]
+ },
+ {
+  "guid": "3N9P$QqszBWBUHk3qvYPXA",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   27862.7,
+   20787.4,
+   6135.0
+  ],
+  "end": [
+   27862.7,
+   21967.4,
+   6135.0
+  ]
+ },
+ {
+  "guid": "1y5ws7Tyj6IgV2Prso3L8D",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3025.1,
+  "weight": 104.65,
+  "start": [
+   25854.9,
+   22024.6,
+   9236.3
+  ],
+  "end": [
+   28880.1,
+   22024.6,
+   9232.8
+  ]
+ },
+ {
+  "guid": "2eoK8p26D4Bw5GR32oHdI_",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   23133.4,
+   22229.0,
+   2269.9
+  ],
+  "end": [
+   28756.6,
+   22229.0,
+   2269.9
+  ]
+ },
+ {
+  "guid": "0sr2eKOxLFleQctfpvILDN",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   60840.0,
+   21942.4,
+   8227.0
+  ],
+  "end": [
+   60840.0,
+   21942.4,
+   8327.0
+  ]
+ },
+ {
+  "guid": "1K2KppyDLDvQVq01H4H6NU",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   60840.0,
+   20812.4,
+   8227.0
+  ],
+  "end": [
+   60840.0,
+   20812.4,
+   8327.0
+  ]
+ },
+ {
+  "guid": "08MbuiRI5Bm9bVZpWleyh5",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   64199.9,
+   19355.4,
+   6160.0
+  ],
+  "end": [
+   64199.9,
+   19355.4,
+   6260.0
+  ]
+ },
+ {
+  "guid": "3W11Iv2or3_O1ZiLuIHauo",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   64200.0,
+   20482.4,
+   6160.0
+  ],
+  "end": [
+   64200.0,
+   20482.4,
+   6260.0
+  ]
+ },
+ {
+  "guid": "0y_OU6nnr7CuZjahdeDejQ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   60840.0,
+   21942.4,
+   4000.0
+  ],
+  "end": [
+   60840.0,
+   21942.4,
+   4100.0
+  ]
+ },
+ {
+  "guid": "2l3qzdaTv2I8bAczYtE4h_",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   60840.0,
+   20812.4,
+   4000.0
+  ],
+  "end": [
+   60840.0,
+   20812.4,
+   4100.0
+  ]
+ },
+ {
+  "guid": "2cQyDE3dfAZu_mSB4BvYgx",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   64200.0,
+   19352.4,
+   1840.0
+  ],
+  "end": [
+   64200.0,
+   19352.4,
+   1940.0
+  ]
+ },
+ {
+  "guid": "2w_0jbi8nDZgkj_lhxKmy5",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   64200.0,
+   20482.4,
+   1840.0
+  ],
+  "end": [
+   64200.0,
+   20482.4,
+   1940.0
+  ]
+ },
+ {
+  "guid": "26zPLuRZLFZ9fpYekfxCK0",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   61325.0,
+   20732.4,
+   27.5
+  ],
+  "end": [
+   61615.0,
+   20732.4,
+   27.5
+  ]
+ },
+ {
+  "guid": "2ETJ4H87bEwf8nZsZfBVyc",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   65347.5,
+   22229.0,
+   -85.0
+  ],
+  "end": [
+   65742.5,
+   22229.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "3VlW_$EyfBKPL6E9WUG86P",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   59347.5,
+   22229.0,
+   -85.0
+  ],
+  "end": [
+   59742.5,
+   22229.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "1FtDCve7P4CAGYjesMSS1A",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   61325.0,
+   22022.4,
+   27.5
+  ],
+  "end": [
+   61615.0,
+   22022.4,
+   27.5
+  ]
+ },
+ {
+  "guid": "3NSDYx4wrE$Bsy0vKZ7xOm",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   65347.5,
+   19074.0,
+   -85.0
+  ],
+  "end": [
+   65742.5,
+   19074.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "1m7EOEgVf2TQxbwhhi_fhN",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   59347.5,
+   19074.0,
+   -85.0
+  ],
+  "end": [
+   59742.5,
+   19074.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "3BeocnhzzFLhyrltFzrWy$",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1066.3,
+  "weight": 7.23,
+  "start": [
+   64403.8,
+   21950.4,
+   9332.4
+  ],
+  "end": [
+   65470.0,
+   21950.4,
+   9333.0
+  ]
+ },
+ {
+  "guid": "3p7f23ZXPEjei_EhjpSRAR",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1066.3,
+  "weight": 7.23,
+  "start": [
+   64403.7,
+   20803.7,
+   9333.0
+  ],
+  "end": [
+   65470.0,
+   20803.7,
+   9333.0
+  ]
+ },
+ {
+  "guid": "2oNaBGmAf1_um1PRoNb1jE",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1708.7,
+  "weight": 11.59,
+  "start": [
+   62555.0,
+   21950.4,
+   9333.0
+  ],
+  "end": [
+   64263.7,
+   21950.4,
+   9332.1
+  ]
+ },
+ {
+  "guid": "0znKssG0rCrgNChxqO7DGC",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1708.7,
+  "weight": 11.59,
+  "start": [
+   62555.0,
+   20804.4,
+   9333.0
+  ],
+  "end": [
+   64263.7,
+   20804.4,
+   9332.1
+  ]
+ },
+ {
+  "guid": "3au6AfMNDEk8$OWPc5ceNo",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   60705.0,
+   20804.4,
+   8300.0
+  ],
+  "end": [
+   60825.0,
+   20804.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2sj2$c5g1FtRiDO3xhWd3N",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   21950.4,
+   8300.0
+  ],
+  "end": [
+   60575.0,
+   21950.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "1DltaNjXD5bggNal_UQ9$w",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   20804.4,
+   8300.0
+  ],
+  "end": [
+   60575.0,
+   20804.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "3OztPnHSfFpfFc_lEJ6IB5",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   20490.4,
+   8300.0
+  ],
+  "end": [
+   60575.0,
+   20490.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "0htP6DDCXFgPqJtrit8nDL",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   19344.4,
+   8300.0
+  ],
+  "end": [
+   60575.0,
+   19344.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2aAyIla6rAxQn1YBwfuYVa",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   60705.0,
+   20804.4,
+   4073.0
+  ],
+  "end": [
+   60825.0,
+   20804.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "25oDIQuNX7zBDKWY3a7Q$z",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   21950.4,
+   4073.0
+  ],
+  "end": [
+   60575.0,
+   21950.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "0B42DnDLTBdep$OKX987PF",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   20804.4,
+   4073.0
+  ],
+  "end": [
+   60575.0,
+   20804.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "0Y$Guxam5CuvvjX03N1CU3",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   20490.4,
+   4073.0
+  ],
+  "end": [
+   60575.0,
+   20490.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2hOmBBy_z1ehSNWHE7JfUh",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   59710.0,
+   19344.4,
+   4073.0
+  ],
+  "end": [
+   60575.0,
+   19344.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "0DtaEYABH2BhI4RsfBmGlt",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   64215.0,
+   20490.4,
+   6233.0
+  ],
+  "end": [
+   64405.0,
+   20490.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "22UvJ84Lv6P8Y6UGSiJ99k",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   64215.0,
+   19344.4,
+   1913.0
+  ],
+  "end": [
+   64405.0,
+   19344.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "2WzVudEnH0XPhzFiMzMokg",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   64215.0,
+   20490.4,
+   1913.0
+  ],
+  "end": [
+   64405.0,
+   20490.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "3RW1UxoHTAKedzxFwhnlJY",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   19344.4,
+   6233.0
+  ],
+  "end": [
+   65380.0,
+   19344.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "03P0wX7hX2kOKcvgMPch4U",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   20490.4,
+   6233.0
+  ],
+  "end": [
+   65380.0,
+   20490.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "3Ad$UFcOv4Du9yKlJaDQI9",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   19344.4,
+   1913.0
+  ],
+  "end": [
+   65380.0,
+   19344.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "00b666LAbEjx_ZxxBoujyX",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   20490.4,
+   1913.0
+  ],
+  "end": [
+   65380.0,
+   20490.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "3piVWZIQ9AIPDBfcrloatc",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   20804.4,
+   6233.0
+  ],
+  "end": [
+   65380.0,
+   20804.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "302vSx6TnAw8zat5nwVbV3",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   21950.4,
+   6233.0
+  ],
+  "end": [
+   65380.0,
+   21950.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "3c_odOYIbEHAkpwZk_RffT",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   20804.4,
+   1913.0
+  ],
+  "end": [
+   65380.0,
+   20804.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "1WLFFu2IPEiPvgYjYm_rjf",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   64530.0,
+   21950.4,
+   1913.0
+  ],
+  "end": [
+   65380.0,
+   21950.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "1ZTjhVao19M88$LB7Sykcv",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1149.5,
+  "weight": 17.14,
+  "start": [
+   64303.3,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   64303.3,
+   18963.9,
+   8448.1
+  ]
+ },
+ {
+  "guid": "1zD6yyDBz9D8GKgWxxP7KL",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1149.5,
+  "weight": 17.14,
+  "start": [
+   64386.7,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   64386.7,
+   18963.9,
+   8448.1
+  ]
+ },
+ {
+  "guid": "08gCjd5ZnAafU2ztu1Niha",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 16.15,
+  "start": [
+   65503.3,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   65503.3,
+   18906.9,
+   8482.0
+  ]
+ },
+ {
+  "guid": "1G6Eygjon85wY1n9o9Imo9",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   65545.0,
+   19078.8,
+   1764.3
+  ],
+  "end": [
+   65545.0,
+   22224.2,
+   1764.3
+  ]
+ },
+ {
+  "guid": "3Debe78RzCiudCN3A241sy",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   65545.0,
+   19078.8,
+   6084.3
+  ],
+  "end": [
+   65545.0,
+   22224.2,
+   6084.3
+  ]
+ },
+ {
+  "guid": "1WuJQ7cNH4hQonXSDeJYtk",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   65545.0,
+   19078.8,
+   3924.3
+  ],
+  "end": [
+   65545.0,
+   22224.2,
+   3924.3
+  ]
+ },
+ {
+  "guid": "2Qs_$Zssn4xuIxB4g01RZ1",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   59545.0,
+   19078.8,
+   3924.3
+  ],
+  "end": [
+   59545.0,
+   22224.2,
+   3924.3
+  ]
+ },
+ {
+  "guid": "31ViMBJ4r5SgaFL6kAwU1H",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   59545.0,
+   19078.8,
+   6264.3
+  ],
+  "end": [
+   59545.0,
+   22224.2,
+   6264.3
+  ]
+ },
+ {
+  "guid": "2Fxh_kAq10vuKVaSDg18VM",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 16.15,
+  "start": [
+   65586.7,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   65586.7,
+   18906.9,
+   8482.0
+  ]
+ },
+ {
+  "guid": "1mZ3x2NR94NBE$nm6RGBY_",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1576.8,
+  "weight": 54.55,
+  "start": [
+   65542.7,
+   17492.4,
+   9235.0
+  ],
+  "end": [
+   65542.7,
+   19069.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "3qp3Amn5L1lgC167TPqd5E",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1720.2,
+  "weight": 59.51,
+  "start": [
+   65553.4,
+   17346.9,
+   6326.7
+  ],
+  "end": [
+   65541.7,
+   19071.3,
+   6298.0
+  ]
+ },
+ {
+  "guid": "1Ae4qqLf94Wx4UFoVS0VUh",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 3141.5,
+  "weight": 280.17,
+  "start": [
+   59545.0,
+   19080.8,
+   2269.9
+  ],
+  "end": [
+   59545.0,
+   22222.2,
+   2269.9
+  ]
+ },
+ {
+  "guid": "1NKTsZJXz2f91Jy2$8Ywr$",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   59545.0,
+   19078.8,
+   8151.3
+  ],
+  "end": [
+   59545.0,
+   22224.2,
+   8151.3
+  ]
+ },
+ {
+  "guid": "0Ua_KfBib8MgSUjIo8gNvi",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3145.5,
+  "weight": 108.82,
+  "start": [
+   65542.7,
+   19078.8,
+   9235.0
+  ],
+  "end": [
+   65542.7,
+   22224.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0S8GxogWjC6eJgN0tG2qey",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   64243.2,
+   22025.2,
+   6135.5
+  ],
+  "end": [
+   65452.2,
+   22009.7,
+   6097.2
+  ]
+ },
+ {
+  "guid": "0QVn47hqzAVORbfOsLUn$L",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1069.0,
+  "weight": 36.98,
+  "start": [
+   64382.6,
+   19272.3,
+   6127.0
+  ],
+  "end": [
+   65451.7,
+   19287.8,
+   6103.0
+  ]
+ },
+ {
+  "guid": "0B$mQvjSv5FAjf0Km4mzEV",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   64247.0,
+   20730.1,
+   6138.7
+  ],
+  "end": [
+   65450.2,
+   20730.1,
+   6131.5
+  ]
+ },
+ {
+  "guid": "0P2hSInYb4Cej8kqSNGHS3",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.6,
+  "weight": 41.26,
+  "start": [
+   59637.8,
+   19285.0,
+   8164.3
+  ],
+  "end": [
+   60837.6,
+   19269.6,
+   8202.3
+  ]
+ },
+ {
+  "guid": "1M57DlrcrFAhX$0t6JeHmC",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   59639.8,
+   20564.6,
+   8198.6
+  ],
+  "end": [
+   60833.7,
+   20564.6,
+   8205.6
+  ]
+ },
+ {
+  "guid": "1BeTXIggz97vqzm2irxFeN",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 37.47,
+  "start": [
+   59638.3,
+   22009.6,
+   8170.0
+  ],
+  "end": [
+   60721.7,
+   22025.1,
+   8194.0
+  ]
+ },
+ {
+  "guid": "0hEjCRxY9EgRUdmsfRU8es",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1085.9,
+  "weight": 37.57,
+  "start": [
+   59639.6,
+   20730.1,
+   3978.9
+  ],
+  "end": [
+   60727.3,
+   20730.1,
+   3970.8
+  ]
+ },
+ {
+  "guid": "12KtZkrgn3HunYIi_a72uJ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   59636.7,
+   19288.5,
+   3923.5
+  ],
+  "end": [
+   60839.2,
+   19269.1,
+   3977.3
+  ]
+ },
+ {
+  "guid": "3DUOLl7fTFiuMvgtsNje7M",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1085.9,
+  "weight": 37.57,
+  "start": [
+   59638.3,
+   22009.6,
+   3943.2
+  ],
+  "end": [
+   60724.5,
+   22025.1,
+   3966.8
+  ]
+ },
+ {
+  "guid": "0HuLcfN_H2gwSHaRcqYtfV",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1072.1,
+  "weight": 37.09,
+  "start": [
+   64376.4,
+   20564.6,
+   1810.8
+  ],
+  "end": [
+   65450.4,
+   20564.6,
+   1819.0
+  ]
+ },
+ {
+  "guid": "1gQmqP$y5Bsu224$aqHOFZ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   59639.8,
+   20564.6,
+   3971.5
+  ],
+  "end": [
+   60833.7,
+   20564.6,
+   3978.7
+  ]
+ },
+ {
+  "guid": "0g5YOUq6P7agW46JY3S5rt",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   64246.9,
+   20730.1,
+   1818.7
+  ],
+  "end": [
+   65450.2,
+   20730.1,
+   1811.5
+  ]
+ },
+ {
+  "guid": "2WhnrJf3vDsRIp1tObBF6l",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 37.47,
+  "start": [
+   59639.6,
+   20730.1,
+   8205.8
+  ],
+  "end": [
+   60724.6,
+   20730.1,
+   8198.0
+  ]
+ },
+ {
+  "guid": "0v2gwgi2zALvuFPdFbJygL",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1069.0,
+  "weight": 36.98,
+  "start": [
+   64379.7,
+   20564.6,
+   6130.9
+  ],
+  "end": [
+   65450.4,
+   20564.6,
+   6138.8
+  ]
+ },
+ {
+  "guid": "3XD1c_FOXAeQ59AvIlWc$A",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3025.0,
+  "weight": 104.65,
+  "start": [
+   62454.9,
+   20730.1,
+   9236.3
+  ],
+  "end": [
+   65480.1,
+   20729.5,
+   9233.7
+  ]
+ },
+ {
+  "guid": "2TkOzLS$HDowp04ZtmmFO7",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1072.1,
+  "weight": 37.09,
+  "start": [
+   64379.3,
+   19269.6,
+   1806.9
+  ],
+  "end": [
+   65451.7,
+   19285.1,
+   1783.1
+  ]
+ },
+ {
+  "guid": "25ErdFWsXF9fGz2oiCj_VX",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   64243.2,
+   22025.2,
+   1815.5
+  ],
+  "end": [
+   65452.2,
+   22009.7,
+   1777.2
+  ]
+ },
+ {
+  "guid": "0aXqM_in5CfvIdo$4bIpzn",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 163.2,
+  "weight": 5.65,
+  "start": [
+   61322.1,
+   22024.6,
+   134.2
+  ],
+  "end": [
+   61595.4,
+   22024.6,
+   36.2
+  ]
+ },
+ {
+  "guid": "3XQLVkcq5999Ohidjm$qEp",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   60705.0,
+   21950.4,
+   8300.0
+  ],
+  "end": [
+   60825.0,
+   21950.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "0GksO30JvC09bOeqLsoyoc",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   60705.0,
+   21950.4,
+   4073.0
+  ],
+  "end": [
+   60825.0,
+   21950.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "02NU3jo5DDxfVfcmF_7yFg",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   64215.0,
+   19344.4,
+   6233.0
+  ],
+  "end": [
+   64405.0,
+   19344.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "3xLChwCmf358rp21NFXwP7",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1172.5,
+  "weight": 17.49,
+  "start": [
+   64303.3,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   64303.3,
+   18996.6,
+   5505.2
+  ]
+ },
+ {
+  "guid": "2yUnXhwXj2c8mt2WUe6ZS5",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1172.5,
+  "weight": 17.49,
+  "start": [
+   64386.7,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   64386.7,
+   18996.6,
+   5505.2
+  ]
+ },
+ {
+  "guid": "28hd3qF6r5c9I9yR5IsCFI",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1072.5,
+  "weight": 16.0,
+  "start": [
+   65503.3,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   65503.3,
+   18911.2,
+   5557.3
+  ]
+ },
+ {
+  "guid": "2vgzSFEDXBehMcpEpRX172",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1072.5,
+  "weight": 16.0,
+  "start": [
+   65586.7,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   65586.7,
+   18911.2,
+   5557.3
+  ]
+ },
+ {
+  "guid": "1jqLLdWWX7fuNSPVHnDwIT",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1177.0,
+  "weight": 17.56,
+  "start": [
+   64158.3,
+   19330.3,
+   6223.3
+  ],
+  "end": [
+   64158.3,
+   20507.4,
+   6223.3
+  ]
+ },
+ {
+  "guid": "2INX5OcMP3DwohV9LOXY00",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   64158.3,
+   19327.4,
+   1903.3
+  ],
+  "end": [
+   64158.3,
+   20507.4,
+   1903.3
+  ]
+ },
+ {
+  "guid": "3vJkwHA999D9_0lZQ9wJid",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   60881.7,
+   20787.4,
+   8290.3
+  ],
+  "end": [
+   60881.7,
+   21967.4,
+   8290.3
+  ]
+ },
+ {
+  "guid": "0w0C_2X$fDnQEyzk3L7I3J",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   60881.7,
+   20787.4,
+   4063.3
+  ],
+  "end": [
+   60881.7,
+   21967.4,
+   4063.3
+  ]
+ },
+ {
+  "guid": "13uIg4qJL8eB_ClFEtcVBw",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1578.9,
+  "weight": 54.62,
+  "start": [
+   64347.2,
+   17492.4,
+   9235.0
+  ],
+  "end": [
+   64347.2,
+   19071.3,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2LswwWwwj6AxHqmVhWQLGx",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   60642.2,
+   20787.4,
+   3975.0
+  ],
+  "end": [
+   60642.2,
+   21967.4,
+   3975.0
+  ]
+ },
+ {
+  "guid": "0mx7V09pP6eQQQZJ3RpdZ6",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   60642.2,
+   19327.4,
+   3975.0
+  ],
+  "end": [
+   60642.2,
+   20507.4,
+   3975.0
+  ]
+ },
+ {
+  "guid": "2lDJuf09PDoBxEFYyekEGO",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   60642.2,
+   20787.4,
+   8194.0
+  ],
+  "end": [
+   60642.2,
+   21967.4,
+   8194.0
+  ]
+ },
+ {
+  "guid": "0spzEazt54$Qq6ADcxE8bz",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   60642.2,
+   19327.4,
+   8194.0
+  ],
+  "end": [
+   60642.2,
+   20507.4,
+   8194.0
+  ]
+ },
+ {
+  "guid": "2LzH215Mb6Gfb9MgH2Gerx",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   64462.7,
+   19327.4,
+   1815.0
+  ],
+  "end": [
+   64462.7,
+   20507.4,
+   1815.0
+  ]
+ },
+ {
+  "guid": "3J7Y8C8fr3Hhcc4fTHydKx",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   64462.7,
+   20787.4,
+   1815.0
+  ],
+  "end": [
+   64462.7,
+   21967.4,
+   1815.0
+  ]
+ },
+ {
+  "guid": "1cqUbVGFD2TgZxCJ6MncCs",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1177.3,
+  "weight": 40.73,
+  "start": [
+   64462.7,
+   19330.1,
+   6135.0
+  ],
+  "end": [
+   64462.7,
+   20507.4,
+   6135.0
+  ]
+ },
+ {
+  "guid": "2Z01A3XWX66uidaCmyxv9$",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1070.0,
+  "weight": 37.02,
+  "start": [
+   64410.0,
+   17896.9,
+   6315.0
+  ],
+  "end": [
+   65480.0,
+   17896.9,
+   6315.0
+  ]
+ },
+ {
+  "guid": "2IpPA3J5f4PAQVAkP1_kez",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1576.8,
+  "weight": 54.55,
+  "start": [
+   64336.4,
+   17346.4,
+   6328.8
+  ],
+  "end": [
+   64348.3,
+   18928.3,
+   6296.3
+  ]
+ },
+ {
+  "guid": "1e7SzIG4D10eaDsKnC0n39",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 4497.0,
+  "weight": 401.06,
+  "start": [
+   59733.4,
+   19074.0,
+   8196.9
+  ],
+  "end": [
+   64230.4,
+   19074.0,
+   8196.9
+  ]
+ },
+ {
+  "guid": "2cTYTytO5BIgbxXyg38pV3",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   19074.0,
+   6309.8
+  ],
+  "end": [
+   65356.6,
+   19074.0,
+   6309.8
+  ]
+ },
+ {
+  "guid": "2JMC9nGHj7DfqsjJim3scy",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   19074.0,
+   3969.8
+  ],
+  "end": [
+   65356.6,
+   19074.0,
+   3969.8
+  ]
+ },
+ {
+  "guid": "1d2IA9jSTDOuBeOMeJjgYP",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   19074.0,
+   2269.9
+  ],
+  "end": [
+   65356.6,
+   19074.0,
+   2269.9
+  ]
+ },
+ {
+  "guid": "1CeclgB2D4iRzbNKTrn9O9",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   22229.0,
+   8196.9
+  ],
+  "end": [
+   65356.6,
+   22229.0,
+   8196.9
+  ]
+ },
+ {
+  "guid": "3lba3erVb9SwmbTErsR$Pu",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   22229.0,
+   6309.8
+  ],
+  "end": [
+   65356.6,
+   22229.0,
+   6309.8
+  ]
+ },
+ {
+  "guid": "0mkDNsvYnDzuByM02zUCBc",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   22229.0,
+   3969.8
+  ],
+  "end": [
+   65356.6,
+   22229.0,
+   3969.8
+  ]
+ },
+ {
+  "guid": "3QLPlJfl98XRjv$HWbC0Sm",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1070.0,
+  "weight": 37.02,
+  "start": [
+   64410.0,
+   17545.2,
+   9235.0
+  ],
+  "end": [
+   65480.0,
+   17545.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "23TdpfnUHBvPDXIC3FdMhw",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC152*152*23",
+  "material": "STEEL/S275",
+  "length": 889.0,
+  "weight": 20.71,
+  "start": [
+   64467.6,
+   19074.0,
+   9283.8
+  ],
+  "end": [
+   65356.6,
+   19074.0,
+   9283.8
+  ]
+ },
+ {
+  "guid": "2yX9qnVPTEWAIiKXp5$m9l",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.4,
+  "weight": 40.84,
+  "start": [
+   64336.5,
+   20787.0,
+   9235.0
+  ],
+  "end": [
+   64336.5,
+   21967.4,
+   9235.0
+  ]
+ },
+ {
+  "guid": "025rEr8$LF$x0VaJtgQ31r",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   64462.7,
+   20787.4,
+   6135.0
+  ],
+  "end": [
+   64462.7,
+   21967.4,
+   6135.0
+  ]
+ },
+ {
+  "guid": "2mYy0rDgLFVPbKIcLJ8AbZ",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3025.1,
+  "weight": 104.65,
+  "start": [
+   62454.9,
+   22024.6,
+   9236.3
+  ],
+  "end": [
+   65480.1,
+   22024.6,
+   9232.8
+  ]
+ },
+ {
+  "guid": "3Yj3wYXob44ghLT1wl1ZcA",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   59733.4,
+   22229.0,
+   2269.9
+  ],
+  "end": [
+   65356.6,
+   22229.0,
+   2269.9
+  ]
+ },
+ {
+  "guid": "07mBhU40L3vu2ECQ8sDWOj",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1066.3,
+  "weight": 7.23,
+  "start": [
+   101003.8,
+   21950.4,
+   9332.4
+  ],
+  "end": [
+   102070.0,
+   21950.4,
+   9333.0
+  ]
+ },
+ {
+  "guid": "02MU0lVNH8IOKDbyec1Fbh",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1066.3,
+  "weight": 7.23,
+  "start": [
+   101003.7,
+   20803.7,
+   9333.0
+  ],
+  "end": [
+   102070.0,
+   20803.7,
+   9333.0
+  ]
+ },
+ {
+  "guid": "1pFkstVbbBlufhtw_7h3AU",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1708.7,
+  "weight": 11.59,
+  "start": [
+   99155.0,
+   21950.4,
+   9333.0
+  ],
+  "end": [
+   100863.7,
+   21950.4,
+   9332.1
+  ]
+ },
+ {
+  "guid": "0jsfuAN257Df3sSbSms3K6",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 1708.7,
+  "weight": 11.59,
+  "start": [
+   99155.0,
+   20804.4,
+   9333.0
+  ],
+  "end": [
+   100863.7,
+   20804.4,
+   9332.1
+  ]
+ },
+ {
+  "guid": "1FsCdA1Vr15e6pCuzjRTir",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   97305.0,
+   20804.4,
+   8300.0
+  ],
+  "end": [
+   97425.0,
+   20804.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "1h2Fy8hoX9JOQh_SSCCdrF",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   21950.4,
+   8300.0
+  ],
+  "end": [
+   97175.0,
+   21950.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "3Pd9MJEk910RN4QlN2ds$U",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   20804.4,
+   8300.0
+  ],
+  "end": [
+   97175.0,
+   20804.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2PhiJpusDFB9qV$1trBAii",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   20490.4,
+   8300.0
+  ],
+  "end": [
+   97175.0,
+   20490.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2VkNdI$IH4t8uNLU3dah13",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   19344.4,
+   8300.0
+  ],
+  "end": [
+   97175.0,
+   19344.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "0ozo_aDiL0NfQa7BQNrNc8",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   97305.0,
+   21950.4,
+   8300.0
+  ],
+  "end": [
+   97425.0,
+   21950.4,
+   8300.0
+  ]
+ },
+ {
+  "guid": "2XqGQCrc93nA0IspDyz7oT",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   97305.0,
+   21950.4,
+   4073.0
+  ],
+  "end": [
+   97425.0,
+   21950.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2O9eP8WXr77guYmzNnJTJW",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 120.0,
+  "weight": 0.81,
+  "start": [
+   97305.0,
+   20804.4,
+   4073.0
+  ],
+  "end": [
+   97425.0,
+   20804.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "3Qocr8roj0zg_$rM8wNLBE",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   21950.4,
+   4073.0
+  ],
+  "end": [
+   97175.0,
+   21950.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "0bt11XJB14NODaRbSuV2Hi",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   20804.4,
+   4073.0
+  ],
+  "end": [
+   97175.0,
+   20804.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "3herd2Wwj7PgZuL1vHemVs",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   20490.4,
+   4073.0
+  ],
+  "end": [
+   97175.0,
+   20490.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "2ogF_nyhfFqgCqEpw92kHj",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 865.0,
+  "weight": 5.87,
+  "start": [
+   96310.0,
+   19344.4,
+   4073.0
+  ],
+  "end": [
+   97175.0,
+   19344.4,
+   4073.0
+  ]
+ },
+ {
+  "guid": "1OMt19zIb37gyK2Lz3co10",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   100815.0,
+   19344.4,
+   6233.0
+  ],
+  "end": [
+   101005.0,
+   19344.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "2saz4thWHCqf7fELqZA3iS",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   100815.0,
+   20490.4,
+   6233.0
+  ],
+  "end": [
+   101005.0,
+   20490.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "2E3mcykbH7pONB1YsWCywq",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   100815.0,
+   19344.4,
+   1913.0
+  ],
+  "end": [
+   101005.0,
+   19344.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "0hT0c0ucLCGgFGCC8DNmCU",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 190.0,
+  "weight": 1.29,
+  "start": [
+   100815.0,
+   20490.4,
+   1913.0
+  ],
+  "end": [
+   101005.0,
+   20490.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "0RiyS_v8r7WQ59iWI_JCc7",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   19344.4,
+   6233.0
+  ],
+  "end": [
+   101980.0,
+   19344.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "2NknfZnjzBFfhWNBCfok3d",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   20490.4,
+   6233.0
+  ],
+  "end": [
+   101980.0,
+   20490.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "2QADIY8w1DJ9jerAACNmXU",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   19344.4,
+   1913.0
+  ],
+  "end": [
+   101980.0,
+   19344.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "2uDp4$VpjFMfY066Y7EKS6",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   20490.4,
+   1913.0
+  ],
+  "end": [
+   101980.0,
+   20490.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "27$wstqtL6nBoKuBJLuzUG",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   20804.4,
+   6233.0
+  ],
+  "end": [
+   101980.0,
+   20804.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "0V$JigPbHEYhft42BS$2aC",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   21950.4,
+   6233.0
+  ],
+  "end": [
+   101980.0,
+   21950.4,
+   6233.0
+  ]
+ },
+ {
+  "guid": "0ODJOPiO19aPaCkIbxwP5v",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   20804.4,
+   1913.0
+  ],
+  "end": [
+   101980.0,
+   20804.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "3EWKy1vp10zv3grJS6o9ad",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 850.0,
+  "weight": 5.77,
+  "start": [
+   101130.0,
+   21950.4,
+   1913.0
+  ],
+  "end": [
+   101980.0,
+   21950.4,
+   1913.0
+  ]
+ },
+ {
+  "guid": "3i5Nu0S4r4nw8$bYwH43bB",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   138460.5,
+   9199.0,
+   9333.0
+  ],
+  "end": [
+   138460.5,
+   9467.0,
+   9333.0
+  ]
+ },
+ {
+  "guid": "0SHj9hMU5F7wiAZh9zZA7j",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   139606.5,
+   9199.0,
+   9333.0
+  ],
+  "end": [
+   139606.5,
+   9467.0,
+   9333.0
+  ]
+ },
+ {
+  "guid": "0E4Onibwb63gJ6GSrpaEyq",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138460.5,
+   9597.0,
+   9333.0
+  ],
+  "end": [
+   138460.5,
+   10363.0,
+   9333.0
+  ]
+ },
+ {
+  "guid": "2N$KLlCJT1xAKeUn4qxqmd",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   139606.5,
+   9597.0,
+   9333.0
+  ],
+  "end": [
+   139606.5,
+   10363.0,
+   9333.0
+  ]
+ },
+ {
+  "guid": "1iOFGQ5SPBVgfhTr5Xao9Z",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   138146.5,
+   5309.5,
+   6983.6
+  ],
+  "end": [
+   138146.5,
+   5577.5,
+   6983.6
+  ]
+ },
+ {
+  "guid": "0C6eXlE6H5$O1EXJD3nm7p",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   137000.5,
+   5309.5,
+   6983.6
+  ],
+  "end": [
+   137000.5,
+   5577.5,
+   6983.6
+  ]
+ },
+ {
+  "guid": "1y4HvzMnnBRvhbqxkcioU1",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138146.5,
+   4413.5,
+   6983.6
+  ],
+  "end": [
+   138146.5,
+   5179.5,
+   6983.6
+  ]
+ },
+ {
+  "guid": "1VWNKxEjf1Uhn0hRDWMsk4",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   137000.5,
+   4413.5,
+   6983.6
+  ],
+  "end": [
+   137000.5,
+   5179.5,
+   6983.6
+  ]
+ },
+ {
+  "guid": "2pScA9eHrDAhnt6XWhWImc",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   139606.5,
+   4413.5,
+   6983.6
+  ],
+  "end": [
+   139606.5,
+   5179.5,
+   6983.6
+  ]
+ },
+ {
+  "guid": "1033F6TbDBFPof9nc7Chlg",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138460.5,
+   4413.5,
+   6983.6
+  ],
+  "end": [
+   138460.5,
+   5179.5,
+   6983.6
+  ]
+ },
+ {
+  "guid": "0VH9IW4J5DtRRMKCbpwsOB",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   137000.5,
+   9597.0,
+   4634.0
+  ],
+  "end": [
+   137000.5,
+   10363.0,
+   4634.0
+  ]
+ },
+ {
+  "guid": "2iT7X9MePCOw8u9eDNT3tg",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138146.5,
+   9597.0,
+   4634.0
+  ],
+  "end": [
+   138146.5,
+   10363.0,
+   4634.0
+  ]
+ },
+ {
+  "guid": "3G46I_Ur1BAussS7cUSyIn",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   138460.5,
+   9199.0,
+   4634.0
+  ],
+  "end": [
+   138460.5,
+   9467.0,
+   4634.0
+  ]
+ },
+ {
+  "guid": "2uf_eD4w1CgwBxogc1d9c_",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   139606.5,
+   9199.0,
+   4634.0
+  ],
+  "end": [
+   139606.5,
+   9467.0,
+   4634.0
+  ]
+ },
+ {
+  "guid": "25paVcoPj91BjdGTpjq7gh",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138460.5,
+   9597.0,
+   4634.0
+  ],
+  "end": [
+   138460.5,
+   10363.0,
+   4634.0
+  ]
+ },
+ {
+  "guid": "2QpZ8quIf3FxyVzm56UHZc",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   139606.5,
+   9597.0,
+   4634.0
+  ],
+  "end": [
+   139606.5,
+   10363.0,
+   4634.0
+  ]
+ },
+ {
+  "guid": "1PIIe0FGPCW9acxYuUwloR",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   138146.5,
+   5309.5,
+   2284.5
+  ],
+  "end": [
+   138146.5,
+   5577.5,
+   2284.5
+  ]
+ },
+ {
+  "guid": "1BeycrcD94ExOYXd6zyGcN",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 268.0,
+  "weight": 1.82,
+  "start": [
+   137000.5,
+   5309.5,
+   2284.5
+  ],
+  "end": [
+   137000.5,
+   5577.5,
+   2284.5
+  ]
+ },
+ {
+  "guid": "3pu0yKCqv6q8vVoakfLwQn",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   139598.5,
+   9184.0,
+   9260.0
+  ],
+  "end": [
+   139598.5,
+   9184.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "2wO4TgfoX34uv4ztAzWTYe",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   138468.5,
+   9184.0,
+   9260.0
+  ],
+  "end": [
+   138468.5,
+   9184.0,
+   9360.0
+  ]
+ },
+ {
+  "guid": "13it54U11BW9YFiIkF08I3",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L100x10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   138443.5,
+   9142.3,
+   9323.3
+  ],
+  "end": [
+   139623.5,
+   9142.3,
+   9323.3
+  ]
+ },
+ {
+  "guid": "2uGVB62FX4UgpwWbAU63Gh",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   137008.5,
+   5592.5,
+   6910.6
+  ],
+  "end": [
+   137008.5,
+   5592.5,
+   7010.6
+  ]
+ },
+ {
+  "guid": "0npwHol3DCPemWkPf6WOWO",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   138138.5,
+   5592.5,
+   6910.6
+  ],
+  "end": [
+   138138.5,
+   5592.5,
+   7010.6
+  ]
+ },
+ {
+  "guid": "1mpoLzF319xPVSEivHZT$U",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L100x10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   136983.5,
+   5634.2,
+   6973.9
+  ],
+  "end": [
+   138163.5,
+   5634.2,
+   6973.9
+  ]
+ },
+ {
+  "guid": "3IihiJod1ChwzBz1cuohf4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   139598.5,
+   9184.0,
+   4561.0
+  ],
+  "end": [
+   139598.5,
+   9184.0,
+   4661.0
+  ]
+ },
+ {
+  "guid": "0wOaS8qib2qBtu$m4F3sf7",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   138468.5,
+   9184.0,
+   4561.0
+  ],
+  "end": [
+   138468.5,
+   9184.0,
+   4661.0
+  ]
+ },
+ {
+  "guid": "3eJC5TtmnFCezTUw2egubL",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L100x10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   138443.5,
+   9142.3,
+   4624.4
+  ],
+  "end": [
+   139623.5,
+   9142.3,
+   4624.4
+  ]
+ },
+ {
+  "guid": "2rGFSJFGHCtRQqBTwZVVPY",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   137008.5,
+   5592.5,
+   2211.5
+  ],
+  "end": [
+   137008.5,
+   5592.5,
+   2311.5
+  ]
+ },
+ {
+  "guid": "0E1sG_XobDERR_vmYd46Td",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   138138.5,
+   5592.5,
+   2211.5
+  ],
+  "end": [
+   138138.5,
+   5592.5,
+   2311.5
+  ]
+ },
+ {
+  "guid": "3tiXB7ttzFPenegNeMnRnD",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L100x10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   136983.5,
+   5634.2,
+   2274.8
+  ],
+  "end": [
+   138163.5,
+   5634.2,
+   2274.8
+  ]
+ },
+ {
+  "guid": "1x4EvxWzXEFO8eza$WaOQO",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138146.5,
+   4413.5,
+   2284.5
+  ],
+  "end": [
+   138146.5,
+   5179.5,
+   2284.5
+  ]
+ },
+ {
+  "guid": "3rh6Uo66X3hgDevTh6W1so",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   137000.5,
+   4413.5,
+   2284.5
+  ],
+  "end": [
+   137000.5,
+   5179.5,
+   2284.5
+  ]
+ },
+ {
+  "guid": "1R3jJi2UXCvPoLUdrQcPt3",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   139606.5,
+   4413.5,
+   2284.5
+  ],
+  "end": [
+   139606.5,
+   5179.5,
+   2284.5
+  ]
+ },
+ {
+  "guid": "1lNHTky3bEIulnvRH7Mrdb",
+  "ifc": "IfcBeam",
+  "name": "ANGLE",
+  "profile": "L75x6",
+  "material": "STEEL/S275",
+  "length": 766.0,
+  "weight": 5.19,
+  "start": [
+   138460.5,
+   4413.5,
+   2284.5
+  ],
+  "end": [
+   138460.5,
+   5179.5,
+   2284.5
+  ]
+ },
+ {
+  "guid": "3iq5rlolv1OQiIWKdrItIK",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1354.1,
+  "weight": 20.2,
+  "start": [
+   136547.3,
+   4277.5,
+   5653.0
+  ],
+  "end": [
+   135688.4,
+   4277.5,
+   6699.8
+  ]
+ },
+ {
+  "guid": "3uYo1pDTn2F8iHSrWkfkBM",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1354.1,
+  "weight": 20.2,
+  "start": [
+   136547.3,
+   4194.2,
+   5653.0
+  ],
+  "end": [
+   135688.4,
+   4194.2,
+   6699.8
+  ]
+ },
+ {
+  "guid": "3a50$kfaLFFxacIo$jaKsb",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1172.5,
+  "weight": 17.49,
+  "start": [
+   100903.3,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   100903.3,
+   18996.6,
+   5505.2
+  ]
+ },
+ {
+  "guid": "2xVcUly0PCixBbSi3CyUmI",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1172.5,
+  "weight": 17.49,
+  "start": [
+   100986.7,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   100986.7,
+   18996.6,
+   5505.2
+  ]
+ },
+ {
+  "guid": "3AajDgq615DxcUU6gjPVM2",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1072.5,
+  "weight": 16.0,
+  "start": [
+   102103.3,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   102103.3,
+   18911.2,
+   5557.3
+  ]
+ },
+ {
+  "guid": "20BARqbO922wHsFt79C89x",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1072.5,
+  "weight": 16.0,
+  "start": [
+   102186.7,
+   17995.8,
+   6115.9
+  ],
+  "end": [
+   102186.7,
+   18911.2,
+   5557.3
+  ]
+ },
+ {
+  "guid": "0z_jpkl$f0eBmpu7bzDF36",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1149.5,
+  "weight": 17.14,
+  "start": [
+   100903.3,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   100903.3,
+   18963.9,
+   8448.1
+  ]
+ },
+ {
+  "guid": "1KmY86R6jEwv4cm0aQ5iCB",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1149.5,
+  "weight": 17.14,
+  "start": [
+   100986.7,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   100986.7,
+   18963.9,
+   8448.1
+  ]
+ },
+ {
+  "guid": "0vFBH3Kqz4GOoraHu21oYO",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 16.15,
+  "start": [
+   102103.3,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   102103.3,
+   18906.9,
+   8482.0
+  ]
+ },
+ {
+  "guid": "2iS2e6QeTEfhrk2ol1iHhy",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1477.2,
+  "weight": 22.03,
+  "start": [
+   136522.3,
+   10579.7,
+   7907.8
+  ],
+  "end": [
+   135585.3,
+   10579.7,
+   9049.8
+  ]
+ },
+ {
+  "guid": "3$c45jnj5E5ePMKcuzunC7",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1477.2,
+  "weight": 22.03,
+  "start": [
+   136522.3,
+   10496.3,
+   7907.8
+  ],
+  "end": [
+   135585.3,
+   10496.3,
+   9049.8
+  ]
+ },
+ {
+  "guid": "08R2pl4Jz4wBBauz1$JUHK",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1598.7,
+  "weight": 23.84,
+  "start": [
+   136599.3,
+   9289.7,
+   7813.9
+  ],
+  "end": [
+   135585.3,
+   9289.7,
+   9049.8
+  ]
+ },
+ {
+  "guid": "08nCWIrGH8Xf9mU9oo17h8",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1598.7,
+  "weight": 23.84,
+  "start": [
+   136599.3,
+   9206.3,
+   7813.9
+  ],
+  "end": [
+   135585.3,
+   9206.3,
+   9049.8
+  ]
+ },
+ {
+  "guid": "1G8EuLMFnCNRAZgTjDjSff",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1436.9,
+  "weight": 21.43,
+  "start": [
+   136599.3,
+   5567.5,
+   5589.5
+  ],
+  "end": [
+   135687.9,
+   5567.5,
+   6700.4
+  ]
+ },
+ {
+  "guid": "2zo5uR_NH1_uuo75jHKF9e",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1436.9,
+  "weight": 21.43,
+  "start": [
+   136599.3,
+   5484.2,
+   5589.5
+  ],
+  "end": [
+   135687.9,
+   5484.2,
+   6700.4
+  ]
+ },
+ {
+  "guid": "2gN6l4uAH5kPw$WGGuxpjw",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 572.6,
+  "weight": 19.81,
+  "start": [
+   135017.4,
+   4236.3,
+   6702.5
+  ],
+  "end": [
+   135552.9,
+   4236.3,
+   6843.0
+  ]
+ },
+ {
+  "guid": "2aBnXliXL8GBO98XmnImfJ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 573.8,
+  "weight": 19.85,
+  "start": [
+   135017.6,
+   5530.8,
+   6702.2
+  ],
+  "end": [
+   135553.8,
+   5530.8,
+   6843.6
+  ]
+ },
+ {
+  "guid": "35uoD46$fCl9DghdPKWVoE",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   102145.0,
+   19078.8,
+   1764.3
+  ],
+  "end": [
+   102145.0,
+   22224.2,
+   1764.3
+  ]
+ },
+ {
+  "guid": "3a37hocoP7ZwreBtF7u11Z",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   102145.0,
+   19078.8,
+   6084.3
+  ],
+  "end": [
+   102145.0,
+   22224.2,
+   6084.3
+  ]
+ },
+ {
+  "guid": "2PzH6hslb3tuzT5FMEKAcC",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   102145.0,
+   19078.8,
+   3924.3
+  ],
+  "end": [
+   102145.0,
+   22224.2,
+   3924.3
+  ]
+ },
+ {
+  "guid": "0uJLS95yrEMAneO3y6I0Pi",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   96145.0,
+   19078.8,
+   3924.3
+  ],
+  "end": [
+   96145.0,
+   22224.2,
+   3924.3
+  ]
+ },
+ {
+  "guid": "01hlddNxjEe8vIvqLw8YlD",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   96145.0,
+   19078.8,
+   6264.3
+  ],
+  "end": [
+   96145.0,
+   22224.2,
+   6264.3
+  ]
+ },
+ {
+  "guid": "25awho12TB4x9PbPd1kvVR",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 242.3,
+  "weight": 8.38,
+  "start": [
+   136728.7,
+   9259.0,
+   9235.0
+  ],
+  "end": [
+   136971.0,
+   9259.0,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2rb3ISR9HAdfoX8J74cXuF",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   97440.0,
+   21942.4,
+   8227.0
+  ],
+  "end": [
+   97440.0,
+   21942.4,
+   8327.0
+  ]
+ },
+ {
+  "guid": "3q8rXovrf4WPh9cQpSPLtB",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   97440.0,
+   20812.4,
+   8227.0
+  ],
+  "end": [
+   97440.0,
+   20812.4,
+   8327.0
+  ]
+ },
+ {
+  "guid": "1rZWmKDYHBC9z_QCmllbWj",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   97440.0,
+   21942.4,
+   4000.0
+  ],
+  "end": [
+   97440.0,
+   21942.4,
+   4100.0
+  ]
+ },
+ {
+  "guid": "0zrQvbRcr7rgghkBbTadU8",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   97440.0,
+   20812.4,
+   4000.0
+  ],
+  "end": [
+   97440.0,
+   20812.4,
+   4100.0
+  ]
+ },
+ {
+  "guid": "0l0wlySeT3tgXgHddOBUiX",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   100800.0,
+   19352.4,
+   1840.0
+  ],
+  "end": [
+   100800.0,
+   19352.4,
+   1940.0
+  ]
+ },
+ {
+  "guid": "1YK0EObLP4tQWV7yh0P22t",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   100800.0,
+   20482.4,
+   1840.0
+  ],
+  "end": [
+   100800.0,
+   20482.4,
+   1940.0
+  ]
+ },
+ {
+  "guid": "2EBfzzSt1CLAdSUq7azoiO",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   100799.9,
+   19355.4,
+   6160.0
+  ],
+  "end": [
+   100799.9,
+   19355.4,
+   6260.0
+  ]
+ },
+ {
+  "guid": "0q7O1QJD19NuyWW8fnAMvy",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "PLT10x70",
+  "material": "STEEL/S355",
+  "length": 100.0,
+  "weight": 0.55,
+  "start": [
+   100800.0,
+   20482.4,
+   6160.0
+  ],
+  "end": [
+   100800.0,
+   20482.4,
+   6260.0
+  ]
+ },
+ {
+  "guid": "0WUsdl3svCiOAwlp_gatW4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 16.15,
+  "start": [
+   102186.7,
+   17975.9,
+   9035.6
+  ],
+  "end": [
+   102186.7,
+   18906.9,
+   8482.0
+  ]
+ },
+ {
+  "guid": "1Pex3YteT8LRB3mhTy0J7R",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1177.0,
+  "weight": 17.56,
+  "start": [
+   100758.3,
+   19330.3,
+   6223.3
+  ],
+  "end": [
+   100758.3,
+   20507.4,
+   6223.3
+  ]
+ },
+ {
+  "guid": "1SU2vhyor6CRRZa_3z8SmT",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   100758.3,
+   19327.4,
+   1903.3
+  ],
+  "end": [
+   100758.3,
+   20507.4,
+   1903.3
+  ]
+ },
+ {
+  "guid": "2F455BR41Eo9c5H04UYkDu",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   97481.7,
+   20787.4,
+   8290.3
+  ],
+  "end": [
+   97481.7,
+   21967.4,
+   8290.3
+  ]
+ },
+ {
+  "guid": "2HXmGWXXb8NwVoyS0MgyNV",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "L100*100*10",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 17.6,
+  "start": [
+   97481.7,
+   20787.4,
+   4063.3
+  ],
+  "end": [
+   97481.7,
+   21967.4,
+   4063.3
+  ]
+ },
+ {
+  "guid": "2QEfGSaFn2985De9kI$Wli",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 465.1,
+  "weight": 16.09,
+  "start": [
+   138386.2,
+   5704.5,
+   6769.6
+  ],
+  "end": [
+   138386.2,
+   5445.9,
+   7229.9
+  ]
+ },
+ {
+  "guid": "3qezAFwgvCdOFxZwPxypxc",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 465.1,
+  "weight": 16.09,
+  "start": [
+   139680.7,
+   5704.5,
+   6769.6
+  ],
+  "end": [
+   139680.7,
+   5445.9,
+   7229.9
+  ]
+ },
+ {
+  "guid": "1BZEW8QXX67h8l7555HMDJ",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 465.1,
+  "weight": 16.09,
+  "start": [
+   138220.8,
+   9072.0,
+   4420.0
+  ],
+  "end": [
+   138220.8,
+   9330.6,
+   4880.3
+  ]
+ },
+ {
+  "guid": "1SOokByeL3VAW0lS9quni$",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 465.1,
+  "weight": 16.09,
+  "start": [
+   136926.3,
+   9072.0,
+   4420.0
+  ],
+  "end": [
+   136926.3,
+   9330.6,
+   4880.3
+  ]
+ },
+ {
+  "guid": "1YdypOKWT4zg9JHUAqK08y",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 465.1,
+  "weight": 16.09,
+  "start": [
+   139680.7,
+   5704.5,
+   2070.5
+  ],
+  "end": [
+   139680.7,
+   5445.9,
+   2530.7
+  ]
+ },
+ {
+  "guid": "12WB9nrVL5bAHLT9QhN5qE",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   97925.0,
+   20732.4,
+   27.5
+  ],
+  "end": [
+   98215.0,
+   20732.4,
+   27.5
+  ]
+ },
+ {
+  "guid": "27P7_ZDnj6ARF7okLjt3Ro",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   101947.5,
+   22229.0,
+   -85.0
+  ],
+  "end": [
+   102342.5,
+   22229.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "3TWSkU5gPCcALGlQOmpQS8",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   95947.5,
+   22229.0,
+   -85.0
+  ],
+  "end": [
+   96342.5,
+   22229.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "3_Fpj8OLf0UxPOqX3Xpu4q",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   97925.0,
+   22022.4,
+   27.5
+  ],
+  "end": [
+   98215.0,
+   22022.4,
+   27.5
+  ]
+ },
+ {
+  "guid": "0apZ9fcYn20RhSRPfZF79Q",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   101947.5,
+   19074.0,
+   -85.0
+  ],
+  "end": [
+   102342.5,
+   19074.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "1vi_groNv64x6iYtpomKos",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   95947.5,
+   19074.0,
+   -85.0
+  ],
+  "end": [
+   96342.5,
+   19074.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "1kYu1jHznFRgW$q6Cg6JWp",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1576.8,
+  "weight": 54.55,
+  "start": [
+   102142.7,
+   17492.4,
+   9235.0
+  ],
+  "end": [
+   102142.7,
+   19069.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "12ESmTPNf0Qv2t$Dqf6d2q",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1720.2,
+  "weight": 59.51,
+  "start": [
+   102153.4,
+   17346.9,
+   6326.7
+  ],
+  "end": [
+   102141.7,
+   19071.3,
+   6298.0
+  ]
+ },
+ {
+  "guid": "0gpX0_jOL5EOHOqvtOTqP7",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 3141.5,
+  "weight": 280.17,
+  "start": [
+   96145.0,
+   19080.8,
+   2269.9
+  ],
+  "end": [
+   96145.0,
+   22222.2,
+   2269.9
+  ]
+ },
+ {
+  "guid": "2vZDcBaqb9kAsyvu9dVXAT",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   96145.0,
+   19078.8,
+   8151.3
+  ],
+  "end": [
+   96145.0,
+   22224.2,
+   8151.3
+  ]
+ },
+ {
+  "guid": "0gZWNNqivA19Lkx$ArD4s4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3145.5,
+  "weight": 108.82,
+  "start": [
+   102142.7,
+   19078.8,
+   9235.0
+  ],
+  "end": [
+   102142.7,
+   22224.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0760IAwgPEEhNjfQeU7Pqv",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   100843.2,
+   22025.2,
+   6135.5
+  ],
+  "end": [
+   102052.2,
+   22009.7,
+   6097.2
+  ]
+ },
+ {
+  "guid": "0cznBkFE1168uvVp2nSQsP",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1069.0,
+  "weight": 36.98,
+  "start": [
+   100982.6,
+   19272.3,
+   6127.0
+  ],
+  "end": [
+   102051.7,
+   19287.8,
+   6103.0
+  ]
+ },
+ {
+  "guid": "0SGpMmf6P3C8wCrY6HBGO4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   100847.0,
+   20730.1,
+   6138.7
+  ],
+  "end": [
+   102050.2,
+   20730.1,
+   6131.5
+  ]
+ },
+ {
+  "guid": "0MKJiZjzz7t931f$t_mwVO",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.6,
+  "weight": 41.26,
+  "start": [
+   96237.8,
+   19285.0,
+   8164.3
+  ],
+  "end": [
+   97437.6,
+   19269.6,
+   8202.3
+  ]
+ },
+ {
+  "guid": "2oBiZzzpTF5B68AF1EPdJ4",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   96239.8,
+   20564.6,
+   8198.6
+  ],
+  "end": [
+   97433.7,
+   20564.6,
+   8205.6
+  ]
+ },
+ {
+  "guid": "050NSWyuj3EAQF$Hut$leC",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 37.47,
+  "start": [
+   96238.3,
+   22009.6,
+   8170.0
+  ],
+  "end": [
+   97321.7,
+   22025.1,
+   8194.0
+  ]
+ },
+ {
+  "guid": "3VtavPEZ59cwBEid6EyRhj",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1085.9,
+  "weight": 37.57,
+  "start": [
+   96239.6,
+   20730.1,
+   3978.9
+  ],
+  "end": [
+   97327.3,
+   20730.1,
+   3970.8
+  ]
+ },
+ {
+  "guid": "1yPV6s$hL5o9hDF39hKil9",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   96236.7,
+   19288.5,
+   3923.5
+  ],
+  "end": [
+   97439.2,
+   19269.1,
+   3977.3
+  ]
+ },
+ {
+  "guid": "2FUWHIEFX4Awdtyl9GohRR",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1085.9,
+  "weight": 37.57,
+  "start": [
+   96238.3,
+   22009.6,
+   3943.2
+  ],
+  "end": [
+   97324.5,
+   22025.1,
+   3966.8
+  ]
+ },
+ {
+  "guid": "0h6aL875r7Zhh$e00frHtN",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1072.1,
+  "weight": 37.09,
+  "start": [
+   100976.4,
+   20564.6,
+   1810.8
+  ],
+  "end": [
+   102050.4,
+   20564.6,
+   1819.0
+  ]
+ },
+ {
+  "guid": "3NPIXEDfv4XRj2Wc05KoBi",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1192.5,
+  "weight": 41.26,
+  "start": [
+   96239.8,
+   20564.6,
+   3971.5
+  ],
+  "end": [
+   97433.7,
+   20564.6,
+   3978.7
+  ]
+ },
+ {
+  "guid": "3g3jeYMO112wmL45FvQhpi",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   100846.9,
+   20730.1,
+   1818.7
+  ],
+  "end": [
+   102050.2,
+   20730.1,
+   1811.5
+  ]
+ },
+ {
+  "guid": "3AsmyuAEnENeKKW2NeHLKZ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1083.1,
+  "weight": 37.47,
+  "start": [
+   96239.6,
+   20730.1,
+   8205.8
+  ],
+  "end": [
+   97324.6,
+   20730.1,
+   8198.0
+  ]
+ },
+ {
+  "guid": "2_xOyPlOvDVRbd_0c_mJRm",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1069.0,
+  "weight": 36.98,
+  "start": [
+   100979.7,
+   20564.6,
+   6130.9
+  ],
+  "end": [
+   102050.4,
+   20564.6,
+   6138.8
+  ]
+ },
+ {
+  "guid": "1H1Jz2R71D_9vmCyJLEnaP",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1578.9,
+  "weight": 54.62,
+  "start": [
+   100947.2,
+   17492.4,
+   9235.0
+  ],
+  "end": [
+   100947.2,
+   19071.3,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2PoScsTvL3ZhVi4xU4jd1Y",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   97242.2,
+   20787.4,
+   3975.0
+  ],
+  "end": [
+   97242.2,
+   21967.4,
+   3975.0
+  ]
+ },
+ {
+  "guid": "2xhypvKTb4BePzhBCdz85G",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   97242.2,
+   19327.4,
+   3975.0
+  ],
+  "end": [
+   97242.2,
+   20507.4,
+   3975.0
+  ]
+ },
+ {
+  "guid": "3kYC7kky51wBXGGDJMN1n$",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   97242.2,
+   20787.4,
+   8194.0
+  ],
+  "end": [
+   97242.2,
+   21967.4,
+   8194.0
+  ]
+ },
+ {
+  "guid": "1YMGT24ID4Pe6Zg9UXpy0b",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   97242.2,
+   19327.4,
+   8194.0
+  ],
+  "end": [
+   97242.2,
+   20507.4,
+   8194.0
+  ]
+ },
+ {
+  "guid": "3AmjzOlZ17WQBk68TiY08b",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   101062.7,
+   19327.4,
+   1815.0
+  ],
+  "end": [
+   101062.7,
+   20507.4,
+   1815.0
+  ]
+ },
+ {
+  "guid": "25OsRU22b6uA1vZoMm9egT",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   101062.7,
+   20787.4,
+   1815.0
+  ],
+  "end": [
+   101062.7,
+   21967.4,
+   1815.0
+  ]
+ },
+ {
+  "guid": "2YX5DhWt17gBdFVv_sv6t1",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1177.3,
+  "weight": 40.73,
+  "start": [
+   101062.7,
+   19330.1,
+   6135.0
+  ],
+  "end": [
+   101062.7,
+   20507.4,
+   6135.0
+  ]
+ },
+ {
+  "guid": "3kXCfIt1rFpfm8TnNZYHes",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1070.0,
+  "weight": 37.02,
+  "start": [
+   101010.0,
+   17896.9,
+   6315.0
+  ],
+  "end": [
+   102080.0,
+   17896.9,
+   6315.0
+  ]
+ },
+ {
+  "guid": "1GjV5qaMbDcA0AF4O8Rxhh",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1576.8,
+  "weight": 54.55,
+  "start": [
+   100936.4,
+   17346.4,
+   6328.8
+  ],
+  "end": [
+   100948.3,
+   18928.3,
+   6296.3
+  ]
+ },
+ {
+  "guid": "0Q6wX5Fn94KvRMz9MvwmHZ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 4497.0,
+  "weight": 401.06,
+  "start": [
+   96333.4,
+   19074.0,
+   8196.9
+  ],
+  "end": [
+   100830.4,
+   19074.0,
+   8196.9
+  ]
+ },
+ {
+  "guid": "1mp2bMTG5AIw2e41OBnkG5",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   19074.0,
+   6309.8
+  ],
+  "end": [
+   101956.6,
+   19074.0,
+   6309.8
+  ]
+ },
+ {
+  "guid": "2$VasQJOf46ALM1rsjtJl2",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   19074.0,
+   3969.8
+  ],
+  "end": [
+   101956.6,
+   19074.0,
+   3969.8
+  ]
+ },
+ {
+  "guid": "1JkigW8sj8JADmqvC$IFf0",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   19074.0,
+   2269.9
+  ],
+  "end": [
+   101956.6,
+   19074.0,
+   2269.9
+  ]
+ },
+ {
+  "guid": "3l0$vK5v1CNOBVvmMGzKo9",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   22229.0,
+   8196.9
+  ],
+  "end": [
+   101956.6,
+   22229.0,
+   8196.9
+  ]
+ },
+ {
+  "guid": "2gEPH95sn6RRh_RItRiYh2",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   22229.0,
+   6309.8
+  ],
+  "end": [
+   101956.6,
+   22229.0,
+   6309.8
+  ]
+ },
+ {
+  "guid": "2jfRiPIcn6leOOHwrC0trr",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   22229.0,
+   3969.8
+  ],
+  "end": [
+   101956.6,
+   22229.0,
+   3969.8
+  ]
+ },
+ {
+  "guid": "3Udx9RCfPEfQlDONIpF4ZM",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1070.0,
+  "weight": 37.02,
+  "start": [
+   101010.0,
+   17545.2,
+   9235.0
+  ],
+  "end": [
+   102080.0,
+   17545.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2BRjbR1I55Qf2E0wwE9lfD",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC152*152*23",
+  "material": "STEEL/S275",
+  "length": 889.0,
+  "weight": 20.71,
+  "start": [
+   101067.6,
+   19074.0,
+   9283.8
+  ],
+  "end": [
+   101956.6,
+   19074.0,
+   9283.8
+  ]
+ },
+ {
+  "guid": "3ToaJ0yvz3DuUrFozsYNIm",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.4,
+  "weight": 40.84,
+  "start": [
+   100936.5,
+   20787.0,
+   9235.0
+  ],
+  "end": [
+   100936.5,
+   21967.4,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2rNwGBIov2ZPvOVSyrJT0z",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   101062.7,
+   20787.4,
+   6135.0
+  ],
+  "end": [
+   101062.7,
+   21967.4,
+   6135.0
+  ]
+ },
+ {
+  "guid": "0$mu6rWF9An9KyoxEDk01S",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3025.1,
+  "weight": 104.65,
+  "start": [
+   99054.9,
+   22024.6,
+   9236.3
+  ],
+  "end": [
+   102080.1,
+   22024.6,
+   9232.8
+  ]
+ },
+ {
+  "guid": "2SyPirTgj7zOpscVzWS_bZ",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3025.0,
+  "weight": 104.65,
+  "start": [
+   99054.9,
+   20730.1,
+   9236.3
+  ],
+  "end": [
+   102080.1,
+   20729.5,
+   9233.7
+  ]
+ },
+ {
+  "guid": "2gvoe5JArDUgb782MFTGBC",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1072.1,
+  "weight": 37.09,
+  "start": [
+   100979.3,
+   19269.6,
+   1806.9
+  ],
+  "end": [
+   102051.7,
+   19285.1,
+   1783.1
+  ]
+ },
+ {
+  "guid": "0u2uU28EH9P80lbbEXsEOe",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1201.8,
+  "weight": 41.58,
+  "start": [
+   100843.2,
+   22025.2,
+   1815.5
+  ],
+  "end": [
+   102052.2,
+   22009.7,
+   1777.2
+  ]
+ },
+ {
+  "guid": "3VEi8f1C56rPh7NxGTLsBa",
+  "ifc": "IfcBeam",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 163.2,
+  "weight": 5.65,
+  "start": [
+   97922.1,
+   22024.6,
+   134.2
+  ],
+  "end": [
+   98195.4,
+   22024.6,
+   36.2
+  ]
+ },
+ {
+  "guid": "2S7m2foKfEJfY$KohzHNot",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5623.2,
+  "weight": 501.5,
+  "start": [
+   96333.4,
+   22229.0,
+   2269.9
+  ],
+  "end": [
+   101956.6,
+   22229.0,
+   2269.9
+  ]
+ },
+ {
+  "guid": "2WNfnI8pX0Zu_zqrFukfSf",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1426.0,
+  "weight": 49.33,
+  "start": [
+   135295.2,
+   10535.7,
+   9235.0
+  ],
+  "end": [
+   136721.2,
+   10535.7,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0$DFzR8eHFFv5ug6pVMi4X",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 71.58,
+  "start": [
+   136730.8,
+   10463.0,
+   6909.0
+  ],
+  "end": [
+   139876.2,
+   10463.0,
+   6909.0
+  ]
+ },
+ {
+  "guid": "3dvym01o9ES8jQbc$mUoVQ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   136730.8,
+   4240.0,
+   2135.8
+  ],
+  "end": [
+   139876.2,
+   4240.0,
+   2135.8
+  ]
+ },
+ {
+  "guid": "0mnt44K$T2JQ11zmXZ6wco",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 280.53,
+  "start": [
+   136730.8,
+   10463.0,
+   2181.3
+  ],
+  "end": [
+   139876.2,
+   10463.0,
+   2181.3
+  ]
+ },
+ {
+  "guid": "0h3zFvVmn9KgBYMu9yWzuJ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   138443.5,
+   9529.7,
+   9235.0
+  ],
+  "end": [
+   139623.5,
+   9529.7,
+   9235.0
+  ]
+ },
+ {
+  "guid": "34IV0cXbb9wA0$q$J$5Zgp",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1322.5,
+  "weight": 45.75,
+  "start": [
+   137001.0,
+   9259.0,
+   9235.0
+  ],
+  "end": [
+   138323.5,
+   9259.0,
+   9235.0
+  ]
+ },
+ {
+  "guid": "3Xp8RIyoP1mwlzxw9Kz7rj",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   138443.5,
+   9529.7,
+   4536.0
+  ],
+  "end": [
+   139623.5,
+   9529.7,
+   4536.0
+  ]
+ },
+ {
+  "guid": "2Y$xnlqafBsOZINLadPpfa",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   136983.5,
+   9529.7,
+   4536.0
+  ],
+  "end": [
+   138163.5,
+   9529.7,
+   4536.0
+  ]
+ },
+ {
+  "guid": "0W7T5kaA50PfpgY9N4iw87",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   136983.5,
+   5246.8,
+   2186.5
+  ],
+  "end": [
+   138163.5,
+   5246.8,
+   2186.5
+  ]
+ },
+ {
+  "guid": "0cDmh42OP7NA84HBhFHnO9",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   138443.5,
+   5246.8,
+   2186.5
+  ],
+  "end": [
+   139623.5,
+   5246.8,
+   2186.5
+  ]
+ },
+ {
+  "guid": "1vzu8UxKD0xPEsk$P8MubD",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   136983.5,
+   5246.8,
+   6885.6
+  ],
+  "end": [
+   138163.5,
+   5246.8,
+   6885.6
+  ]
+ },
+ {
+  "guid": "0wky9j_PfDiBGcm$j5DBRN",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   138443.5,
+   5246.8,
+   6885.6
+  ],
+  "end": [
+   139623.5,
+   5246.8,
+   6885.6
+  ]
+ },
+ {
+  "guid": "1PNP$ikZD8vOJ3943pfT66",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1353.1,
+  "weight": 46.81,
+  "start": [
+   139666.0,
+   4334.4,
+   2160.4
+  ],
+  "end": [
+   139682.1,
+   5688.2,
+   2170.9
+  ]
+ },
+ {
+  "guid": "3aSgJEoszEYgFxfBMDi9S0",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1502.6,
+  "weight": 51.98,
+  "start": [
+   136941.0,
+   4333.3,
+   2149.0
+  ],
+  "end": [
+   136925.8,
+   5841.6,
+   2186.8
+  ]
+ },
+ {
+  "guid": "0RzS52UdP5Xfua_KkVIIdb",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1353.1,
+  "weight": 46.81,
+  "start": [
+   138386.2,
+   4333.3,
+   2198.2
+  ],
+  "end": [
+   138386.2,
+   5690.6,
+   2172.4
+  ]
+ },
+ {
+  "guid": "0CrXW61oz0Yf6qHwXUnsI6",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1502.6,
+  "weight": 51.98,
+  "start": [
+   139681.2,
+   8934.9,
+   4536.2
+  ],
+  "end": [
+   139666.0,
+   10443.2,
+   4498.6
+  ]
+ },
+ {
+  "guid": "3I4W$0lS5AnRTJPJGE3b4Z",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1353.1,
+  "weight": 46.81,
+  "start": [
+   136924.9,
+   9088.4,
+   4520.5
+  ],
+  "end": [
+   136941.0,
+   10442.1,
+   4510.0
+  ]
+ },
+ {
+  "guid": "1kpzpJZ8H7IPVLX0X4S_9Q",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1502.6,
+  "weight": 51.98,
+  "start": [
+   138386.2,
+   8938.0,
+   4538.9
+  ],
+  "end": [
+   138386.2,
+   10441.5,
+   4533.3
+  ]
+ },
+ {
+  "guid": "2R4dm0LVH6CAAWFEtYSZUK",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1353.1,
+  "weight": 46.81,
+  "start": [
+   139666.0,
+   4334.4,
+   6859.6
+  ],
+  "end": [
+   139682.1,
+   5688.2,
+   6870.1
+  ]
+ },
+ {
+  "guid": "28bxXXJY999PQULhfexgZV",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1502.6,
+  "weight": 51.98,
+  "start": [
+   136941.0,
+   4333.3,
+   6848.1
+  ],
+  "end": [
+   136925.8,
+   5841.6,
+   6885.9
+  ]
+ },
+ {
+  "guid": "17Tjw51GDFGOGGEiPbBVaR",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1502.6,
+  "weight": 51.98,
+  "start": [
+   138220.8,
+   4335.0,
+   6882.8
+  ],
+  "end": [
+   138220.8,
+   5838.5,
+   6888.5
+  ]
+ },
+ {
+  "guid": "3Cgs4uz959geLJEBMxlJYD",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   136928.5,
+   9068.0,
+   27.5
+  ],
+  "end": [
+   136928.5,
+   9358.0,
+   27.5
+  ]
+ },
+ {
+  "guid": "34odwyjdT1DB8VucCgTriX",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT15x130",
+  "material": "STEEL/S355",
+  "length": 290.0,
+  "weight": 4.44,
+  "start": [
+   138218.5,
+   9068.0,
+   27.5
+  ],
+  "end": [
+   138218.5,
+   9358.0,
+   27.5
+  ]
+ },
+ {
+  "guid": "2SYb2RZar6LvMlBb_RlIA0",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1180.0,
+  "weight": 40.82,
+  "start": [
+   135673.0,
+   4293.5,
+   6885.0
+  ],
+  "end": [
+   135673.0,
+   5473.5,
+   6885.0
+  ]
+ },
+ {
+  "guid": "12BAZSbKj8bAjJNqeEzCsa",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1214.3,
+  "weight": 42.01,
+  "start": [
+   135506.2,
+   4236.3,
+   6888.6
+  ],
+  "end": [
+   136721.9,
+   4236.3,
+   6881.6
+  ]
+ },
+ {
+  "guid": "2PhTcvXanBSOeMY69vbbFN",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1112.5,
+  "weight": 38.49,
+  "start": [
+   135507.1,
+   5530.8,
+   6889.5
+  ],
+  "end": [
+   136621.3,
+   5530.8,
+   6881.9
+  ]
+ },
+ {
+  "guid": "0xU9qIkNXCsQ1xfBlGLKlL",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1160.0,
+  "weight": 40.13,
+  "start": [
+   135348.0,
+   9313.0,
+   9235.0
+  ],
+  "end": [
+   135348.0,
+   10473.0,
+   9235.0
+  ]
+ },
+ {
+  "guid": "08SWgV0a54a8WiT2bx7Pqp",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1428.1,
+  "weight": 49.4,
+  "start": [
+   135295.2,
+   9250.2,
+   9235.0
+  ],
+  "end": [
+   136723.3,
+   9250.2,
+   9235.0
+  ]
+ },
+ {
+  "guid": "0feufnDvr7KwjHv463DaPT",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   139881.0,
+   4116.0,
+   -85.0
+  ],
+  "end": [
+   139881.0,
+   4511.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "3nptF7jHv11fBwq3kMc3cF",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   139881.0,
+   10265.5,
+   -85.0
+  ],
+  "end": [
+   139881.0,
+   10660.5,
+   -85.0
+  ]
+ },
+ {
+  "guid": "3LBswlccP3f8NDh2TtxhiB",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   136726.0,
+   4116.0,
+   -85.0
+  ],
+  "end": [
+   136726.0,
+   4511.0,
+   -85.0
+  ]
+ },
+ {
+  "guid": "0Iwfs6rwX3UeZ$uf5CDGqf",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "PLT20x295",
+  "material": "STEEL/S355",
+  "length": 395.0,
+  "weight": 18.29,
+  "start": [
+   136726.0,
+   10265.5,
+   -85.0
+  ],
+  "end": [
+   136726.0,
+   10660.5,
+   -85.0
+  ]
+ },
+ {
+  "guid": "2u7eZqX5PFwuIowz9QfRQZ",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   136730.8,
+   10536.5,
+   4485.3
+  ],
+  "end": [
+   139876.2,
+   10536.5,
+   4485.3
+  ]
+ },
+ {
+  "guid": "2ZdckhZpj0FwlvzZbSZLF0",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB203*102*23",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 71.58,
+  "start": [
+   136730.8,
+   4313.5,
+   4559.4
+  ],
+  "end": [
+   139876.2,
+   4313.5,
+   4559.4
+  ]
+ },
+ {
+  "guid": "2tcmRVY7H1dPgmuVALhauo",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC152*152*30",
+  "material": "STEEL/S355",
+  "length": 887.0,
+  "weight": 26.73,
+  "start": [
+   136726.0,
+   9388.6,
+   9281.2
+  ],
+  "end": [
+   136726.0,
+   10275.6,
+   9281.2
+  ]
+ },
+ {
+  "guid": "3V90RhAHXBmP91hoxx7mPb",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1534.6,
+  "weight": 53.09,
+  "start": [
+   138386.2,
+   8938.0,
+   9237.8
+  ],
+  "end": [
+   138386.2,
+   10473.4,
+   9232.3
+  ]
+ },
+ {
+  "guid": "1Yr6Emom53oBnBRrSo9zKH",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3145.5,
+  "weight": 108.82,
+  "start": [
+   136730.8,
+   10535.7,
+   9235.0
+  ],
+  "end": [
+   139876.2,
+   10535.7,
+   9235.0
+  ]
+ },
+ {
+  "guid": "2$e61$s1f8vvYRJxywIUNo",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 3145.5,
+  "weight": 140.79,
+  "start": [
+   136730.8,
+   4240.0,
+   6834.9
+  ],
+  "end": [
+   139876.2,
+   4240.0,
+   6834.9
+  ]
+ },
+ {
+  "guid": "3H9mRqS_fDhefZaMjVai6c",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1353.1,
+  "weight": 46.81,
+  "start": [
+   138220.8,
+   9085.9,
+   4521.9
+  ],
+  "end": [
+   138220.8,
+   10443.2,
+   4547.8
+  ]
+ },
+ {
+  "guid": "3lw7YW_TjC6eZDDR19EV3F",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1353.1,
+  "weight": 46.81,
+  "start": [
+   138386.2,
+   4333.3,
+   6897.3
+  ],
+  "end": [
+   138386.2,
+   5690.6,
+   6871.5
+  ]
+ },
+ {
+  "guid": "3yWPU8YlX9JQPGMnCtJ8dz",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1502.6,
+  "weight": 51.98,
+  "start": [
+   138220.8,
+   4335.0,
+   2183.7
+  ],
+  "end": [
+   138220.8,
+   5838.6,
+   2189.4
+  ]
+ },
+ {
+  "guid": "1TzVBsZbbCVwicCQ58TgU1",
+  "ifc": "IfcBeam",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 1534.6,
+  "weight": 53.09,
+  "start": [
+   139680.7,
+   8938.0,
+   9237.8
+  ],
+  "end": [
+   139680.7,
+   10473.4,
+   9232.3
+  ]
+ },
+ {
+  "guid": "2$MQfZPNn7LwELRH5_XSTV",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 5766.7,
+  "weight": 258.12,
+  "start": [
+   136726.0,
+   4504.9,
+   6834.9
+  ],
+  "end": [
+   136726.0,
+   10271.6,
+   6834.9
+  ]
+ },
+ {
+  "guid": "0zmoRYV6nDoP4LQ1dqOMoM",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 5766.7,
+  "weight": 258.12,
+  "start": [
+   139881.0,
+   4504.9,
+   6834.9
+  ],
+  "end": [
+   139881.0,
+   10271.6,
+   6834.9
+  ]
+ },
+ {
+  "guid": "1fOfI1Fdz5bxyykzJQ8HOv",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 5766.7,
+  "weight": 258.12,
+  "start": [
+   136726.0,
+   4504.9,
+   4485.3
+  ],
+  "end": [
+   136726.0,
+   10271.6,
+   4485.3
+  ]
+ },
+ {
+  "guid": "1_axf5315Ca8MIVTcE6mdo",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UB356*171*45",
+  "material": "STEEL/S355",
+  "length": 5766.7,
+  "weight": 258.12,
+  "start": [
+   139881.0,
+   4504.9,
+   4485.3
+  ],
+  "end": [
+   139881.0,
+   10271.6,
+   4485.3
+  ]
+ },
+ {
+  "guid": "0N_azOfGX8Efgcr153VnJx",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5772.7,
+  "weight": 514.83,
+  "start": [
+   136726.0,
+   4501.9,
+   2181.3
+  ],
+  "end": [
+   136726.0,
+   10274.6,
+   2181.3
+  ]
+ },
+ {
+  "guid": "0SmuUDJm13pOIDW26aIFJ8",
+  "ifc": "IfcBeam",
+  "name": "BEAM",
+  "profile": "UC254*254*89",
+  "material": "STEEL/S355",
+  "length": 5772.7,
+  "weight": 514.83,
+  "start": [
+   139881.0,
+   4501.9,
+   2181.3
+  ],
+  "end": [
+   139881.0,
+   10274.6,
+   2181.3
+  ]
+ },
+ {
+  "guid": "1aeLGwiLHD6BAO4WHKwxt0",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 2140.3,
+  "weight": 74.04,
+  "start": [
+   24062.9,
+   22024.6,
+   8181.9
+  ],
+  "end": [
+   25915.8,
+   22024.6,
+   9255.1
+  ]
+ },
+ {
+  "guid": "20VVc1pf55sfH78RvXmgqR",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3385.2,
+  "weight": 117.11,
+  "start": [
+   24808.6,
+   22024.6,
+   92.1
+  ],
+  "end": [
+   27712.6,
+   22024.6,
+   1831.7
+  ]
+ },
+ {
+  "guid": "0x2XGx5fLBAA8WPh554IPL",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 2140.3,
+  "weight": 74.04,
+  "start": [
+   24062.9,
+   20730.1,
+   8181.9
+  ],
+  "end": [
+   25915.8,
+   20730.1,
+   9255.1
+  ]
+ },
+ {
+  "guid": "2zXC5Xv954FhVFrf0aV0cj",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4229.8,
+  "weight": 146.33,
+  "start": [
+   24171.8,
+   19270.1,
+   8220.1
+  ],
+  "end": [
+   27841.8,
+   19273.4,
+   6116.9
+  ]
+ },
+ {
+  "guid": "38l$a1piP6ufJWqi$Oh1eI",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4229.8,
+  "weight": 146.33,
+  "start": [
+   24171.8,
+   20564.6,
+   8220.1
+  ],
+  "end": [
+   27841.8,
+   20564.6,
+   6116.9
+  ]
+ },
+ {
+  "guid": "276XBOQhnCtfCEULMvAwOG",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4259.7,
+  "weight": 147.36,
+  "start": [
+   24062.9,
+   22024.6,
+   3955.4
+  ],
+  "end": [
+   27711.2,
+   22024.6,
+   6154.6
+  ]
+ },
+ {
+  "guid": "2P$ztNm3bEfAUCPyLewa7b",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4259.7,
+  "weight": 147.36,
+  "start": [
+   24062.9,
+   20730.1,
+   3955.4
+  ],
+  "end": [
+   27711.2,
+   20730.1,
+   6154.6
+  ]
+ },
+ {
+  "guid": "3d7loYAKnDw81gxwWUBEIF",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4278.8,
+  "weight": 148.02,
+  "start": [
+   24169.7,
+   19270.1,
+   3994.4
+  ],
+  "end": [
+   27840.6,
+   19270.1,
+   1795.6
+  ]
+ },
+ {
+  "guid": "1XhGTCxhr90xwzqz7RC0Ke",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4278.8,
+  "weight": 148.02,
+  "start": [
+   24169.7,
+   20564.6,
+   3994.4
+  ],
+  "end": [
+   27840.6,
+   20564.6,
+   1795.6
+  ]
+ },
+ {
+  "guid": "0KwVRfDM94XxV_mQ9SZ9nj",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3384.2,
+  "weight": 117.08,
+  "start": [
+   24808.5,
+   20730.1,
+   93.9
+  ],
+  "end": [
+   27712.5,
+   20730.1,
+   1831.6
+  ]
+ },
+ {
+  "guid": "2yEZjW0Hb1URHeW0ZFeRQe",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 2140.3,
+  "weight": 74.04,
+  "start": [
+   60662.9,
+   22024.6,
+   8181.9
+  ],
+  "end": [
+   62515.8,
+   22024.6,
+   9255.1
+  ]
+ },
+ {
+  "guid": "08fisUiBf8S9Qh5kajEaJp",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3385.2,
+  "weight": 117.11,
+  "start": [
+   61408.6,
+   22024.6,
+   92.1
+  ],
+  "end": [
+   64312.6,
+   22024.6,
+   1831.7
+  ]
+ },
+ {
+  "guid": "2kfQyu7UXCtunI0efAoeMX",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 2140.3,
+  "weight": 74.04,
+  "start": [
+   60662.9,
+   20730.1,
+   8181.9
+  ],
+  "end": [
+   62515.8,
+   20730.1,
+   9255.1
+  ]
+ },
+ {
+  "guid": "2TEJ0kTNLE_OZheXUOjsbP",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4229.8,
+  "weight": 146.33,
+  "start": [
+   60771.8,
+   19270.1,
+   8220.1
+  ],
+  "end": [
+   64441.8,
+   19273.4,
+   6116.9
+  ]
+ },
+ {
+  "guid": "0u94zGTBv2OfN138Rjfu4T",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4229.8,
+  "weight": 146.33,
+  "start": [
+   60771.8,
+   20564.6,
+   8220.1
+  ],
+  "end": [
+   64441.8,
+   20564.6,
+   6116.9
+  ]
+ },
+ {
+  "guid": "2WgTGw9UX97QxlG0ZA8FBJ",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4259.7,
+  "weight": 147.36,
+  "start": [
+   60662.9,
+   22024.6,
+   3955.4
+  ],
+  "end": [
+   64311.2,
+   22024.6,
+   6154.6
+  ]
+ },
+ {
+  "guid": "2TOkcZtVb6rR44QEWqoKqa",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4259.7,
+  "weight": 147.36,
+  "start": [
+   60662.9,
+   20730.1,
+   3955.4
+  ],
+  "end": [
+   64311.2,
+   20730.1,
+   6154.6
+  ]
+ },
+ {
+  "guid": "1jU_PX_cLD6ejY_wHcpa3y",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4278.8,
+  "weight": 148.02,
+  "start": [
+   60769.7,
+   19270.1,
+   3994.4
+  ],
+  "end": [
+   64440.6,
+   19270.1,
+   1795.6
+  ]
+ },
+ {
+  "guid": "21u7u2Xp99keWaN3Mu2vxw",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4278.8,
+  "weight": 148.02,
+  "start": [
+   60769.7,
+   20564.6,
+   3994.4
+  ],
+  "end": [
+   64440.6,
+   20564.6,
+   1795.6
+  ]
+ },
+ {
+  "guid": "0taoleajzAYuJydEzI8l2c",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3384.2,
+  "weight": 117.08,
+  "start": [
+   61408.5,
+   20730.1,
+   93.9
+  ],
+  "end": [
+   64312.5,
+   20730.1,
+   1831.6
+  ]
+ },
+ {
+  "guid": "25NxrCX_r7svxZ4xgSSWW6",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4099.4,
+  "weight": 141.82,
+  "start": [
+   139680.7,
+   5503.0,
+   2420.7
+  ],
+  "end": [
+   139680.7,
+   9004.0,
+   4553.4
+  ]
+ },
+ {
+  "guid": "10nyPILIvBJh7Ec69z8MeX",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4099.4,
+  "weight": 141.82,
+  "start": [
+   138386.2,
+   5503.0,
+   2420.7
+  ],
+  "end": [
+   138386.2,
+   9004.0,
+   4553.4
+  ]
+ },
+ {
+  "guid": "3zxlepPQH67QvqRpumb3$G",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3385.2,
+  "weight": 117.11,
+  "start": [
+   98008.6,
+   22024.6,
+   92.1
+  ],
+  "end": [
+   100912.6,
+   22024.6,
+   1831.7
+  ]
+ },
+ {
+  "guid": "3W1$eNp4v1zeqRm7IBrQ7z",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 2140.3,
+  "weight": 74.04,
+  "start": [
+   97262.9,
+   22024.6,
+   8181.9
+  ],
+  "end": [
+   99115.8,
+   22024.6,
+   9255.1
+  ]
+ },
+ {
+  "guid": "3nvn52pTf8pBljbwaM5pQy",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 2140.3,
+  "weight": 74.04,
+  "start": [
+   97262.9,
+   20730.1,
+   8181.9
+  ],
+  "end": [
+   99115.8,
+   20730.1,
+   9255.1
+  ]
+ },
+ {
+  "guid": "3yr3AYTGP9N8QzNiW0sDoJ",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4229.8,
+  "weight": 146.33,
+  "start": [
+   97371.8,
+   19270.1,
+   8220.1
+  ],
+  "end": [
+   101041.8,
+   19273.4,
+   6116.9
+  ]
+ },
+ {
+  "guid": "3W2v0XMAz5_8ppC2i9G91b",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4229.8,
+  "weight": 146.33,
+  "start": [
+   97371.8,
+   20564.6,
+   8220.1
+  ],
+  "end": [
+   101041.8,
+   20564.6,
+   6116.9
+  ]
+ },
+ {
+  "guid": "0qNenTEJvC1PHwAChtai6i",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4259.7,
+  "weight": 147.36,
+  "start": [
+   97262.9,
+   22024.6,
+   3955.4
+  ],
+  "end": [
+   100911.2,
+   22024.6,
+   6154.6
+  ]
+ },
+ {
+  "guid": "15TJ46PAzF3PwGnoiA2RHh",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4259.7,
+  "weight": 147.36,
+  "start": [
+   97262.9,
+   20730.1,
+   3955.4
+  ],
+  "end": [
+   100911.2,
+   20730.1,
+   6154.6
+  ]
+ },
+ {
+  "guid": "0YOMZrOtv50vGT1bZ$EDG1",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4278.8,
+  "weight": 148.02,
+  "start": [
+   97369.7,
+   19270.1,
+   3994.4
+  ],
+  "end": [
+   101040.6,
+   19270.1,
+   1795.6
+  ]
+ },
+ {
+  "guid": "278NmNF79Bf8H2bsgjtLUG",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4278.8,
+  "weight": 148.02,
+  "start": [
+   97369.7,
+   20564.6,
+   3994.4
+  ],
+  "end": [
+   101040.6,
+   20564.6,
+   1795.6
+  ]
+ },
+ {
+  "guid": "2pZOz1irL8_P0SmnS67XcN",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 3384.2,
+  "weight": 117.08,
+  "start": [
+   98008.5,
+   20730.1,
+   93.9
+  ],
+  "end": [
+   100912.5,
+   20730.1,
+   1831.6
+  ]
+ },
+ {
+  "guid": "27UeD$YgD79hvVM8KqDris",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4099.3,
+  "weight": 141.82,
+  "start": [
+   139680.7,
+   5503.0,
+   7119.8
+  ],
+  "end": [
+   139680.7,
+   9004.0,
+   9252.4
+  ]
+ },
+ {
+  "guid": "3cLv34DPb3CuAt4pDhMZF1",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4099.3,
+  "weight": 141.82,
+  "start": [
+   138386.2,
+   5503.0,
+   7119.8
+  ],
+  "end": [
+   138386.2,
+   9004.0,
+   9252.4
+  ]
+ },
+ {
+  "guid": "0CDqXqzC1FZf0tj2kha2Up",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4099.4,
+  "weight": 141.82,
+  "start": [
+   136926.3,
+   5772.5,
+   6903.0
+  ],
+  "end": [
+   136926.3,
+   9273.5,
+   4770.3
+  ]
+ },
+ {
+  "guid": "0w6AYo5rb7rew_9nXdNDGU",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4099.4,
+  "weight": 141.82,
+  "start": [
+   138220.8,
+   5772.5,
+   6903.0
+  ],
+  "end": [
+   138220.8,
+   9273.5,
+   4770.3
+  ]
+ },
+ {
+  "guid": "0JsCh5GAjAs8mhiW4nQnxQ",
+  "ifc": "IfcMember",
+  "name": "STRINGER",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4164.8,
+  "weight": 144.08,
+  "start": [
+   136925.9,
+   5772.6,
+   2204.1
+  ],
+  "end": [
+   136935.3,
+   9329.0,
+   36.5
+  ]
+ },
+ {
+  "guid": "1pZauE82z2QhDyX72QcYcb",
+  "ifc": "IfcMember",
+  "name": "Unnamed",
+  "profile": "C-250X90X9X13",
+  "material": "STEEL/S275",
+  "length": 4164.8,
+  "weight": 144.08,
+  "start": [
+   138221.1,
+   5772.6,
+   2204.1
+  ],
+  "end": [
+   138211.7,
+   9329.0,
+   36.5
+  ]
+ }
+]

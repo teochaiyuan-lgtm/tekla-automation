@@ -1,0 +1,710 @@
+{
+ "_comment": "BLIND read by Claude from R03 sheets 2325, 3453, 3454 (answer key not opened). Local x from grid B-63 (positive away from MYD-16), y from MYD-B toward MYD-C, z absolute level. Scope: columns, frame beams, landing trimmers PC2, stringers PC2, L1 angles. Not yet: 2L100 cantilever braces, tread angles, plates.",
+ "source": {
+  "drawing_set": "SGW-MYD Staircase-FULLSET-R03_260610-Ang.pdf",
+  "sheets": [
+   "SGW-103-S-SPD-MYD-2325",
+   "SGW-103-S-SPD-MYD-3453",
+   "SGW-103-S-SPD-MYD-3454"
+  ]
+ },
+ "member_list": {
+  "C1": {
+   "label": "UB 356x254x91 kg/m",
+   "grade": "S355"
+  },
+  "C2": {
+   "label": "UB 203x102x23 kg/m",
+   "grade": "S355"
+  },
+  "PC2": {
+   "label": "TFC 250x90x34.6 kg/m",
+   "grade": "S275"
+  },
+  "L1": {
+   "label": "ANGLE 100x100x10mmTHK",
+   "grade": "S275"
+  },
+  "B1": {
+   "label": "UC 152x152x23 kg/m",
+   "grade": "S355"
+  },
+  "B1a": {
+   "label": "UC 152x152x37 kg/m",
+   "grade": "S355"
+  },
+  "B2": {
+   "label": "UC 245x254x89 kg/m",
+   "grade": "S355"
+  },
+  "B3": {
+   "label": "UB 356x171x45 kg/m",
+   "grade": "S355"
+  },
+  "B4": {
+   "label": "UB 203x102x23 kg/m",
+   "grade": "S355"
+  }
+ },
+ "levels": {
+  "SFL": 14300,
+  "TOS_L1": 16611,
+  "TOS_L2": 18960,
+  "TOS_L3": 21310,
+  "TOS_L3_EXT": 21318,
+  "TOS_L4": 23660,
+  "TOS_L4_EXT": 23668
+ },
+ "local_lines": {},
+ "instances": [
+  {
+   "id": "ST2-B63",
+   "grid_x": "B-63",
+   "grid_y": "MYD-B"
+  }
+ ],
+ "members": [
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    1626,
+    -1470
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L3",
+   "web": "X",
+   "basis": "ST2B: front-row C1 stop at landing 3"
+  },
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    4781,
+    -1470
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L3",
+   "web": "X",
+   "basis": "ST2B: front-row C1 stop at landing 3"
+  },
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    1626,
+    4680
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L4",
+   "web": "X",
+   "basis": "ST2A: back-row C1 to TOS +23.660"
+  },
+  {
+   "mark": "C1",
+   "type": "column",
+   "at": [
+    4781,
+    4680
+   ],
+   "bottom": "SFL",
+   "top": "TOS_L4",
+   "web": "X",
+   "basis": "ST2A: back-row C1 to TOS +23.660"
+  },
+  {
+   "mark": "C2",
+   "type": "column",
+   "at": [
+    1626,
+    -345
+   ],
+   "bottom": "TOS_L2",
+   "top": "TOS_L3",
+   "web": "X",
+   "basis": "Plan 2325: C2 from landing 2 to landing 3 at corner of landing 3 extension"
+  },
+  {
+   "mark": "C2",
+   "type": "column",
+   "at": [
+    1626,
+    3555
+   ],
+   "bottom": "TOS_L3",
+   "top": "TOS_L4",
+   "web": "X",
+   "basis": "Plan 2325: C2 from landing 3 to landing 4"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2C/ST2D B2 at +16.611"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2C/ST2D B2 at +18.960"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2C/ST2D B3 at +21.310"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    4781,
+    -1470
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2C/ST2D B2 at +16.611"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    4781,
+    -1470
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2C/ST2D B2 at +18.960"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    4781,
+    -1470
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2C/ST2D B3 at +21.310"
+  },
+  {
+   "mark": "B2",
+   "type": "beam",
+   "from": [
+    1626,
+    4680
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2A B2 at +16.611"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    4680
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L2",
+   "basis": "Plan landing 2: B3 on back edge"
+  },
+  {
+   "mark": "B4",
+   "type": "beam",
+   "from": [
+    1626,
+    4680
+   ],
+   "to": [
+    4781,
+    4680
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2A B4 at +21.310"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    4781,
+    -1470
+   ],
+   "tos": "TOS_L1",
+   "basis": "Plan landing 1: B3 on front edge"
+  },
+  {
+   "mark": "B4",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    4781,
+    -1470
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2B B4 at +18.960"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    1626,
+    -1470
+   ],
+   "to": [
+    4781,
+    -1470
+   ],
+   "tos": "TOS_L3",
+   "basis": "Plan landing 3: B3 on front edge"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    3203.5,
+    -1470
+   ],
+   "to": [
+    3203.5,
+    -345
+   ],
+   "tos": "TOS_L1",
+   "basis": "Plan landing 1: B3 between halves (1200|260|1200)"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    3203.5,
+    3555
+   ],
+   "to": [
+    3203.5,
+    4680
+   ],
+   "tos": "TOS_L2",
+   "basis": "Plan landing 2: B3 between halves"
+  },
+  {
+   "mark": "B3",
+   "type": "beam",
+   "from": [
+    3203.5,
+    -1470
+   ],
+   "to": [
+    3203.5,
+    -345
+   ],
+   "tos": "TOS_L3",
+   "basis": "Plan landing 3: B3 between halves"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1626,
+    -345
+   ],
+   "to": [
+    3203.5,
+    -345
+   ],
+   "tos": "TOS_L1",
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, left half"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3203.5,
+    -345
+   ],
+   "to": [
+    4781,
+    -345
+   ],
+   "tos": "TOS_L1",
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, right half"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1626,
+    3555
+   ],
+   "to": [
+    3203.5,
+    3555
+   ],
+   "tos": "TOS_L2",
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, left half"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3203.5,
+    3555
+   ],
+   "to": [
+    4781,
+    3555
+   ],
+   "tos": "TOS_L2",
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, right half"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    1626,
+    -345
+   ],
+   "to": [
+    3203.5,
+    -345
+   ],
+   "tos": "TOS_L3",
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, left half"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3203.5,
+    -345
+   ],
+   "to": [
+    4781,
+    -345
+   ],
+   "tos": "TOS_L3",
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, right half"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    3334,
+    3555
+   ],
+   "to": [
+    4781,
+    3555
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan landing 4: PC2 at inner edge over the right-half flight"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    4755
+   ],
+   "to": [
+    4781,
+    4755
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan landing 4: PC2 along back edge, 75 beyond column row, from x=256",
+   "issue": "Back-edge PC2 is 75 outside the column row; check clash with C1 flange"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    3555
+   ],
+   "to": [
+    3334,
+    3555
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan landing 4: PC2 at inner edge of extension and left part"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    3555
+   ],
+   "to": [
+    256,
+    4755
+   ],
+   "tos": "TOS_L4_EXT",
+   "basis": "Plan landing 4 extension: PC2 on free edge x=1626-1370"
+  },
+  {
+   "mark": "B1",
+   "type": "beam",
+   "from": [
+    1626,
+    3555
+   ],
+   "to": [
+    1626,
+    4680
+   ],
+   "tos": "TOS_L4",
+   "basis": "Plan landing 4: B1 on C1/C2 line"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    -345
+   ],
+   "to": [
+    1626,
+    -345
+   ],
+   "tos": "TOS_L3_EXT",
+   "basis": "Plan landing 3 extension: inner edge PC2 (1370)"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    -1545
+   ],
+   "to": [
+    1626,
+    -1545
+   ],
+   "tos": "TOS_L3_EXT",
+   "basis": "Plan landing 3 extension: outer edge PC2, 75 beyond column row"
+  },
+  {
+   "mark": "PC2",
+   "type": "beam",
+   "from": [
+    256,
+    -1545
+   ],
+   "to": [
+    256,
+    -345
+   ],
+   "tos": "TOS_L3_EXT",
+   "basis": "Plan landing 3 extension: free edge PC2"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    1829,
+    3555,
+    "SFL"
+   ],
+   "to": [
+    1829,
+    -345,
+    "TOS_L1"
+   ],
+   "basis": "ST2C/ST2D flight F1: PC2 stringer outer edge, top line landing edge to landing edge",
+   "issue": "Stringer x = tread edge +/-45 and top-line ends assumed; drawing gives tread width 1200 only"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3119,
+    3555,
+    "SFL"
+   ],
+   "to": [
+    3119,
+    -345,
+    "TOS_L1"
+   ],
+   "basis": "ST2C/ST2D flight F1: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3289,
+    -345,
+    "TOS_L1"
+   ],
+   "to": [
+    3289,
+    3555,
+    "TOS_L2"
+   ],
+   "basis": "ST2C/ST2D flight F2: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    4579,
+    -345,
+    "TOS_L1"
+   ],
+   "to": [
+    4579,
+    3555,
+    "TOS_L2"
+   ],
+   "basis": "ST2C/ST2D flight F2: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "from": [
+    3334,
+    -345
+   ],
+   "to": [
+    4534,
+    -345
+   ],
+   "tos": "TOS_L1",
+   "basis": "ST2C/ST2D: L1 at foot of flight F2 on landing edge"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    1829,
+    3555,
+    "TOS_L2"
+   ],
+   "to": [
+    1829,
+    -345,
+    "TOS_L3"
+   ],
+   "basis": "ST2C/ST2D flight F3: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3119,
+    3555,
+    "TOS_L2"
+   ],
+   "to": [
+    3119,
+    -345,
+    "TOS_L3"
+   ],
+   "basis": "ST2C/ST2D flight F3: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "from": [
+    1874,
+    3555
+   ],
+   "to": [
+    3074,
+    3555
+   ],
+   "tos": "TOS_L2",
+   "basis": "ST2C/ST2D: L1 at foot of flight F3 on landing edge"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    3289,
+    -345,
+    "TOS_L3"
+   ],
+   "to": [
+    3289,
+    3555,
+    "TOS_L4"
+   ],
+   "basis": "ST2C/ST2D flight F4: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "PC2",
+   "type": "inclined",
+   "from": [
+    4579,
+    -345,
+    "TOS_L3"
+   ],
+   "to": [
+    4579,
+    3555,
+    "TOS_L4"
+   ],
+   "basis": "ST2C/ST2D flight F4: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "mark": "L1",
+   "type": "beam",
+   "from": [
+    3334,
+    -345
+   ],
+   "to": [
+    4534,
+    -345
+   ],
+   "tos": "TOS_L3",
+   "basis": "ST2C/ST2D: L1 at foot of flight F4 on landing edge"
+  }
+ ]
+}

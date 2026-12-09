@@ -1,0 +1,1400 @@
+{
+ "members": [
+  {
+   "id": "ST2-B63-001",
+   "instance": "ST2-B63",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    0
+   ],
+   "ref_end": [
+    136726,
+    4313,
+    7010
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    0
+   ],
+   "cl_end": [
+    136726,
+    4313,
+    7010
+   ],
+   "web": "X",
+   "basis": "ST2B: front-row C1 stop at landing 3"
+  },
+  {
+   "id": "ST2-B63-002",
+   "instance": "ST2-B63",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    139881,
+    4313,
+    0
+   ],
+   "ref_end": [
+    139881,
+    4313,
+    7010
+   ],
+   "cl_start": [
+    139881,
+    4313,
+    0
+   ],
+   "cl_end": [
+    139881,
+    4313,
+    7010
+   ],
+   "web": "X",
+   "basis": "ST2B: front-row C1 stop at landing 3"
+  },
+  {
+   "id": "ST2-B63-003",
+   "instance": "ST2-B63",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    10463,
+    0
+   ],
+   "ref_end": [
+    136726,
+    10463,
+    9360
+   ],
+   "cl_start": [
+    136726,
+    10463,
+    0
+   ],
+   "cl_end": [
+    136726,
+    10463,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST2A: back-row C1 to TOS +23.660"
+  },
+  {
+   "id": "ST2-B63-004",
+   "instance": "ST2-B63",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    139881,
+    10463,
+    0
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    9360
+   ],
+   "cl_start": [
+    139881,
+    10463,
+    0
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST2A: back-row C1 to TOS +23.660"
+  },
+  {
+   "id": "ST2-B63-005",
+   "instance": "ST2-B63",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    5438,
+    4660
+   ],
+   "ref_end": [
+    136726,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    136726,
+    5438,
+    4660
+   ],
+   "cl_end": [
+    136726,
+    5438,
+    7010
+   ],
+   "web": "X",
+   "basis": "Plan 2325: C2 from landing 2 to landing 3 at corner of landing 3 extension"
+  },
+  {
+   "id": "ST2-B63-006",
+   "instance": "ST2-B63",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    9338,
+    7010
+   ],
+   "ref_end": [
+    136726,
+    9338,
+    9360
+   ],
+   "cl_start": [
+    136726,
+    9338,
+    7010
+   ],
+   "cl_end": [
+    136726,
+    9338,
+    9360
+   ],
+   "web": "X",
+   "basis": "Plan 2325: C2 from landing 3 to landing 4"
+  },
+  {
+   "id": "ST2-B63-007",
+   "instance": "ST2-B63",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    2311
+   ],
+   "ref_end": [
+    136726,
+    10463,
+    2311
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    2180.85
+   ],
+   "cl_end": [
+    136726,
+    10463,
+    2180.85
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D B2 at +16.611"
+  },
+  {
+   "id": "ST2-B63-008",
+   "instance": "ST2-B63",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    4660
+   ],
+   "ref_end": [
+    136726,
+    10463,
+    4660
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    4529.85
+   ],
+   "cl_end": [
+    136726,
+    10463,
+    4529.85
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D B2 at +18.960"
+  },
+  {
+   "id": "ST2-B63-009",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    7010
+   ],
+   "ref_end": [
+    136726,
+    10463,
+    7010
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    6834.3
+   ],
+   "cl_end": [
+    136726,
+    10463,
+    6834.3
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D B3 at +21.310"
+  },
+  {
+   "id": "ST2-B63-010",
+   "instance": "ST2-B63",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    139881,
+    4313,
+    2311
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    2311
+   ],
+   "cl_start": [
+    139881,
+    4313,
+    2180.85
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    2180.85
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D B2 at +16.611"
+  },
+  {
+   "id": "ST2-B63-011",
+   "instance": "ST2-B63",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    139881,
+    4313,
+    4660
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    4660
+   ],
+   "cl_start": [
+    139881,
+    4313,
+    4529.85
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    4529.85
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D B2 at +18.960"
+  },
+  {
+   "id": "ST2-B63-012",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    139881,
+    4313,
+    7010
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    7010
+   ],
+   "cl_start": [
+    139881,
+    4313,
+    6834.3
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    6834.3
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D B3 at +21.310"
+  },
+  {
+   "id": "ST2-B63-013",
+   "instance": "ST2-B63",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    10463,
+    2311
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    2311
+   ],
+   "cl_start": [
+    136726,
+    10463,
+    2180.85
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    2180.85
+   ],
+   "web": null,
+   "basis": "ST2A B2 at +16.611"
+  },
+  {
+   "id": "ST2-B63-014",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    10463,
+    4660
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    4660
+   ],
+   "cl_start": [
+    136726,
+    10463,
+    4484.3
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    4484.3
+   ],
+   "web": null,
+   "basis": "Plan landing 2: B3 on back edge"
+  },
+  {
+   "id": "ST2-B63-015",
+   "instance": "ST2-B63",
+   "mark": "B4",
+   "type": "beam",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    10463,
+    7010
+   ],
+   "ref_end": [
+    139881,
+    10463,
+    7010
+   ],
+   "cl_start": [
+    136726,
+    10463,
+    6908.4
+   ],
+   "cl_end": [
+    139881,
+    10463,
+    6908.4
+   ],
+   "web": null,
+   "basis": "ST2A B4 at +21.310"
+  },
+  {
+   "id": "ST2-B63-016",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    2311
+   ],
+   "ref_end": [
+    139881,
+    4313,
+    2311
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    2135.3
+   ],
+   "cl_end": [
+    139881,
+    4313,
+    2135.3
+   ],
+   "web": null,
+   "basis": "Plan landing 1: B3 on front edge"
+  },
+  {
+   "id": "ST2-B63-017",
+   "instance": "ST2-B63",
+   "mark": "B4",
+   "type": "beam",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    4660
+   ],
+   "ref_end": [
+    139881,
+    4313,
+    4660
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    4558.4
+   ],
+   "cl_end": [
+    139881,
+    4313,
+    4558.4
+   ],
+   "web": null,
+   "basis": "ST2B B4 at +18.960"
+  },
+  {
+   "id": "ST2-B63-018",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    4313,
+    7010
+   ],
+   "ref_end": [
+    139881,
+    4313,
+    7010
+   ],
+   "cl_start": [
+    136726,
+    4313,
+    6834.3
+   ],
+   "cl_end": [
+    139881,
+    4313,
+    6834.3
+   ],
+   "web": null,
+   "basis": "Plan landing 3: B3 on front edge"
+  },
+  {
+   "id": "ST2-B63-019",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    138303.5,
+    4313,
+    2311
+   ],
+   "ref_end": [
+    138303.5,
+    5438,
+    2311
+   ],
+   "cl_start": [
+    138303.5,
+    4313,
+    2135.3
+   ],
+   "cl_end": [
+    138303.5,
+    5438,
+    2135.3
+   ],
+   "web": null,
+   "basis": "Plan landing 1: B3 between halves (1200|260|1200)"
+  },
+  {
+   "id": "ST2-B63-020",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    138303.5,
+    9338,
+    4660
+   ],
+   "ref_end": [
+    138303.5,
+    10463,
+    4660
+   ],
+   "cl_start": [
+    138303.5,
+    9338,
+    4484.3
+   ],
+   "cl_end": [
+    138303.5,
+    10463,
+    4484.3
+   ],
+   "web": null,
+   "basis": "Plan landing 2: B3 between halves"
+  },
+  {
+   "id": "ST2-B63-021",
+   "instance": "ST2-B63",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    138303.5,
+    4313,
+    7010
+   ],
+   "ref_end": [
+    138303.5,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    138303.5,
+    4313,
+    6834.3
+   ],
+   "cl_end": [
+    138303.5,
+    5438,
+    6834.3
+   ],
+   "web": null,
+   "basis": "Plan landing 3: B3 between halves"
+  },
+  {
+   "id": "ST2-B63-022",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    136726,
+    5438,
+    2311
+   ],
+   "ref_end": [
+    138303.5,
+    5438,
+    2311
+   ],
+   "cl_start": [
+    136726,
+    5438,
+    2186.0
+   ],
+   "cl_end": [
+    138303.5,
+    5438,
+    2186.0
+   ],
+   "web": null,
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, left half"
+  },
+  {
+   "id": "ST2-B63-023",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138303.5,
+    5438,
+    2311
+   ],
+   "ref_end": [
+    139881,
+    5438,
+    2311
+   ],
+   "cl_start": [
+    138303.5,
+    5438,
+    2186.0
+   ],
+   "cl_end": [
+    139881,
+    5438,
+    2186.0
+   ],
+   "web": null,
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, right half"
+  },
+  {
+   "id": "ST2-B63-024",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    136726,
+    9338,
+    4660
+   ],
+   "ref_end": [
+    138303.5,
+    9338,
+    4660
+   ],
+   "cl_start": [
+    136726,
+    9338,
+    4535.0
+   ],
+   "cl_end": [
+    138303.5,
+    9338,
+    4535.0
+   ],
+   "web": null,
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, left half"
+  },
+  {
+   "id": "ST2-B63-025",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138303.5,
+    9338,
+    4660
+   ],
+   "ref_end": [
+    139881,
+    9338,
+    4660
+   ],
+   "cl_start": [
+    138303.5,
+    9338,
+    4535.0
+   ],
+   "cl_end": [
+    139881,
+    9338,
+    4535.0
+   ],
+   "web": null,
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, right half"
+  },
+  {
+   "id": "ST2-B63-026",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    136726,
+    5438,
+    7010
+   ],
+   "ref_end": [
+    138303.5,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    136726,
+    5438,
+    6885.0
+   ],
+   "cl_end": [
+    138303.5,
+    5438,
+    6885.0
+   ],
+   "web": null,
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, left half"
+  },
+  {
+   "id": "ST2-B63-027",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138303.5,
+    5438,
+    7010
+   ],
+   "ref_end": [
+    139881,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    138303.5,
+    5438,
+    6885.0
+   ],
+   "cl_end": [
+    139881,
+    5438,
+    6885.0
+   ],
+   "web": null,
+   "basis": "Plan 2325: PC2 trimmer at landing inner edge, right half"
+  },
+  {
+   "id": "ST2-B63-028",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138434,
+    9338,
+    9360
+   ],
+   "ref_end": [
+    139881,
+    9338,
+    9360
+   ],
+   "cl_start": [
+    138434,
+    9338,
+    9235.0
+   ],
+   "cl_end": [
+    139881,
+    9338,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan landing 4: PC2 at inner edge over the right-half flight"
+  },
+  {
+   "id": "ST2-B63-029",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    135356,
+    10538,
+    9360
+   ],
+   "ref_end": [
+    139881,
+    10538,
+    9360
+   ],
+   "cl_start": [
+    135356,
+    10538,
+    9235.0
+   ],
+   "cl_end": [
+    139881,
+    10538,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan landing 4: PC2 along back edge, 75 beyond column row, from x=256"
+  },
+  {
+   "id": "ST2-B63-030",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    135356,
+    9338,
+    9360
+   ],
+   "ref_end": [
+    138434,
+    9338,
+    9360
+   ],
+   "cl_start": [
+    135356,
+    9338,
+    9235.0
+   ],
+   "cl_end": [
+    138434,
+    9338,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan landing 4: PC2 at inner edge of extension and left part"
+  },
+  {
+   "id": "ST2-B63-031",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    135356,
+    9338,
+    9368
+   ],
+   "ref_end": [
+    135356,
+    10538,
+    9368
+   ],
+   "cl_start": [
+    135356,
+    9338,
+    9243.0
+   ],
+   "cl_end": [
+    135356,
+    10538,
+    9243.0
+   ],
+   "web": null,
+   "basis": "Plan landing 4 extension: PC2 on free edge x=1626-1370"
+  },
+  {
+   "id": "ST2-B63-032",
+   "instance": "ST2-B63",
+   "mark": "B1",
+   "type": "beam",
+   "profile": "UC152*152*23",
+   "material": "S355",
+   "ref_start": [
+    136726,
+    9338,
+    9360
+   ],
+   "ref_end": [
+    136726,
+    10463,
+    9360
+   ],
+   "cl_start": [
+    136726,
+    9338,
+    9283.8
+   ],
+   "cl_end": [
+    136726,
+    10463,
+    9283.8
+   ],
+   "web": null,
+   "basis": "Plan landing 4: B1 on C1/C2 line"
+  },
+  {
+   "id": "ST2-B63-033",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    135356,
+    5438,
+    7018
+   ],
+   "ref_end": [
+    136726,
+    5438,
+    7018
+   ],
+   "cl_start": [
+    135356,
+    5438,
+    6893.0
+   ],
+   "cl_end": [
+    136726,
+    5438,
+    6893.0
+   ],
+   "web": null,
+   "basis": "Plan landing 3 extension: inner edge PC2 (1370)"
+  },
+  {
+   "id": "ST2-B63-034",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    135356,
+    4238,
+    7018
+   ],
+   "ref_end": [
+    136726,
+    4238,
+    7018
+   ],
+   "cl_start": [
+    135356,
+    4238,
+    6893.0
+   ],
+   "cl_end": [
+    136726,
+    4238,
+    6893.0
+   ],
+   "web": null,
+   "basis": "Plan landing 3 extension: outer edge PC2, 75 beyond column row"
+  },
+  {
+   "id": "ST2-B63-035",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    135356,
+    4238,
+    7018
+   ],
+   "ref_end": [
+    135356,
+    5438,
+    7018
+   ],
+   "cl_start": [
+    135356,
+    4238,
+    6893.0
+   ],
+   "cl_end": [
+    135356,
+    5438,
+    6893.0
+   ],
+   "web": null,
+   "basis": "Plan landing 3 extension: free edge PC2"
+  },
+  {
+   "id": "ST2-B63-036",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    136929,
+    9338,
+    0
+   ],
+   "ref_end": [
+    136929,
+    5438,
+    2311
+   ],
+   "cl_start": [
+    136929.0,
+    9274.276968715872,
+    -107.53778537780131
+   ],
+   "cl_end": [
+    136929.0,
+    5374.2769687158725,
+    2203.4622146221986
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F1: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-037",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138219,
+    9338,
+    0
+   ],
+   "ref_end": [
+    138219,
+    5438,
+    2311
+   ],
+   "cl_start": [
+    138219.0,
+    9274.276968715872,
+    -107.53778537780131
+   ],
+   "cl_end": [
+    138219.0,
+    5374.2769687158725,
+    2203.4622146221986
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F1: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-038",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138389,
+    5438,
+    2311
+   ],
+   "ref_end": [
+    138389,
+    9338,
+    4660
+   ],
+   "cl_start": [
+    138389.0,
+    5502.493569531293,
+    2203.922553779462
+   ],
+   "cl_end": [
+    138389.0,
+    9402.493569531292,
+    4552.922553779462
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F2: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-039",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    139679,
+    5438,
+    2311
+   ],
+   "ref_end": [
+    139679,
+    9338,
+    4660
+   ],
+   "cl_start": [
+    139679.0,
+    5502.493569531293,
+    2203.922553779462
+   ],
+   "cl_end": [
+    139679.0,
+    9402.493569531292,
+    4552.922553779462
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F2: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-040",
+   "instance": "ST2-B63",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    138434,
+    5438,
+    2311
+   ],
+   "ref_end": [
+    139634,
+    5438,
+    2311
+   ],
+   "cl_start": [
+    138434,
+    5438,
+    2261.0
+   ],
+   "cl_end": [
+    139634,
+    5438,
+    2261.0
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D: L1 at foot of flight F2 on landing edge"
+  },
+  {
+   "id": "ST2-B63-041",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    136929,
+    9338,
+    4660
+   ],
+   "ref_end": [
+    136929,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    136929.0,
+    9273.486286939935,
+    4552.934688964148
+   ],
+   "cl_end": [
+    136929.0,
+    5373.486286939936,
+    6902.934688964148
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F3: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-042",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138219,
+    9338,
+    4660
+   ],
+   "ref_end": [
+    138219,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    138219.0,
+    9273.486286939935,
+    4552.934688964148
+   ],
+   "cl_end": [
+    138219.0,
+    5373.486286939936,
+    6902.934688964148
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F3: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-043",
+   "instance": "ST2-B63",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    136974,
+    9338,
+    4660
+   ],
+   "ref_end": [
+    138174,
+    9338,
+    4660
+   ],
+   "cl_start": [
+    136974,
+    9338,
+    4610.0
+   ],
+   "cl_end": [
+    138174,
+    9338,
+    4610.0
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D: L1 at foot of flight F3 on landing edge"
+  },
+  {
+   "id": "ST2-B63-044",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    138389,
+    5438,
+    7010
+   ],
+   "ref_end": [
+    138389,
+    9338,
+    9360
+   ],
+   "cl_start": [
+    138389.0,
+    5502.513713060064,
+    6902.934688964148
+   ],
+   "cl_end": [
+    138389.0,
+    9402.513713060065,
+    9252.934688964147
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F4: PC2 stringer outer edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-045",
+   "instance": "ST2-B63",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    139679,
+    5438,
+    7010
+   ],
+   "ref_end": [
+    139679,
+    9338,
+    9360
+   ],
+   "cl_start": [
+    139679.0,
+    5502.513713060064,
+    6902.934688964148
+   ],
+   "cl_end": [
+    139679.0,
+    9402.513713060065,
+    9252.934688964147
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D flight F4: PC2 stringer inner edge, top line landing edge to landing edge"
+  },
+  {
+   "id": "ST2-B63-046",
+   "instance": "ST2-B63",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    138434,
+    5438,
+    7010
+   ],
+   "ref_end": [
+    139634,
+    5438,
+    7010
+   ],
+   "cl_start": [
+    138434,
+    5438,
+    6960.0
+   ],
+   "cl_end": [
+    139634,
+    5438,
+    6960.0
+   ],
+   "web": null,
+   "basis": "ST2C/ST2D: L1 at foot of flight F4 on landing edge"
+  }
+ ],
+ "issues": [
+  {
+   "mark": "B2",
+   "issue": "Drawing label 'UC 245x254x89 kg/m' is not a real section; assumed UC254*254*89. Confirm with engineer."
+  },
+  {
+   "mark": "PC2",
+   "member": 29,
+   "issue": "Back-edge PC2 is 75 outside the column row; check clash with C1 flange"
+  },
+  {
+   "mark": "PC2",
+   "member": 36,
+   "issue": "Stringer x = tread edge +/-45 and top-line ends assumed; drawing gives tread width 1200 only"
+  }
+ ]
+}
