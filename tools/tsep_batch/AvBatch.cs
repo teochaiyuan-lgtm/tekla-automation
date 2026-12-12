@@ -14,7 +14,15 @@ class AvBatch {
             if (target == null) { Console.WriteLine("AV " + mark + " MISSING"); fail++; continue; }
             try {
                 if (!h.SetActiveDrawing(target, true)) throw new Exception("cannot open");
-                var eng = new Engine(); var plan = eng.Analyze(new Settings()); string res = eng.Apply(plan);
+                // paper fallback: current sheet (TC.ad, A3) -> A2 -> A1 (TC template frame sizes) when the views do not fit
+                var sizes = new[] { new double[] { 0, 0 }, new double[] { 560, 410 }, new double[] { 804, 557 } }; var names = new[] { "current", "A2", "A1" };
+                var ad = (D.AssemblyDrawing)h.GetActiveDrawing(); var orig = ad.Layout.SheetSize; string res = null; Exception last = null;
+                for (int i = 0; i < sizes.Length && res == null; i++) {
+                    if (i > 0) { ad = (D.AssemblyDrawing)h.GetActiveDrawing(); ad.Layout.SheetSize = new D.Size(sizes[i][0], sizes[i][1]); ad.Modify(); ad.CommitChanges(); ad = (D.AssemblyDrawing)h.GetActiveDrawing(); Console.WriteLine("AV " + mark + " sheet now " + ad.GetSheet().Width + " x " + ad.GetSheet().Height + " layout " + ad.Layout.SheetSize.Width + " x " + ad.Layout.SheetSize.Height + " autosize=" + ad.Layout.SizeDefinitionMode); }
+                    try { var eng = new Engine(); var plan = eng.Analyze(new Settings()); res = "[" + names[i] + "] " + eng.Apply(plan); }
+                    catch (Exception ex) { last = ex; if (ex.Message.IndexOf("fit", StringComparison.OrdinalIgnoreCase) < 0) break; Console.WriteLine("AV " + mark + " " + names[i] + " does not fit, trying next size"); }
+                }
+                if (res == null) { ad = (D.AssemblyDrawing)h.GetActiveDrawing(); ad.Layout.SheetSize = orig; ad.Modify(); ad.CommitChanges(); throw last; }
                 h.SaveActiveDrawing(); Console.WriteLine("AV " + mark + " OK " + res.Replace("\r", " ").Replace("\n", " | "));
             } catch (Exception ex) { fail++; Console.WriteLine("AV " + mark + " FAILED " + ex.Message); }
             finally { if (h.GetActiveDrawing() != null) h.CloseActiveDrawing(true); }
@@ -22,4 +30,6 @@ class AvBatch {
         return fail;
     }
 }
+
+
 
