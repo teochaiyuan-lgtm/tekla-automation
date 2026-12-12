@@ -14,6 +14,8 @@ CATALOG = {
     "UC152*152*23": (152.4, 152.2),
     "C-250X90X9X13": (250.0, 90.0),
     "L100*100*10": (100.0, 100.0),
+    "L100x10": (100.0, 100.0),      # TC nosing angle profile name (SGW2A model only)
+    "L75x6": (75.0, 75.0),
 }
 
 # Section series that exist; used to catch typos such as "UC 245x254x89"
@@ -41,3 +43,14 @@ def normalise(label: str):
     if m:
         return f"L{m.group(1)}*{m.group(2)}*{m.group(3)}", None
     return label, f"Unrecognised profile label '{label}'."
+
+
+# Names used in a TC source model that a fresh model catalog may not hold.
+# gen_macro writes the catalog name; built/compare JSON keep the source name.
+TEKLA_CATALOG_ALIAS = {
+    "L100x10": "L100*100*10",   # same section; L100x10 missing from TEST model catalog (run-v2, 2026-12-09)
+}
+
+
+def catalog_name(profile):
+    return TEKLA_CATALOG_ALIAS.get(profile, profile)

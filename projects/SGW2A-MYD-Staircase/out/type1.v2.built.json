@@ -1,0 +1,6766 @@
+{
+ "members": [
+  {
+   "id": "ST1-MYD4-001",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    0
+   ],
+   "ref_end": [
+    22945,
+    19074,
+    8367
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    0
+   ],
+   "cl_end": [
+    22945,
+    19074,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: left C1 stops at landing 4 TOG +22.667"
+  },
+  {
+   "id": "ST1-MYD4-002",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    0
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    8367
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    0
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD4-003",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    0
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    0
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: right C1 to TOS +23.660"
+  },
+  {
+   "id": "ST1-MYD4-004",
+   "instance": "ST1-MYD4",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    22229,
+    0
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    9360
+   ],
+   "cl_start": [
+    28945,
+    22229,
+    0
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD4-005",
+   "instance": "ST1-MYD4",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    27745,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    27745,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    27745,
+    19074,
+    4100
+   ],
+   "cl_end": [
+    27745,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1D: C2 from landing 2 beam to roof level; plan 2324 C2 on front row"
+  },
+  {
+   "id": "ST1-MYD4-006",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    2400
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A B2 at TOS +16.700"
+  },
+  {
+   "id": "ST1-MYD4-007",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    2400
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    2269.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A/ST1B"
+  },
+  {
+   "id": "ST1-MYD4-008",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    4100
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    3969.85
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +18.400"
+  },
+  {
+   "id": "ST1-MYD4-009",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    4100
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    3969.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD4-010",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    6309.85
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +20.740"
+  },
+  {
+   "id": "ST1-MYD4-011",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    6440
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    6309.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD4-012",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    27745,
+    19074,
+    8327
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    8196.85
+   ],
+   "cl_end": [
+    27745,
+    19074,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1D: front B2 at +22.627 stops at C2 (Detail 1)"
+  },
+  {
+   "id": "ST1-MYD4-013",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    22229,
+    8327
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    22945,
+    22229,
+    8196.85
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD4-014",
+   "instance": "ST1-MYD4",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1C: B2 on left column line at +16.700"
+  },
+  {
+   "id": "ST1-MYD4-015",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    1940
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    1940
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    1764.3
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    1764.3
+   ],
+   "web": null,
+   "basis": "ST1A/ST1C: landing 1 B3 at TOS +16.240"
+  },
+  {
+   "id": "ST1-MYD4-016",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at +18.400"
+  },
+  {
+   "id": "ST1-MYD4-017",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 2"
+  },
+  {
+   "id": "ST1-MYD4-018",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    28945,
+    19074,
+    6260
+   ],
+   "ref_end": [
+    28945,
+    22229,
+    6260
+   ],
+   "cl_start": [
+    28945,
+    19074,
+    6084.3
+   ],
+   "cl_end": [
+    28945,
+    22229,
+    6084.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at landing 3 TOS +20.560"
+  },
+  {
+   "id": "ST1-MYD4-019",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    6264.3
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    6264.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at +20.740"
+  },
+  {
+   "id": "ST1-MYD4-020",
+   "instance": "ST1-MYD4",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    22945,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    22945,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    22945,
+    19074,
+    8151.3
+   ],
+   "cl_end": [
+    22945,
+    22229,
+    8151.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 4 +22.627"
+  },
+  {
+   "id": "ST1-MYD4-021",
+   "instance": "ST1-MYD4",
+   "mark": "B1a",
+   "type": "beam",
+   "profile": "UC152*152*37",
+   "material": "S355",
+   "ref_start": [
+    27745,
+    19074,
+    9360
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    27745,
+    19074,
+    9279.1
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    9279.1
+   ],
+   "web": null,
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
+  },
+  {
+   "id": "ST1-MYD4-022",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27742,
+    17347,
+    6440
+   ],
+   "ref_end": [
+    27742,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    27742,
+    17347,
+    6315.0
+   ],
+   "cl_end": [
+    27742,
+    19074,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD4-023",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28945,
+    17347,
+    6440
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    28945,
+    17347,
+    6315.0
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD4-024",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27810,
+    17897,
+    6440
+   ],
+   "ref_end": [
+    28880,
+    17897,
+    6440
+   ],
+   "cl_start": [
+    27810,
+    17897,
+    6315.0
+   ],
+   "cl_end": [
+    28880,
+    17897,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Front extension cross PC2"
+  },
+  {
+   "id": "ST1-MYD4-025",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    27703.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    27703.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    27703,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    27703,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-026",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    27787.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    27787.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    27787,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    27787,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-027",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    28903.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    28903.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    28903,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    28903,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-028",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    28987.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    28987.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    28987,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    28987,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-029",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27742,
+    17492,
+    9360
+   ],
+   "ref_end": [
+    27742,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    27742,
+    17492,
+    9235.0
+   ],
+   "cl_end": [
+    27742,
+    19074,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD4-030",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28945,
+    17492,
+    9360
+   ],
+   "ref_end": [
+    28945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    28945,
+    17492,
+    9235.0
+   ],
+   "cl_end": [
+    28945,
+    19074,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD4-031",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27810,
+    17545,
+    9360
+   ],
+   "ref_end": [
+    28880,
+    17545,
+    9360
+   ],
+   "cl_start": [
+    27810,
+    17545,
+    9235.0
+   ],
+   "cl_end": [
+    28880,
+    17545,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Front extension cross PC2"
+  },
+  {
+   "id": "ST1-MYD4-032",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    27703.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    27703.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    27703,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    27703,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-033",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    27787.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    27787.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    27787,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    27787,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-034",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    28903.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    28903.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    28903,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    28903,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-035",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    28987.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    28987.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    28987,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    28987,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD4-036",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24715.333333333332,
+    20736.5,
+    182.0
+   ],
+   "ref_end": [
+    27712,
+    20736.5,
+    1980
+   ],
+   "cl_start": [
+    24779.64530276177,
+    20736.5,
+    74.81338428593196
+   ],
+   "cl_end": [
+    27776.31196942844,
+    20736.5,
+    1872.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
+   "cut_below_z": 0
+  },
+  {
+   "id": "ST1-MYD4-037",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24715.333333333332,
+    22026.5,
+    182.0
+   ],
+   "ref_end": [
+    27712,
+    22026.5,
+    1980
+   ],
+   "cl_start": [
+    24779.64530276177,
+    22026.5,
+    74.81338428593196
+   ],
+   "cl_end": [
+    27776.31196942844,
+    22026.5,
+    1872.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
+   "cut_below_z": 0
+  },
+  {
+   "id": "ST1-MYD4-038",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27680,
+    19276.5,
+    2038.7999999999993
+   ],
+   "ref_end": [
+    24178,
+    19276.5,
+    4140
+   ],
+   "cl_start": [
+    27615.68803057156,
+    19276.5,
+    1931.6133842859313
+   ],
+   "cl_end": [
+    24113.68803057156,
+    19276.5,
+    4032.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD4-039",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27680,
+    20566.5,
+    2038.7999999999993
+   ],
+   "ref_end": [
+    24178,
+    20566.5,
+    4140
+   ],
+   "cl_start": [
+    27615.68803057156,
+    20566.5,
+    1931.6133842859313
+   ],
+   "cl_end": [
+    24113.68803057156,
+    20566.5,
+    4032.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD4-040",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24210,
+    20736.5,
+    4198.799999999999
+   ],
+   "ref_end": [
+    27712,
+    20736.5,
+    6300
+   ],
+   "cl_start": [
+    24274.31196942844,
+    20736.5,
+    4091.6133842859313
+   ],
+   "cl_end": [
+    27776.31196942844,
+    20736.5,
+    6192.8133842859315
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD4-041",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24210,
+    22026.5,
+    4198.799999999999
+   ],
+   "ref_end": [
+    27712,
+    22026.5,
+    6300
+   ],
+   "cl_start": [
+    24274.31196942844,
+    22026.5,
+    4091.6133842859313
+   ],
+   "cl_end": [
+    27776.31196942844,
+    22026.5,
+    6192.8133842859315
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD4-042",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27680,
+    19276.5,
+    6359.186666666668
+   ],
+   "ref_end": [
+    24178,
+    19276.5,
+    8367
+   ],
+   "cl_start": [
+    27617.826985944495,
+    19276.5,
+    6250.745363081484
+   ],
+   "cl_end": [
+    24115.826985944495,
+    19276.5,
+    8258.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD4-043",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27680,
+    20566.5,
+    6359.186666666668
+   ],
+   "ref_end": [
+    24178,
+    20566.5,
+    8367
+   ],
+   "cl_start": [
+    27617.826985944495,
+    20566.5,
+    6250.745363081484
+   ],
+   "cl_end": [
+    24115.826985944495,
+    20566.5,
+    8258.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD4-044",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24210,
+    20736.5,
+    8424.186666666668
+   ],
+   "ref_end": [
+    25912,
+    20736.5,
+    9400
+   ],
+   "cl_start": [
+    24272.173014055505,
+    20736.5,
+    8315.745363081485
+   ],
+   "cl_end": [
+    25974.173014055505,
+    20736.5,
+    9291.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD4-045",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24210,
+    22026.5,
+    8424.186666666668
+   ],
+   "ref_end": [
+    25912,
+    22026.5,
+    9400
+   ],
+   "cl_start": [
+    24272.173014055505,
+    22026.5,
+    8315.745363081485
+   ],
+   "cl_end": [
+    25974.173014055505,
+    22026.5,
+    9291.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD4-046",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    19276.5,
+    1940
+   ],
+   "ref_end": [
+    27779,
+    19276.5,
+    1940
+   ],
+   "cl_start": [
+    28852,
+    19276.5,
+    1815.0
+   ],
+   "cl_end": [
+    27779,
+    19276.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-047",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    20566.5,
+    1940
+   ],
+   "ref_end": [
+    27779,
+    20566.5,
+    1940
+   ],
+   "cl_start": [
+    28852,
+    20566.5,
+    1815.0
+   ],
+   "cl_end": [
+    27779,
+    20566.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-048",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27855,
+    19331.5,
+    1940
+   ],
+   "ref_end": [
+    27855,
+    20511.5,
+    1940
+   ],
+   "cl_start": [
+    27855,
+    19331.5,
+    1815.0
+   ],
+   "cl_end": [
+    27855,
+    20511.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-049",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    27545,
+    19331.5,
+    1954
+   ],
+   "ref_end": [
+    27545,
+    20511.5,
+    1954
+   ],
+   "cl_start": [
+    27545,
+    19331.5,
+    1904.0
+   ],
+   "cl_end": [
+    27545,
+    20511.5,
+    1904.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD4-050",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    20736.5,
+    1940
+   ],
+   "ref_end": [
+    27643,
+    20736.5,
+    1940
+   ],
+   "cl_start": [
+    28852,
+    20736.5,
+    1815.0
+   ],
+   "cl_end": [
+    27643,
+    20736.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-051",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    22026.5,
+    1940
+   ],
+   "ref_end": [
+    27643,
+    22026.5,
+    1940
+   ],
+   "cl_start": [
+    28852,
+    22026.5,
+    1815.0
+   ],
+   "cl_end": [
+    27643,
+    22026.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-052",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27855,
+    20791.5,
+    1940
+   ],
+   "ref_end": [
+    27855,
+    21971.5,
+    1940
+   ],
+   "cl_start": [
+    27855,
+    20791.5,
+    1815.0
+   ],
+   "cl_end": [
+    27855,
+    21971.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-053",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    19276.5,
+    4100
+   ],
+   "ref_end": [
+    24247,
+    19276.5,
+    4100
+   ],
+   "cl_start": [
+    23038,
+    19276.5,
+    3975.0
+   ],
+   "cl_end": [
+    24247,
+    19276.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-054",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    20566.5,
+    4100
+   ],
+   "ref_end": [
+    24247,
+    20566.5,
+    4100
+   ],
+   "cl_start": [
+    23038,
+    20566.5,
+    3975.0
+   ],
+   "cl_end": [
+    24247,
+    20566.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-055",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24035,
+    19331.5,
+    4100
+   ],
+   "ref_end": [
+    24035,
+    20511.5,
+    4100
+   ],
+   "cl_start": [
+    24035,
+    19331.5,
+    3975.0
+   ],
+   "cl_end": [
+    24035,
+    20511.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-056",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    20736.5,
+    4100
+   ],
+   "ref_end": [
+    24111,
+    20736.5,
+    4100
+   ],
+   "cl_start": [
+    23038,
+    20736.5,
+    3975.0
+   ],
+   "cl_end": [
+    24111,
+    20736.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-057",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    22026.5,
+    4100
+   ],
+   "ref_end": [
+    24111,
+    22026.5,
+    4100
+   ],
+   "cl_start": [
+    23038,
+    22026.5,
+    3975.0
+   ],
+   "cl_end": [
+    24111,
+    22026.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-058",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24035,
+    20791.5,
+    4100
+   ],
+   "ref_end": [
+    24035,
+    21971.5,
+    4100
+   ],
+   "cl_start": [
+    24035,
+    20791.5,
+    3975.0
+   ],
+   "cl_end": [
+    24035,
+    21971.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-059",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    24295,
+    20791.5,
+    4114
+   ],
+   "ref_end": [
+    24295,
+    21971.5,
+    4114
+   ],
+   "cl_start": [
+    24295,
+    20791.5,
+    4064.0
+   ],
+   "cl_end": [
+    24295,
+    21971.5,
+    4064.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD4-060",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    19276.5,
+    6260
+   ],
+   "ref_end": [
+    27779,
+    19276.5,
+    6260
+   ],
+   "cl_start": [
+    28852,
+    19276.5,
+    6135.0
+   ],
+   "cl_end": [
+    27779,
+    19276.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-061",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    20566.5,
+    6260
+   ],
+   "ref_end": [
+    27779,
+    20566.5,
+    6260
+   ],
+   "cl_start": [
+    28852,
+    20566.5,
+    6135.0
+   ],
+   "cl_end": [
+    27779,
+    20566.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-062",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27855,
+    19331.5,
+    6260
+   ],
+   "ref_end": [
+    27855,
+    20511.5,
+    6260
+   ],
+   "cl_start": [
+    27855,
+    19331.5,
+    6135.0
+   ],
+   "cl_end": [
+    27855,
+    20511.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-063",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    27545,
+    19331.5,
+    6274
+   ],
+   "ref_end": [
+    27545,
+    20511.5,
+    6274
+   ],
+   "cl_start": [
+    27545,
+    19331.5,
+    6224.0
+   ],
+   "cl_end": [
+    27545,
+    20511.5,
+    6224.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD4-064",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    20736.5,
+    6260
+   ],
+   "ref_end": [
+    27643,
+    20736.5,
+    6260
+   ],
+   "cl_start": [
+    28852,
+    20736.5,
+    6135.0
+   ],
+   "cl_end": [
+    27643,
+    20736.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-065",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    22026.5,
+    6260
+   ],
+   "ref_end": [
+    27643,
+    22026.5,
+    6260
+   ],
+   "cl_start": [
+    28852,
+    22026.5,
+    6135.0
+   ],
+   "cl_end": [
+    27643,
+    22026.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-066",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    27855,
+    20791.5,
+    6260
+   ],
+   "ref_end": [
+    27855,
+    21971.5,
+    6260
+   ],
+   "cl_start": [
+    27855,
+    20791.5,
+    6135.0
+   ],
+   "cl_end": [
+    27855,
+    21971.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-067",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    19276.5,
+    8327
+   ],
+   "ref_end": [
+    24247,
+    19276.5,
+    8327
+   ],
+   "cl_start": [
+    23038,
+    19276.5,
+    8202.0
+   ],
+   "cl_end": [
+    24247,
+    19276.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-068",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    20566.5,
+    8327
+   ],
+   "ref_end": [
+    24247,
+    20566.5,
+    8327
+   ],
+   "cl_start": [
+    23038,
+    20566.5,
+    8202.0
+   ],
+   "cl_end": [
+    24247,
+    20566.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-069",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24035,
+    19331.5,
+    8327
+   ],
+   "ref_end": [
+    24035,
+    20511.5,
+    8327
+   ],
+   "cl_start": [
+    24035,
+    19331.5,
+    8202.0
+   ],
+   "cl_end": [
+    24035,
+    20511.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-070",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    20736.5,
+    8327
+   ],
+   "ref_end": [
+    24111,
+    20736.5,
+    8327
+   ],
+   "cl_start": [
+    23038,
+    20736.5,
+    8202.0
+   ],
+   "cl_end": [
+    24111,
+    20736.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-071",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    23038,
+    22026.5,
+    8327
+   ],
+   "ref_end": [
+    24111,
+    22026.5,
+    8327
+   ],
+   "cl_start": [
+    23038,
+    22026.5,
+    8202.0
+   ],
+   "cl_end": [
+    24111,
+    22026.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-072",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    24035,
+    20791.5,
+    8327
+   ],
+   "ref_end": [
+    24035,
+    21971.5,
+    8327
+   ],
+   "cl_start": [
+    24035,
+    20791.5,
+    8202.0
+   ],
+   "cl_end": [
+    24035,
+    21971.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "id": "ST1-MYD4-073",
+   "instance": "ST1-MYD4",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    24295,
+    20791.5,
+    8341
+   ],
+   "ref_end": [
+    24295,
+    21971.5,
+    8341
+   ],
+   "cl_start": [
+    24295,
+    20791.5,
+    8291.0
+   ],
+   "cl_end": [
+    24295,
+    21971.5,
+    8291.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD4-074",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    20736.5,
+    9360
+   ],
+   "ref_end": [
+    25843,
+    20736.5,
+    9360
+   ],
+   "cl_start": [
+    28852,
+    20736.5,
+    9235.0
+   ],
+   "cl_end": [
+    25843,
+    20736.5,
+    9235.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD4-075",
+   "instance": "ST1-MYD4",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    28852,
+    22026.5,
+    9360
+   ],
+   "ref_end": [
+    25843,
+    22026.5,
+    9360
+   ],
+   "cl_start": [
+    28852,
+    22026.5,
+    9235.0
+   ],
+   "cl_end": [
+    25843,
+    22026.5,
+    9235.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-001",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    0
+   ],
+   "ref_end": [
+    59545,
+    19074,
+    8367
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    0
+   ],
+   "cl_end": [
+    59545,
+    19074,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: left C1 stops at landing 4 TOG +22.667"
+  },
+  {
+   "id": "ST1-MYD8-002",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    0
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    8367
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    0
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD8-003",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    0
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    0
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: right C1 to TOS +23.660"
+  },
+  {
+   "id": "ST1-MYD8-004",
+   "instance": "ST1-MYD8",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    22229,
+    0
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    9360
+   ],
+   "cl_start": [
+    65545,
+    22229,
+    0
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD8-005",
+   "instance": "ST1-MYD8",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    64345,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    64345,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    64345,
+    19074,
+    4100
+   ],
+   "cl_end": [
+    64345,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1D: C2 from landing 2 beam to roof level; plan 2324 C2 on front row"
+  },
+  {
+   "id": "ST1-MYD8-006",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    2400
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A B2 at TOS +16.700"
+  },
+  {
+   "id": "ST1-MYD8-007",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    2400
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    2269.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A/ST1B"
+  },
+  {
+   "id": "ST1-MYD8-008",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    4100
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    3969.85
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +18.400"
+  },
+  {
+   "id": "ST1-MYD8-009",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    4100
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    3969.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD8-010",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    6309.85
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +20.740"
+  },
+  {
+   "id": "ST1-MYD8-011",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    6440
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    6309.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD8-012",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    64345,
+    19074,
+    8327
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    8196.85
+   ],
+   "cl_end": [
+    64345,
+    19074,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1D: front B2 at +22.627 stops at C2 (Detail 1)"
+  },
+  {
+   "id": "ST1-MYD8-013",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    22229,
+    8327
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    59545,
+    22229,
+    8196.85
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD8-014",
+   "instance": "ST1-MYD8",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1C: B2 on left column line at +16.700"
+  },
+  {
+   "id": "ST1-MYD8-015",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    1940
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    1940
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    1764.3
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    1764.3
+   ],
+   "web": null,
+   "basis": "ST1A/ST1C: landing 1 B3 at TOS +16.240"
+  },
+  {
+   "id": "ST1-MYD8-016",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at +18.400"
+  },
+  {
+   "id": "ST1-MYD8-017",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 2"
+  },
+  {
+   "id": "ST1-MYD8-018",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    65545,
+    19074,
+    6260
+   ],
+   "ref_end": [
+    65545,
+    22229,
+    6260
+   ],
+   "cl_start": [
+    65545,
+    19074,
+    6084.3
+   ],
+   "cl_end": [
+    65545,
+    22229,
+    6084.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at landing 3 TOS +20.560"
+  },
+  {
+   "id": "ST1-MYD8-019",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    6264.3
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    6264.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at +20.740"
+  },
+  {
+   "id": "ST1-MYD8-020",
+   "instance": "ST1-MYD8",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    59545,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    59545,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    59545,
+    19074,
+    8151.3
+   ],
+   "cl_end": [
+    59545,
+    22229,
+    8151.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 4 +22.627"
+  },
+  {
+   "id": "ST1-MYD8-021",
+   "instance": "ST1-MYD8",
+   "mark": "B1a",
+   "type": "beam",
+   "profile": "UC152*152*37",
+   "material": "S355",
+   "ref_start": [
+    64345,
+    19074,
+    9360
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    64345,
+    19074,
+    9279.1
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    9279.1
+   ],
+   "web": null,
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
+  },
+  {
+   "id": "ST1-MYD8-022",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64342,
+    17347,
+    6440
+   ],
+   "ref_end": [
+    64342,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    64342,
+    17347,
+    6315.0
+   ],
+   "cl_end": [
+    64342,
+    19074,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD8-023",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65545,
+    17347,
+    6440
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    65545,
+    17347,
+    6315.0
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD8-024",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64410,
+    17897,
+    6440
+   ],
+   "ref_end": [
+    65480,
+    17897,
+    6440
+   ],
+   "cl_start": [
+    64410,
+    17897,
+    6315.0
+   ],
+   "cl_end": [
+    65480,
+    17897,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Front extension cross PC2"
+  },
+  {
+   "id": "ST1-MYD8-025",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    64303.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    64303.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    64303,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    64303,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-026",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    64387.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    64387.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    64387,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    64387,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-027",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    65503.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    65503.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    65503,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    65503,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-028",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    65587.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    65587.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    65587,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    65587,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-029",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64342,
+    17492,
+    9360
+   ],
+   "ref_end": [
+    64342,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    64342,
+    17492,
+    9235.0
+   ],
+   "cl_end": [
+    64342,
+    19074,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD8-030",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65545,
+    17492,
+    9360
+   ],
+   "ref_end": [
+    65545,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    65545,
+    17492,
+    9235.0
+   ],
+   "cl_end": [
+    65545,
+    19074,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD8-031",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64410,
+    17545,
+    9360
+   ],
+   "ref_end": [
+    65480,
+    17545,
+    9360
+   ],
+   "cl_start": [
+    64410,
+    17545,
+    9235.0
+   ],
+   "cl_end": [
+    65480,
+    17545,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Front extension cross PC2"
+  },
+  {
+   "id": "ST1-MYD8-032",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    64303.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    64303.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    64303,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    64303,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-033",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    64387.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    64387.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    64387,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    64387,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-034",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    65503.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    65503.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    65503,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    65503,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-035",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    65587.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    65587.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    65587,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    65587,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD8-036",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    61315.333333333336,
+    20736.5,
+    182.0
+   ],
+   "ref_end": [
+    64312,
+    20736.5,
+    1980
+   ],
+   "cl_start": [
+    61379.645302761775,
+    20736.5,
+    74.813384285932
+   ],
+   "cl_end": [
+    64376.31196942844,
+    20736.5,
+    1872.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
+   "cut_below_z": 0
+  },
+  {
+   "id": "ST1-MYD8-037",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    61315.333333333336,
+    22026.5,
+    182.0
+   ],
+   "ref_end": [
+    64312,
+    22026.5,
+    1980
+   ],
+   "cl_start": [
+    61379.645302761775,
+    22026.5,
+    74.813384285932
+   ],
+   "cl_end": [
+    64376.31196942844,
+    22026.5,
+    1872.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
+   "cut_below_z": 0
+  },
+  {
+   "id": "ST1-MYD8-038",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64280,
+    19276.5,
+    2038.7999999999993
+   ],
+   "ref_end": [
+    60778,
+    19276.5,
+    4140
+   ],
+   "cl_start": [
+    64215.68803057156,
+    19276.5,
+    1931.6133842859313
+   ],
+   "cl_end": [
+    60713.68803057156,
+    19276.5,
+    4032.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD8-039",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64280,
+    20566.5,
+    2038.7999999999993
+   ],
+   "ref_end": [
+    60778,
+    20566.5,
+    4140
+   ],
+   "cl_start": [
+    64215.68803057156,
+    20566.5,
+    1931.6133842859313
+   ],
+   "cl_end": [
+    60713.68803057156,
+    20566.5,
+    4032.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD8-040",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60810,
+    20736.5,
+    4198.799999999999
+   ],
+   "ref_end": [
+    64312,
+    20736.5,
+    6300
+   ],
+   "cl_start": [
+    60874.31196942844,
+    20736.5,
+    4091.6133842859313
+   ],
+   "cl_end": [
+    64376.31196942844,
+    20736.5,
+    6192.8133842859315
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD8-041",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60810,
+    22026.5,
+    4198.799999999999
+   ],
+   "ref_end": [
+    64312,
+    22026.5,
+    6300
+   ],
+   "cl_start": [
+    60874.31196942844,
+    22026.5,
+    4091.6133842859313
+   ],
+   "cl_end": [
+    64376.31196942844,
+    22026.5,
+    6192.8133842859315
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD8-042",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64280,
+    19276.5,
+    6359.186666666668
+   ],
+   "ref_end": [
+    60778,
+    19276.5,
+    8367
+   ],
+   "cl_start": [
+    64217.82698594449,
+    19276.5,
+    6250.745363081484
+   ],
+   "cl_end": [
+    60715.82698594449,
+    19276.5,
+    8258.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD8-043",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64280,
+    20566.5,
+    6359.186666666668
+   ],
+   "ref_end": [
+    60778,
+    20566.5,
+    8367
+   ],
+   "cl_start": [
+    64217.82698594449,
+    20566.5,
+    6250.745363081484
+   ],
+   "cl_end": [
+    60715.82698594449,
+    20566.5,
+    8258.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD8-044",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60810,
+    20736.5,
+    8424.186666666668
+   ],
+   "ref_end": [
+    62512,
+    20736.5,
+    9400
+   ],
+   "cl_start": [
+    60872.17301405551,
+    20736.5,
+    8315.745363081485
+   ],
+   "cl_end": [
+    62574.17301405551,
+    20736.5,
+    9291.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD8-045",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60810,
+    22026.5,
+    8424.186666666668
+   ],
+   "ref_end": [
+    62512,
+    22026.5,
+    9400
+   ],
+   "cl_start": [
+    60872.17301405551,
+    22026.5,
+    8315.745363081485
+   ],
+   "cl_end": [
+    62574.17301405551,
+    22026.5,
+    9291.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD8-046",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    19276.5,
+    1940
+   ],
+   "ref_end": [
+    64379,
+    19276.5,
+    1940
+   ],
+   "cl_start": [
+    65452,
+    19276.5,
+    1815.0
+   ],
+   "cl_end": [
+    64379,
+    19276.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-047",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    20566.5,
+    1940
+   ],
+   "ref_end": [
+    64379,
+    20566.5,
+    1940
+   ],
+   "cl_start": [
+    65452,
+    20566.5,
+    1815.0
+   ],
+   "cl_end": [
+    64379,
+    20566.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-048",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64455,
+    19331.5,
+    1940
+   ],
+   "ref_end": [
+    64455,
+    20511.5,
+    1940
+   ],
+   "cl_start": [
+    64455,
+    19331.5,
+    1815.0
+   ],
+   "cl_end": [
+    64455,
+    20511.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-049",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    64145,
+    19331.5,
+    1954
+   ],
+   "ref_end": [
+    64145,
+    20511.5,
+    1954
+   ],
+   "cl_start": [
+    64145,
+    19331.5,
+    1904.0
+   ],
+   "cl_end": [
+    64145,
+    20511.5,
+    1904.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD8-050",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    20736.5,
+    1940
+   ],
+   "ref_end": [
+    64243,
+    20736.5,
+    1940
+   ],
+   "cl_start": [
+    65452,
+    20736.5,
+    1815.0
+   ],
+   "cl_end": [
+    64243,
+    20736.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-051",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    22026.5,
+    1940
+   ],
+   "ref_end": [
+    64243,
+    22026.5,
+    1940
+   ],
+   "cl_start": [
+    65452,
+    22026.5,
+    1815.0
+   ],
+   "cl_end": [
+    64243,
+    22026.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-052",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64455,
+    20791.5,
+    1940
+   ],
+   "ref_end": [
+    64455,
+    21971.5,
+    1940
+   ],
+   "cl_start": [
+    64455,
+    20791.5,
+    1815.0
+   ],
+   "cl_end": [
+    64455,
+    21971.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-053",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    19276.5,
+    4100
+   ],
+   "ref_end": [
+    60847,
+    19276.5,
+    4100
+   ],
+   "cl_start": [
+    59638,
+    19276.5,
+    3975.0
+   ],
+   "cl_end": [
+    60847,
+    19276.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-054",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    20566.5,
+    4100
+   ],
+   "ref_end": [
+    60847,
+    20566.5,
+    4100
+   ],
+   "cl_start": [
+    59638,
+    20566.5,
+    3975.0
+   ],
+   "cl_end": [
+    60847,
+    20566.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-055",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60635,
+    19331.5,
+    4100
+   ],
+   "ref_end": [
+    60635,
+    20511.5,
+    4100
+   ],
+   "cl_start": [
+    60635,
+    19331.5,
+    3975.0
+   ],
+   "cl_end": [
+    60635,
+    20511.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-056",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    20736.5,
+    4100
+   ],
+   "ref_end": [
+    60711,
+    20736.5,
+    4100
+   ],
+   "cl_start": [
+    59638,
+    20736.5,
+    3975.0
+   ],
+   "cl_end": [
+    60711,
+    20736.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-057",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    22026.5,
+    4100
+   ],
+   "ref_end": [
+    60711,
+    22026.5,
+    4100
+   ],
+   "cl_start": [
+    59638,
+    22026.5,
+    3975.0
+   ],
+   "cl_end": [
+    60711,
+    22026.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-058",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60635,
+    20791.5,
+    4100
+   ],
+   "ref_end": [
+    60635,
+    21971.5,
+    4100
+   ],
+   "cl_start": [
+    60635,
+    20791.5,
+    3975.0
+   ],
+   "cl_end": [
+    60635,
+    21971.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-059",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    60895,
+    20791.5,
+    4114
+   ],
+   "ref_end": [
+    60895,
+    21971.5,
+    4114
+   ],
+   "cl_start": [
+    60895,
+    20791.5,
+    4064.0
+   ],
+   "cl_end": [
+    60895,
+    21971.5,
+    4064.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD8-060",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    19276.5,
+    6260
+   ],
+   "ref_end": [
+    64379,
+    19276.5,
+    6260
+   ],
+   "cl_start": [
+    65452,
+    19276.5,
+    6135.0
+   ],
+   "cl_end": [
+    64379,
+    19276.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-061",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    20566.5,
+    6260
+   ],
+   "ref_end": [
+    64379,
+    20566.5,
+    6260
+   ],
+   "cl_start": [
+    65452,
+    20566.5,
+    6135.0
+   ],
+   "cl_end": [
+    64379,
+    20566.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-062",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64455,
+    19331.5,
+    6260
+   ],
+   "ref_end": [
+    64455,
+    20511.5,
+    6260
+   ],
+   "cl_start": [
+    64455,
+    19331.5,
+    6135.0
+   ],
+   "cl_end": [
+    64455,
+    20511.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-063",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    64145,
+    19331.5,
+    6274
+   ],
+   "ref_end": [
+    64145,
+    20511.5,
+    6274
+   ],
+   "cl_start": [
+    64145,
+    19331.5,
+    6224.0
+   ],
+   "cl_end": [
+    64145,
+    20511.5,
+    6224.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD8-064",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    20736.5,
+    6260
+   ],
+   "ref_end": [
+    64243,
+    20736.5,
+    6260
+   ],
+   "cl_start": [
+    65452,
+    20736.5,
+    6135.0
+   ],
+   "cl_end": [
+    64243,
+    20736.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-065",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    22026.5,
+    6260
+   ],
+   "ref_end": [
+    64243,
+    22026.5,
+    6260
+   ],
+   "cl_start": [
+    65452,
+    22026.5,
+    6135.0
+   ],
+   "cl_end": [
+    64243,
+    22026.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-066",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    64455,
+    20791.5,
+    6260
+   ],
+   "ref_end": [
+    64455,
+    21971.5,
+    6260
+   ],
+   "cl_start": [
+    64455,
+    20791.5,
+    6135.0
+   ],
+   "cl_end": [
+    64455,
+    21971.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-067",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    19276.5,
+    8327
+   ],
+   "ref_end": [
+    60847,
+    19276.5,
+    8327
+   ],
+   "cl_start": [
+    59638,
+    19276.5,
+    8202.0
+   ],
+   "cl_end": [
+    60847,
+    19276.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-068",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    20566.5,
+    8327
+   ],
+   "ref_end": [
+    60847,
+    20566.5,
+    8327
+   ],
+   "cl_start": [
+    59638,
+    20566.5,
+    8202.0
+   ],
+   "cl_end": [
+    60847,
+    20566.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-069",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60635,
+    19331.5,
+    8327
+   ],
+   "ref_end": [
+    60635,
+    20511.5,
+    8327
+   ],
+   "cl_start": [
+    60635,
+    19331.5,
+    8202.0
+   ],
+   "cl_end": [
+    60635,
+    20511.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-070",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    20736.5,
+    8327
+   ],
+   "ref_end": [
+    60711,
+    20736.5,
+    8327
+   ],
+   "cl_start": [
+    59638,
+    20736.5,
+    8202.0
+   ],
+   "cl_end": [
+    60711,
+    20736.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-071",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    59638,
+    22026.5,
+    8327
+   ],
+   "ref_end": [
+    60711,
+    22026.5,
+    8327
+   ],
+   "cl_start": [
+    59638,
+    22026.5,
+    8202.0
+   ],
+   "cl_end": [
+    60711,
+    22026.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-072",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    60635,
+    20791.5,
+    8327
+   ],
+   "ref_end": [
+    60635,
+    21971.5,
+    8327
+   ],
+   "cl_start": [
+    60635,
+    20791.5,
+    8202.0
+   ],
+   "cl_end": [
+    60635,
+    21971.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "id": "ST1-MYD8-073",
+   "instance": "ST1-MYD8",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    60895,
+    20791.5,
+    8341
+   ],
+   "ref_end": [
+    60895,
+    21971.5,
+    8341
+   ],
+   "cl_start": [
+    60895,
+    20791.5,
+    8291.0
+   ],
+   "cl_end": [
+    60895,
+    21971.5,
+    8291.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD8-074",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    20736.5,
+    9360
+   ],
+   "ref_end": [
+    62443,
+    20736.5,
+    9360
+   ],
+   "cl_start": [
+    65452,
+    20736.5,
+    9235.0
+   ],
+   "cl_end": [
+    62443,
+    20736.5,
+    9235.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD8-075",
+   "instance": "ST1-MYD8",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    65452,
+    22026.5,
+    9360
+   ],
+   "ref_end": [
+    62443,
+    22026.5,
+    9360
+   ],
+   "cl_start": [
+    65452,
+    22026.5,
+    9235.0
+   ],
+   "cl_end": [
+    62443,
+    22026.5,
+    9235.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-001",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    0
+   ],
+   "ref_end": [
+    96145,
+    19074,
+    8367
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    0
+   ],
+   "cl_end": [
+    96145,
+    19074,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: left C1 stops at landing 4 TOG +22.667"
+  },
+  {
+   "id": "ST1-MYD12-002",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    0
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    8367
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    0
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    8367
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD12-003",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    0
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    0
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D: right C1 to TOS +23.660"
+  },
+  {
+   "id": "ST1-MYD12-004",
+   "instance": "ST1-MYD12",
+   "mark": "C1",
+   "type": "column",
+   "profile": "UB356*254*91",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    22229,
+    0
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    9360
+   ],
+   "cl_start": [
+    102145,
+    22229,
+    0
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1C/ST1D"
+  },
+  {
+   "id": "ST1-MYD12-005",
+   "instance": "ST1-MYD12",
+   "mark": "C2",
+   "type": "column",
+   "profile": "UB203*102*23",
+   "material": "S355",
+   "ref_start": [
+    100945,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    100945,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    100945,
+    19074,
+    4100
+   ],
+   "cl_end": [
+    100945,
+    19074,
+    9360
+   ],
+   "web": "X",
+   "basis": "ST1D: C2 from landing 2 beam to roof level; plan 2324 C2 on front row"
+  },
+  {
+   "id": "ST1-MYD12-006",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    2400
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A B2 at TOS +16.700"
+  },
+  {
+   "id": "ST1-MYD12-007",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    2400
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    2269.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1A/ST1B"
+  },
+  {
+   "id": "ST1-MYD12-008",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    4100
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    3969.85
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +18.400"
+  },
+  {
+   "id": "ST1-MYD12-009",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    4100
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    3969.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    3969.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD12-010",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    6309.85
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C B2 at TOS +20.740"
+  },
+  {
+   "id": "ST1-MYD12-011",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    6440
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    6309.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    6309.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD12-012",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    100945,
+    19074,
+    8327
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    8196.85
+   ],
+   "cl_end": [
+    100945,
+    19074,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1D: front B2 at +22.627 stops at C2 (Detail 1)"
+  },
+  {
+   "id": "ST1-MYD12-013",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    22229,
+    8327
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    96145,
+    22229,
+    8196.85
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    8196.85
+   ],
+   "web": null,
+   "basis": "ST1C"
+  },
+  {
+   "id": "ST1-MYD12-014",
+   "instance": "ST1-MYD12",
+   "mark": "B2",
+   "type": "beam",
+   "profile": "UC254*254*89",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    2400
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    2400
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    2269.85
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    2269.85
+   ],
+   "web": null,
+   "basis": "ST1C: B2 on left column line at +16.700"
+  },
+  {
+   "id": "ST1-MYD12-015",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    1940
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    1940
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    1764.3
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    1764.3
+   ],
+   "web": null,
+   "basis": "ST1A/ST1C: landing 1 B3 at TOS +16.240"
+  },
+  {
+   "id": "ST1-MYD12-016",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at +18.400"
+  },
+  {
+   "id": "ST1-MYD12-017",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    4100
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    4100
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    3924.3
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    3924.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 2"
+  },
+  {
+   "id": "ST1-MYD12-018",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    102145,
+    19074,
+    6260
+   ],
+   "ref_end": [
+    102145,
+    22229,
+    6260
+   ],
+   "cl_start": [
+    102145,
+    19074,
+    6084.3
+   ],
+   "cl_end": [
+    102145,
+    22229,
+    6084.3
+   ],
+   "web": null,
+   "basis": "ST1C: right B3 at landing 3 TOS +20.560"
+  },
+  {
+   "id": "ST1-MYD12-019",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    6440
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    6440
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    6264.3
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    6264.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at +20.740"
+  },
+  {
+   "id": "ST1-MYD12-020",
+   "instance": "ST1-MYD12",
+   "mark": "B3",
+   "type": "beam",
+   "profile": "UB356*171*45",
+   "material": "S355",
+   "ref_start": [
+    96145,
+    19074,
+    8327
+   ],
+   "ref_end": [
+    96145,
+    22229,
+    8327
+   ],
+   "cl_start": [
+    96145,
+    19074,
+    8151.3
+   ],
+   "cl_end": [
+    96145,
+    22229,
+    8151.3
+   ],
+   "web": null,
+   "basis": "ST1C: left B3 at landing 4 +22.627"
+  },
+  {
+   "id": "ST1-MYD12-021",
+   "instance": "ST1-MYD12",
+   "mark": "B1a",
+   "type": "beam",
+   "profile": "UC152*152*37",
+   "material": "S355",
+   "ref_start": [
+    100945,
+    19074,
+    9360
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    100945,
+    19074,
+    9279.1
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    9279.1
+   ],
+   "web": null,
+   "basis": "ST1D Landing 5 labels B1a = UC152x152x37 S355; engineer ruling M2 2026-12-09 (TC model UC152x23 S275 = known TC deviation, supersedes D7)"
+  },
+  {
+   "id": "ST1-MYD12-022",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    100942,
+    17347,
+    6440
+   ],
+   "ref_end": [
+    100942,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    100942,
+    17347,
+    6315.0
+   ],
+   "cl_end": [
+    100942,
+    19074,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD12-023",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102145,
+    17347,
+    6440
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    6440
+   ],
+   "cl_start": [
+    102145,
+    17347,
+    6315.0
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD12-024",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    101010,
+    17897,
+    6440
+   ],
+   "ref_end": [
+    102080,
+    17897,
+    6440
+   ],
+   "cl_start": [
+    101010,
+    17897,
+    6315.0
+   ],
+   "cl_end": [
+    102080,
+    17897,
+    6315.0
+   ],
+   "web": null,
+   "basis": "Front extension cross PC2"
+  },
+  {
+   "id": "ST1-MYD12-025",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    100903.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    100903.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    100903,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    100903,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-026",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    100987.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    100987.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    100987,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    100987,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-027",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    102103.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    102103.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    102103,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    102103,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-028",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    102187.0,
+    18011.819649904992,
+    6158.817586092442
+   ],
+   "ref_end": [
+    102187.0,
+    19006.819649904992,
+    5558.817586092442
+   ],
+   "cl_start": [
+    102187,
+    17986,
+    6116
+   ],
+   "cl_end": [
+    102187,
+    18981,
+    5516
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-029",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    100942,
+    17492,
+    9360
+   ],
+   "ref_end": [
+    100942,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    100942,
+    17492,
+    9235.0
+   ],
+   "cl_end": [
+    100942,
+    19074,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD12-030",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102145,
+    17492,
+    9360
+   ],
+   "ref_end": [
+    102145,
+    19074,
+    9360
+   ],
+   "cl_start": [
+    102145,
+    17492,
+    9235.0
+   ],
+   "cl_end": [
+    102145,
+    19074,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Plan 2324 / ST1B: front extension PC2 (1200* x 1725), TC offsets"
+  },
+  {
+   "id": "ST1-MYD12-031",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    101010,
+    17545,
+    9360
+   ],
+   "ref_end": [
+    102080,
+    17545,
+    9360
+   ],
+   "cl_start": [
+    101010,
+    17545,
+    9235.0
+   ],
+   "cl_end": [
+    102080,
+    17545,
+    9235.0
+   ],
+   "web": null,
+   "basis": "Front extension cross PC2"
+  },
+  {
+   "id": "ST1-MYD12-032",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    100903.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    100903.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    100903,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    100903,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-033",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    100987.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    100987.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    100987,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    100987,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-034",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    102103.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    102103.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    102103,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    102103,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-035",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    102187.0,
+    18011.819649904992,
+    9078.817586092442
+   ],
+   "ref_end": [
+    102187.0,
+    19006.819649904992,
+    8478.817586092442
+   ],
+   "cl_start": [
+    102187,
+    17986,
+    9036
+   ],
+   "cl_end": [
+    102187,
+    18981,
+    8436
+   ],
+   "web": null,
+   "basis": "ST1B: 2L100x100x10 cantilever brace to C1/C2 web"
+  },
+  {
+   "id": "ST1-MYD12-036",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97915.33333333333,
+    20736.5,
+    182.0
+   ],
+   "ref_end": [
+    100912,
+    20736.5,
+    1980
+   ],
+   "cl_start": [
+    97979.64530276177,
+    20736.5,
+    74.81338428593193
+   ],
+   "cl_end": [
+    100976.31196942844,
+    20736.5,
+    1872.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
+   "cut_below_z": 0
+  },
+  {
+   "id": "ST1-MYD12-037",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97915.33333333333,
+    22026.5,
+    182.0
+   ],
+   "ref_end": [
+    100912,
+    22026.5,
+    1980
+   ],
+   "cl_start": [
+    97979.64530276177,
+    22026.5,
+    74.81338428593193
+   ],
+   "cl_end": [
+    100976.31196942844,
+    22026.5,
+    1872.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F1, top line through upper TOG 33 back from landing edge, slope 180/300; trimmed at SFL +14.300 (engineer ruling)",
+   "cut_below_z": 0
+  },
+  {
+   "id": "ST1-MYD12-038",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    100880,
+    19276.5,
+    2038.7999999999993
+   ],
+   "ref_end": [
+    97378,
+    19276.5,
+    4140
+   ],
+   "cl_start": [
+    100815.68803057156,
+    19276.5,
+    1931.6133842859313
+   ],
+   "cl_end": [
+    97313.68803057156,
+    19276.5,
+    4032.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD12-039",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    100880,
+    20566.5,
+    2038.7999999999993
+   ],
+   "ref_end": [
+    97378,
+    20566.5,
+    4140
+   ],
+   "cl_start": [
+    100815.68803057156,
+    20566.5,
+    1931.6133842859313
+   ],
+   "cl_end": [
+    97313.68803057156,
+    20566.5,
+    4032.813384285932
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F2, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD12-040",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97410,
+    20736.5,
+    4198.799999999999
+   ],
+   "ref_end": [
+    100912,
+    20736.5,
+    6300
+   ],
+   "cl_start": [
+    97474.31196942844,
+    20736.5,
+    4091.6133842859313
+   ],
+   "cl_end": [
+    100976.31196942844,
+    20736.5,
+    6192.8133842859315
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD12-041",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97410,
+    22026.5,
+    4198.799999999999
+   ],
+   "ref_end": [
+    100912,
+    22026.5,
+    6300
+   ],
+   "cl_start": [
+    97474.31196942844,
+    22026.5,
+    4091.6133842859313
+   ],
+   "cl_end": [
+    100976.31196942844,
+    22026.5,
+    6192.8133842859315
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F3, top line through upper TOG 33 back from landing edge, slope 180/300"
+  },
+  {
+   "id": "ST1-MYD12-042",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    100880,
+    19276.5,
+    6359.186666666668
+   ],
+   "ref_end": [
+    97378,
+    19276.5,
+    8367
+   ],
+   "cl_start": [
+    100817.8269859445,
+    19276.5,
+    6250.745363081484
+   ],
+   "cl_end": [
+    97315.8269859445,
+    19276.5,
+    8258.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD12-043",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    100880,
+    20566.5,
+    6359.186666666668
+   ],
+   "ref_end": [
+    97378,
+    20566.5,
+    8367
+   ],
+   "cl_start": [
+    100817.8269859445,
+    20566.5,
+    6250.745363081484
+   ],
+   "cl_end": [
+    97315.8269859445,
+    20566.5,
+    8258.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F4, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD12-044",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97410,
+    20736.5,
+    8424.186666666668
+   ],
+   "ref_end": [
+    99112,
+    20736.5,
+    9400
+   ],
+   "cl_start": [
+    97472.1730140555,
+    20736.5,
+    8315.745363081485
+   ],
+   "cl_end": [
+    99174.1730140555,
+    20736.5,
+    9291.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD12-045",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97410,
+    22026.5,
+    8424.186666666668
+   ],
+   "ref_end": [
+    99112,
+    22026.5,
+    9400
+   ],
+   "cl_start": [
+    97472.1730140555,
+    22026.5,
+    8315.745363081485
+   ],
+   "cl_end": [
+    99174.1730140555,
+    22026.5,
+    9291.558696414817
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: stringer F5, top line through upper TOG 33 back from landing edge, slope 172/300"
+  },
+  {
+   "id": "ST1-MYD12-046",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    19276.5,
+    1940
+   ],
+   "ref_end": [
+    100979,
+    19276.5,
+    1940
+   ],
+   "cl_start": [
+    102052,
+    19276.5,
+    1815.0
+   ],
+   "cl_end": [
+    100979,
+    19276.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-047",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    20566.5,
+    1940
+   ],
+   "ref_end": [
+    100979,
+    20566.5,
+    1940
+   ],
+   "cl_start": [
+    102052,
+    20566.5,
+    1815.0
+   ],
+   "cl_end": [
+    100979,
+    20566.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-048",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    101055,
+    19331.5,
+    1940
+   ],
+   "ref_end": [
+    101055,
+    20511.5,
+    1940
+   ],
+   "cl_start": [
+    101055,
+    19331.5,
+    1815.0
+   ],
+   "cl_end": [
+    101055,
+    20511.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-049",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    100745,
+    19331.5,
+    1954
+   ],
+   "ref_end": [
+    100745,
+    20511.5,
+    1954
+   ],
+   "cl_start": [
+    100745,
+    19331.5,
+    1904.0
+   ],
+   "cl_end": [
+    100745,
+    20511.5,
+    1904.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD12-050",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    20736.5,
+    1940
+   ],
+   "ref_end": [
+    100843,
+    20736.5,
+    1940
+   ],
+   "cl_start": [
+    102052,
+    20736.5,
+    1815.0
+   ],
+   "cl_end": [
+    100843,
+    20736.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-051",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    22026.5,
+    1940
+   ],
+   "ref_end": [
+    100843,
+    22026.5,
+    1940
+   ],
+   "cl_start": [
+    102052,
+    22026.5,
+    1815.0
+   ],
+   "cl_end": [
+    100843,
+    22026.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-052",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    101055,
+    20791.5,
+    1940
+   ],
+   "ref_end": [
+    101055,
+    21971.5,
+    1940
+   ],
+   "cl_start": [
+    101055,
+    20791.5,
+    1815.0
+   ],
+   "cl_end": [
+    101055,
+    21971.5,
+    1815.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L1 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-053",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    19276.5,
+    4100
+   ],
+   "ref_end": [
+    97447,
+    19276.5,
+    4100
+   ],
+   "cl_start": [
+    96238,
+    19276.5,
+    3975.0
+   ],
+   "cl_end": [
+    97447,
+    19276.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-054",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    20566.5,
+    4100
+   ],
+   "ref_end": [
+    97447,
+    20566.5,
+    4100
+   ],
+   "cl_start": [
+    96238,
+    20566.5,
+    3975.0
+   ],
+   "cl_end": [
+    97447,
+    20566.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-055",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97235,
+    19331.5,
+    4100
+   ],
+   "ref_end": [
+    97235,
+    20511.5,
+    4100
+   ],
+   "cl_start": [
+    97235,
+    19331.5,
+    3975.0
+   ],
+   "cl_end": [
+    97235,
+    20511.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-056",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    20736.5,
+    4100
+   ],
+   "ref_end": [
+    97311,
+    20736.5,
+    4100
+   ],
+   "cl_start": [
+    96238,
+    20736.5,
+    3975.0
+   ],
+   "cl_end": [
+    97311,
+    20736.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-057",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    22026.5,
+    4100
+   ],
+   "ref_end": [
+    97311,
+    22026.5,
+    4100
+   ],
+   "cl_start": [
+    96238,
+    22026.5,
+    3975.0
+   ],
+   "cl_end": [
+    97311,
+    22026.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-058",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97235,
+    20791.5,
+    4100
+   ],
+   "ref_end": [
+    97235,
+    21971.5,
+    4100
+   ],
+   "cl_start": [
+    97235,
+    20791.5,
+    3975.0
+   ],
+   "cl_end": [
+    97235,
+    21971.5,
+    3975.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L2 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-059",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    97495,
+    20791.5,
+    4114
+   ],
+   "ref_end": [
+    97495,
+    21971.5,
+    4114
+   ],
+   "cl_start": [
+    97495,
+    20791.5,
+    4064.0
+   ],
+   "cl_end": [
+    97495,
+    21971.5,
+    4064.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD12-060",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    19276.5,
+    6260
+   ],
+   "ref_end": [
+    100979,
+    19276.5,
+    6260
+   ],
+   "cl_start": [
+    102052,
+    19276.5,
+    6135.0
+   ],
+   "cl_end": [
+    100979,
+    19276.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-061",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    20566.5,
+    6260
+   ],
+   "ref_end": [
+    100979,
+    20566.5,
+    6260
+   ],
+   "cl_start": [
+    102052,
+    20566.5,
+    6135.0
+   ],
+   "cl_end": [
+    100979,
+    20566.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-062",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    101055,
+    19331.5,
+    6260
+   ],
+   "ref_end": [
+    101055,
+    20511.5,
+    6260
+   ],
+   "cl_start": [
+    101055,
+    19331.5,
+    6135.0
+   ],
+   "cl_end": [
+    101055,
+    20511.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-063",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    100745,
+    19331.5,
+    6274
+   ],
+   "ref_end": [
+    100745,
+    20511.5,
+    6274
+   ],
+   "cl_start": [
+    100745,
+    19331.5,
+    6224.0
+   ],
+   "cl_end": [
+    100745,
+    20511.5,
+    6224.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD12-064",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    20736.5,
+    6260
+   ],
+   "ref_end": [
+    100843,
+    20736.5,
+    6260
+   ],
+   "cl_start": [
+    102052,
+    20736.5,
+    6135.0
+   ],
+   "cl_end": [
+    100843,
+    20736.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-065",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    22026.5,
+    6260
+   ],
+   "ref_end": [
+    100843,
+    22026.5,
+    6260
+   ],
+   "cl_start": [
+    102052,
+    22026.5,
+    6135.0
+   ],
+   "cl_end": [
+    100843,
+    22026.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-066",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    101055,
+    20791.5,
+    6260
+   ],
+   "ref_end": [
+    101055,
+    21971.5,
+    6260
+   ],
+   "cl_start": [
+    101055,
+    20791.5,
+    6135.0
+   ],
+   "cl_end": [
+    101055,
+    21971.5,
+    6135.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L3 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-067",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    19276.5,
+    8327
+   ],
+   "ref_end": [
+    97447,
+    19276.5,
+    8327
+   ],
+   "cl_start": [
+    96238,
+    19276.5,
+    8202.0
+   ],
+   "cl_end": [
+    97447,
+    19276.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-068",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    20566.5,
+    8327
+   ],
+   "ref_end": [
+    97447,
+    20566.5,
+    8327
+   ],
+   "cl_start": [
+    96238,
+    20566.5,
+    8202.0
+   ],
+   "cl_end": [
+    97447,
+    20566.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-069",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97235,
+    19331.5,
+    8327
+   ],
+   "ref_end": [
+    97235,
+    20511.5,
+    8327
+   ],
+   "cl_start": [
+    97235,
+    19331.5,
+    8202.0
+   ],
+   "cl_end": [
+    97235,
+    20511.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-070",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    20736.5,
+    8327
+   ],
+   "ref_end": [
+    97311,
+    20736.5,
+    8327
+   ],
+   "cl_start": [
+    96238,
+    20736.5,
+    8202.0
+   ],
+   "cl_end": [
+    97311,
+    20736.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-071",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    96238,
+    22026.5,
+    8327
+   ],
+   "ref_end": [
+    97311,
+    22026.5,
+    8327
+   ],
+   "cl_start": [
+    96238,
+    22026.5,
+    8202.0
+   ],
+   "cl_end": [
+    97311,
+    22026.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-072",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    97235,
+    20791.5,
+    8327
+   ],
+   "ref_end": [
+    97235,
+    21971.5,
+    8327
+   ],
+   "cl_start": [
+    97235,
+    20791.5,
+    8202.0
+   ],
+   "cl_end": [
+    97235,
+    21971.5,
+    8202.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L4 trimmer"
+  },
+  {
+   "id": "ST1-MYD12-073",
+   "instance": "ST1-MYD12",
+   "mark": "L1",
+   "type": "beam",
+   "profile": "L100*100*10",
+   "material": "S275",
+   "ref_start": [
+    97495,
+    20791.5,
+    8341
+   ],
+   "ref_end": [
+    97495,
+    21971.5,
+    8341
+   ],
+   "cl_start": [
+    97495,
+    20791.5,
+    8291.0
+   ],
+   "cl_end": [
+    97495,
+    21971.5,
+    8291.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: L1 nosing angle at top of flight"
+  },
+  {
+   "id": "ST1-MYD12-074",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    20736.5,
+    9360
+   ],
+   "ref_end": [
+    99043,
+    20736.5,
+    9360
+   ],
+   "cl_start": [
+    102052,
+    20736.5,
+    9235.0
+   ],
+   "cl_end": [
+    99043,
+    20736.5,
+    9235.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
+  },
+  {
+   "id": "ST1-MYD12-075",
+   "instance": "ST1-MYD12",
+   "mark": "PC2",
+   "type": "beam",
+   "profile": "C-250X90X9X13",
+   "material": "S275",
+   "ref_start": [
+    102052,
+    22026.5,
+    9360
+   ],
+   "ref_end": [
+    99043,
+    22026.5,
+    9360
+   ],
+   "cl_start": [
+    102052,
+    22026.5,
+    9235.0
+   ],
+   "cl_end": [
+    99043,
+    22026.5,
+    9235.0
+   ],
+   "web": null,
+   "basis": "TC convention learned from SGW2A V0.3 model: landing L5 joist on stringer line"
+  }
+ ],
+ "issues": [
+  {
+   "mark": "B2",
+   "issue": "Drawing label 'UC 245x254x89 kg/m' is not a real section; assumed UC254*254*89. Confirm with engineer."
+  }
+ ]
+}
